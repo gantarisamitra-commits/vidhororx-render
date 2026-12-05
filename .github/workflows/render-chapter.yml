@@ -1,0 +1,59 @@
+name: Render Chapter
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Episode slug, e.g. kiriman-gudang-distribusi"
+        required: true
+        default: "kiriman-gudang-distribusi"
+      chapter:
+        description: "Chapter number, 1-8"
+        required: true
+        default: "1"
+      ref:
+        description: "Branch to render from (staging branch or main)"
+        required: true
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Install ffmpeg and Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m pip install --quiet Pillow
+
+      - name: Check staging size (must stay under 20 MB)
+        run: |
+          ls -R staging
+          du -sb staging
+          python3 -c "import os; t=sum(os.path.getsize(os.path.join(r,f)) for r,_,fs in os.walk('staging') for f in fs); print(f'staging total: {t} bytes'); assert t <= 20*1024*1024, 'staging exceeds 20 MB'"
+
+      - name: Render chapter
+        run: |
+          python3 render_chapter.py \
+            --staging staging \
+            --slug "${{ inputs.slug }}" \
+            --chapter "${{ inputs.chapter }}" \
+            --out "video-${{ inputs.slug }}-ch${{ inputs.chapter }}.mp4"
+          ls -lh "video-${{ inputs.slug }}-ch${{ inputs.chapter }}.mp4"
+          cat loudness-report.json || true
+
+      - name: Upload rendered chapter
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.slug }}-ch${{ inputs.chapter }}
+          path: video-${{ inputs.slug }}-ch${{ inputs.chapter }}.mp4
+          retention-days: 7
+          if-no-files-found: error
