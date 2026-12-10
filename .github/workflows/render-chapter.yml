@@ -55,5 +55,5 @@ jobs:
         with:
           name: video-${{ inputs.slug }}-ch${{ inputs.chapter }}
           path: video-${{ inputs.slug }}-ch${{ inputs.chapter }}.mp4
-          retention-days: 7
+          retention-days: 1
           if-no-files-found: error
