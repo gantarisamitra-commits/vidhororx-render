@@ -1,0 +1,939 @@
+{
+  "project": "hororidtumbal-tulang-di-dandang-10menit",
+  "title": "TULANG DI DANDANG! Surat Karyawan Resto yang Kuasanya Bukan dari Dapur",
+  "format": "1920x1080 24fps",
+  "subtitle": "OFF",
+  "watermark": false,
+  "duration_target_s": 600,
+  "duration_estimated_s": 595.8,
+  "wpm_measured": 115.8,
+  "gap_allowance_s_per_chunk_part2": 0.8,
+  "word_count": {
+    "part1_pilot": 307,
+    "part2_new": 751,
+    "total": 1058
+  },
+  "part1": {
+    "source": "3menit/beatmap-3menit.json + skenario-3menit.md (chunk C0-C14, verbatim, TIDAK ditulis ulang)",
+    "t_range": [
+      0.0,
+      180.0
+    ],
+    "chunks": [
+      {
+        "highlight": "dandang",
+        "id": "C0",
+        "sfx": [
+          "bone-crack-NEW",
+          "metal-lid-NEW",
+          "insects-cut"
+        ],
+        "speaker": "none",
+        "t_end": 5.0,
+        "t_start": 0.0,
+        "text": "",
+        "visual": "Close-up dandang: tutup terangkat sendiri sedikit + tulang berderak + serangga diam -> black",
+        "voice": null,
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": null,
+        "id": "C1",
+        "sfx": [
+          "38-serangga-malam",
+          "03-angin-malam",
+          "59-drone-horor"
+        ],
+        "speaker": "Nora",
+        "t_end": 18.0,
+        "t_start": 5.0,
+        "text": "Malam ini, aku bawakan kisah dari sebuah resto ayam kremes di Sidoarjo, tahun dua ribu sembilan belas. <long pause> Kisah ini dikirim langsung oleh orang yang mengalaminya.",
+        "visual": "Wide resto malam, STATIS (slow pan lateral, z tetap 1.02)",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS (pan lateral, z tetap)",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": null,
+        "id": "C2",
+        "sfx": [
+          "38-serangga-malam",
+          "03-angin-malam",
+          "59-drone-horor"
+        ],
+        "speaker": "Nora",
+        "t_end": 30.0,
+        "t_start": 18.0,
+        "text": "Sebelum kita mulai — nyalakan lampu dulu sebelum menonton. Kalau sedang makan, selesaikan dulu makanmu.",
+        "visual": "Medium dapur, lampu berdenyut",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": null,
+        "id": "C3",
+        "sfx": [
+          "34-keramaian-resto"
+        ],
+        "speaker": "Nora",
+        "t_end": 45.0,
+        "t_start": 30.0,
+        "text": "Resto itu tempat kerja biasa. Ayam kremes Pak Hendra — renyah, murah, buka sampai tengah malam. Tapi sejak dua ribu sembilan belas, setiap malam resto itu penuh. Antrean sampai ke trotoar.",
+        "visual": "Wide resto ramai, STATIS (cut antar shot, z tetap)",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": "dandang",
+        "id": "C4",
+        "sfx": [
+          "34-keramaian-resto-fade-out"
+        ],
+        "speaker": "Nora",
+        "t_end": 60.0,
+        "t_start": 45.0,
+        "text": "Ada satu hal yang tidak pernah ditulis di papan menu. <long pause> Dandang di dapur itu tidak pernah kosong. Tapi tulangnya selalu bertambah.",
+        "visual": "Close-up dandang, glow saja TANPA nudge; papan menu close-up 45-52",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS (cut); highlight = glow, TANPA nudge",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": "surat",
+        "id": "C5",
+        "sfx": [
+          "22-kertas-dibalik"
+        ],
+        "speaker": "Nora",
+        "t_end": 75.0,
+        "t_start": 60.0,
+        "text": "Di suratnya, Rian menulis begini. Karyawan baru di resto itu. Malam pertama kerja, dia disambut Pak Wito, juru masak paling senior.",
+        "visual": "Close-up amplop/surat, tilt-down pelan, z tetap",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS (tilt-down pelan, z tetap)",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": "dandang",
+        "id": "C6",
+        "sfx": [],
+        "speaker": "Rian",
+        "t_end": 90.0,
+        "t_start": 75.0,
+        "text": "Saya pikir, resto ramai itu berkah. Tapi malam pertama jaga dapur, saya lihat sendiri — dandang itu penuh tulang, padahal ayamnya sudah habis sejak jam sembilan.",
+        "visual": "Two-shot Rian-Wito, Rian pose standing-mendengar",
+        "voice": "jon calm normal",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": null,
+        "id": "C7",
+        "sfx": [],
+        "speaker": "Nora",
+        "t_end": 100.0,
+        "t_start": 90.0,
+        "text": "Tiga nama saja yang perlu kamu ingat. Rian, karyawan baru. Pak Wito, juru masak senior. Dan Pak Hendra — pemilik resto yang tidak pernah makan di restorannya sendiri.",
+        "visual": "Two-shot Rian-Wito",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": "dandang",
+        "id": "C8",
+        "sfx": [
+          "59-drone-horor-swell"
+        ],
+        "speaker": "Pak Wito",
+        "t_end": 115.0,
+        "t_start": 100.0,
+        "text": "Dengar baik-baik, Nak. Satu aturan di dapur ini: jangan pernah buka dandang setelah jam dua belas malam. Apa pun yang kau dengar dari dalam, jangan dibuka.",
+        "visual": "Close-up Wito, pose menunjuk-dandang",
+        "voice": "omar serious slow pitch-down 8%",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": "dandang",
+        "id": "C9",
+        "sfx": [],
+        "speaker": "Nora",
+        "t_end": 130.0,
+        "t_start": 115.0,
+        "text": "Rian bertanya kenapa. Pak Wito hanya menunjuk dandang itu. Tulang di dalamnya bertambah setiap malam. Dan setiap tulang yang bertambah, adalah satu tagihan yang mendekat. Motifnya satu: serakah.",
+        "visual": "Two-shot Rian-Wito, Wito menunjuk dandang; STATIS, tanpa dolly",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": "dandang",
+        "id": "C10",
+        "sfx": [
+          "bone-crack-NEW",
+          "13-detak-jantung"
+        ],
+        "speaker": "Nora",
+        "t_end": 145.0,
+        "t_start": 130.0,
+        "text": "Malam itu, Rian melanggar aturan itu tanpa sengaja. Jam dua belas lewat tujuh menit, dari dalam dandang terdengar suara. Bukan air mendidih. Suara tulang berderak.",
+        "visual": "Close-up Rian-bertanya STATIS + tremble hanya 137.5-143.5",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS (+ tremble beat tegang 137.5-143.5)",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": "pintu-dapur",
+        "id": "C11",
+        "sfx": [
+          "58-kain-berdesir",
+          "35-napas-berat"
+        ],
+        "speaker": "Rian",
+        "t_end": 160.0,
+        "t_start": 145.0,
+        "text": "Saya menoleh ke pintu dapur. Ada sosok putih berdiri di ujung pintu. Tidak bergerak. Tidak bersuara. Wajahnya tertutup kain kafan yang sudah menguning.",
+        "visual": "Medium pintu dapur, sosok putih 2-3 dtk, wajah tertutup kafan, statis",
+        "voice": "jon calm normal",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": "dandang",
+        "id": "C12",
+        "sfx": [
+          "metal-lid-NEW",
+          "insects-cut"
+        ],
+        "speaker": "Nora",
+        "t_end": 168.0,
+        "t_start": 160.0,
+        "text": "Rian berkedip sekali. Sosok itu hilang. Yang tertinggal hanya tutup dandang — bergeser sendiri, dua senti ke kiri.",
+        "visual": "Close-up tutup dandang bergeser",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      },
+      {
+        "highlight": "dandang",
+        "id": "C13",
+        "sfx": [
+          "13-detak-jantung-fade-out"
+        ],
+        "speaker": "Nora",
+        "t_end": 175.0,
+        "t_start": 168.0,
+        "text": "Tulang di dandang itu masih bertambah sampai hari ini. Dan setiap tulang yang bertambah, adalah satu nama yang akan ditagih.",
+        "visual": "Kitchen wide STATIS (pull-back v1 DIHAPUS di v3)",
+        "voice": "nina dramatic slow",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)",
+        "camera_v2": "STATIS",
+        "v2_note": "visual v1 (dolly/nudge/tracking) diperbaiki ke yang benar-benar di-render."
+      },
+      {
+        "highlight": null,
+        "id": "C14",
+        "sfx": [
+          "59-drone-horor"
+        ],
+        "speaker": "Pocong",
+        "t_end": 180.0,
+        "t_start": 175.0,
+        "text": "Tulangnya bertambah... satu lagi.",
+        "visual": "Black fade",
+        "voice": "bob whispering slow pitch-down 11% gain -3 dB",
+        "camera_note_v3": "v2: camera map mengikuti render_10menit_v2.py (default DIAM; 0 push-in di Bagian 1; highlight = glow TANPA nudge; tabel shot skenario-3menit.md v1 TIDAK berlaku).",
+        "camera": "STATIS (camera map v3/v2 — lihat render_10menit_v2.py)"
+      }
+    ]
+  },
+  "part2": {
+    "t_range": [
+      180.0,
+      595.8
+    ],
+    "chunks": [
+      {
+        "id": "C15",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Malam berikutnya, Rian kembali ke resto itu. Bukan karena dia berani. Di suratnya dia menulis, dia tidak bisa tidur. Suara tulang itu terus terngiang di kepalanya.",
+        "t_start": 180.0,
+        "t_end": 194.3,
+        "words": 26,
+        "visual": "Close-up surat/amplop Rian (callback pilot C5) lalu wide dapur malam, jam 21:00",
+        "shot": "close-up surat -> wide dapur",
+        "camera": "STATIS",
+        "movement": "Rian tidak di frame (narasi Nora); uap dandang naik pelan, lampu denyut 2,5 dtk",
+        "highlight": "surat",
+        "sfx": [
+          "38-serangga-malam",
+          "03-angin-malam",
+          "59-drone-horor"
+        ],
+        "pose": "— (Nora off-screen)"
+      },
+      {
+        "id": "C16",
+        "speaker": "Pak Wito",
+        "voice": "omar serious slow pitch-down 8%",
+        "text": "Kau kembali juga, Nak. Dengar. Aturan kedua di dapur ini: kalau ada yang memanggil namamu dari dapur setelah tengah malam, jangan dijawab. Jangan dijawab, jangan dicari suaranya.",
+        "t_start": 194.3,
+        "t_end": 209.1,
+        "words": 27,
+        "visual": "Two-shot Rian-Wito di dapur, saling berhadapan (Rian kiri hadap kanan, Wito kanan hadap kiri)",
+        "shot": "two-shot",
+        "camera": "STATIS",
+        "movement": "Wito menatap Rian, serius; Rian mendengarkan, tangan memegang pel",
+        "highlight": "—",
+        "sfx": [
+          "59-drone-horor-naik-tipis"
+        ],
+        "pose": "Wito serius-memberi-aturan; Rian mendengarkan"
+      },
+      {
+        "id": "C17",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Pak Wito tidak menjelaskan kenapa. Dia hanya berkata, suara yang memanggil nama di dapur bukan suara orang yang masih hidup.",
+        "t_start": 209.1,
+        "t_end": 220.3,
+        "words": 20,
+        "visual": "Two-shot Rian-Wito dipertahankan; close-up Wito di kalimat kedua",
+        "shot": "two-shot -> close-up Wito",
+        "camera": "STATIS (cut antar shot, bukan gerakan)",
+        "movement": "Wito menunduk sebentar; Rian menelan ludah, menatap pintu dapur",
+        "highlight": "pintu-dapur",
+        "sfx": [
+          "38-serangga-malam",
+          "03-angin-malam",
+          "59-drone-horor"
+        ],
+        "pose": "Wito serius; Rian tegang-mendengarkan"
+      },
+      {
+        "id": "C18",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Lalu dia menambahkan satu hal lagi. Jumat Kliwon tinggal tiga malam lagi. Dan dandang itu harus tetap tertutup sampai malam itu lewat. Setelah itu, katanya, terserah.",
+        "t_start": 220.3,
+        "t_end": 234.6,
+        "words": 26,
+        "visual": "Medium dapur: Wito menutup PANCI KECIL dengan kain lap di samping dandang; dandang raksasa tetap tertutup di tempatnya; jam 21:00",
+        "shot": "medium dapur",
+        "camera": "STATIS",
+        "movement": "Wito menutup panci kecil pelan dengan kain lap (sprite wito-menutup berisi panci kecil sendiri — BUKAN dandang); dandang tidak digotong/dipindah",
+        "highlight": "dandang + jam-dinding",
+        "sfx": [
+          "20-detak-jam (pelan, 2 detak, tenggat berjalan)"
+        ],
+        "pose": "Wito menutup-dandang-kain",
+        "v2_note": "FIX 1: dandang tidak pernah digotong; yang ditutup kain = panci kecil."
+      },
+      {
+        "id": "C19",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Jam sembilan malam, resto masih ramai. Antrean masih sampai ke trotoar. Orang-orang makan dengan lahap, seperti tidak pernah kenyang. Tapi mata Rian terus kembali ke pintu dapur. Pintu itu tertutup. Di baliknya, dandang itu menunggu.",
+        "t_start": 234.6,
+        "t_end": 253.5,
+        "words": 35,
+        "visual": "Wide ruang makan ramai (6 figuran duduk varian a-f + 3 antrean berdiri g-i sampai trotoar, jam 21:00) -> medium pintu dapur (panci kecil, tanpa dandang)",
+        "shot": "wide ruang makan -> medium pintu dapur",
+        "camera": "STATIS (cut)",
+        "movement": "Figuran makan, goyang lateral pelan beda fase/kecepatan per varian; Rian melayani meja, melirik pintu",
+        "highlight": "pintu-dapur + jam-dinding (21:00, glow saat 'jam sembilan malam')",
+        "sfx": [
+          "34-keramaian-resto (pelan)"
+        ],
+        "pose": "Rian melayani-meja (melirik-pintu)",
+        "v2_note": "FIX 3/5/6: antrean tampil sampai malam (21:00) dengan library figuran baru."
+      },
+      {
+        "id": "C20",
+        "speaker": "Rian",
+        "voice": "jon calm normal",
+        "text": "Jam sepuluh lewat, resto mulai sepi. Saya mengepel lantai dapur ketika saya mendengarnya. Langkah pelan di lorong belakang. Bukan langkah orang berjalan. Langkah yang diseret, seperti kain di atas lantai keramik.",
+        "t_start": 253.5,
+        "t_end": 270.4,
+        "words": 31,
+        "visual": "Cut jam dinding 22:30 -> medium dapur: Rian mengepel; medium lorong belakang",
+        "shot": "cut jam 22:30 (2,5 dtk) -> medium dapur -> medium lorong",
+        "camera": "STATIS (cut) + cut jam 22:30",
+        "movement": "Rian mengepel lalu BERHENTI, geser lateral pelan 620->470 ke arah lorong (3 dtk); kain pel berhenti",
+        "highlight": "lorong + jam-dinding (22:30, glow saat disebut — v1 melewatkan)",
+        "sfx": [
+          "45-kain-diseret (langkah diseret, 1 seretan)"
+        ],
+        "pose": "Rian mengepel -> Rian berhenti-menoleh",
+        "v2_note": "FIX 8: C20 kehilangan shot jam di v1 — ditambah cut jam + glow. FIX 10: geser A->B."
+      },
+      {
+        "id": "C21",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Rian berhenti mengepel. Dia menoleh ke lorong. Lorong itu kosong, tapi lantainya basah, seperti baru dilewati sesuatu yang menetes. Di ujung lorong, lampu kecil menyala sendiri, lalu padam lagi.",
+        "t_start": 270.4,
+        "t_end": 286.2,
+        "words": 29,
+        "visual": "Close-up Rian (heran-tegang) -> medium lorong: lantai basah berkilat, lampu kecil di ujung lorong",
+        "shot": "close-up Rian -> medium lorong",
+        "camera": "STATIS (cut)",
+        "movement": "Rian menoleh; geser lateral pelan 620->585 ke arah lorong (3 dtk); lampu ujung lorong menyala sekali lalu padam",
+        "highlight": "lorong + lantai-basah",
+        "sfx": [
+          "36-tetesan-air (sangat pelan, boost di mix)",
+          "57-sakelar-lampu (SATU klik)"
+        ],
+        "pose": "Rian heran-tegang (close-up)",
+        "v2_note": "FIX 10: geser A->B."
+      },
+      {
+        "id": "C22",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Pak Wito keluar dari dapur membawa kain lap. Dia mendengar langkah itu juga. Dia tidak menoleh. Dia hanya menutup dandang dengan kain lap itu, lalu mengunci pintu dapur dari dalam.",
+        "t_start": 286.2,
+        "t_end": 302.5,
+        "words": 30,
+        "visual": "Two-shot: Wito masuk frame kanan, menutup PANCI KECIL dengan kain lap; close-up tangan Wito mengunci pintu dapur (tanpa dandang di scene pintu)",
+        "shot": "two-shot -> close-up kunci pintu",
+        "camera": "STATIS (cut)",
+        "movement": "Wito menutup panci kecil + memutar kunci pintu; Rian memperhatikan (aturan diperagakan LIVE)",
+        "highlight": "dandang + pintu-dapur",
+        "sfx": [
+          "61-tutup-dandang-logam (pelan)",
+          "54-kunci-pintu (putaran kunci + klik)"
+        ],
+        "pose": "Wito menutup-dandang-kain + mengunci-pintu; Rian diam-memperhatikan",
+        "v2_note": "FIX 1: scene pintu tanpa dandang (dulu dandang 0,62x)."
+      },
+      {
+        "id": "C23",
+        "speaker": "Pak Wito",
+        "voice": "omar serious slow pitch-down 8%",
+        "text": "Dengar. Dia memanggil. Kita tidak menjawab. Itu aturan kedua, Nak. Dan ada aturan ketiga. Jangan pernah menghitung tulang di dalam dandang. Sekali kau menghitungnya, kau ikut dihitung. Tiga aturan. Ingat ketiganya.",
+        "t_start": 302.5,
+        "t_end": 319.4,
+        "words": 31,
+        "visual": "Close-up Wito (serius, menatap Rian) -> two-shot Rian-Wito",
+        "shot": "close-up Wito -> two-shot",
+        "camera": "STATIS (cut)",
+        "movement": "Wito berbicara pelan, menunjuk dandang sekali; Rian mengangguk pelan",
+        "highlight": "dandang (glow pelan saat ditunjuk)",
+        "sfx": [
+          "59-drone-horor (rendah, dialog kering)"
+        ],
+        "pose": "Wito serius-memberi-aturan; Rian mengangguk"
+      },
+      {
+        "id": "C24",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Jam dua belas lewat sebelas menit, serangga di luar berhenti. Rian berdiri di ujung dapur, sendirian. Pak Wito sudah pulang lebih awal. Di ujung lorong, di balik uap tipis, ada sosok putih berdiri diam.",
+        "t_start": 319.4,
+        "t_end": 337.8,
+        "words": 34,
+        "visual": "Wide dapur sepi, jam 00:11 -> medium lorong: sosok putih jauh di ujung lorong, di balik uap tipis",
+        "shot": "wide dapur -> medium lorong",
+        "camera": "STATIS (diamnya disengaja — momen kunci boleh tahan shot)",
+        "movement": "Rian berdiri diam di ujung dapur; sosok putih BERDIRI DIAM di ujung lorong (tidak bergerak, tidak mendekat)",
+        "highlight": "jam-dinding (00:11, glow saat waktu disebut) + lorong",
+        "sfx": [
+          "38-serangga-malam-DIPOTONG (hening disengaja sebelum penampakan ke-2)",
+          "59-drone-horor (rendah)"
+        ],
+        "pose": "Rian berdiri-tegang (jauh dari sosok)"
+      },
+      {
+        "id": "C25",
+        "speaker": "Rian",
+        "voice": "jon calm normal",
+        "text": "Sosok itu tidak bergerak. Kain kafannya putih kusam, sampai ke lantai. Wajahnya tertutup penuh. Saya tidak melihat matanya. Saya hanya melihat kain itu bergerak pelan, seperti ditiup angin dari dalam.",
+        "t_start": 337.8,
+        "t_end": 354.1,
+        "words": 30,
+        "visual": "Medium lorong, sosok putih 55-65% tinggi frame di ujung lorong; Rian di tepi frame kiri, menoleh ke arah sosok",
+        "shot": "medium lorong (tahan 12-15 dtk, diamnya disengaja)",
+        "camera": "STATIS",
+        "movement": "Kain kafan bergerak pelan (ditiup dari dalam); Rian membeku, tidak mendekat, tidak lari",
+        "highlight": "pocong-lorong (glow dingin tipis, BUKAN flash)",
+        "sfx": [
+          "58-kain-berdesir",
+          "35-napas-berat (SANGAT pelan — cek dengar dulu)"
+        ],
+        "pose": "Pocong standing-lorong (kafan putih kusam sampai lantai, wajah tertutup penuh); Rian membeku"
+      },
+      {
+        "id": "C26",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Rian berkedip sekali. Lorong itu kosong lagi. Yang tertinggal hanya jejak seretan kain di lantai yang basah, dan satu tulang kecil tergeletak di tengah lorong, jauh dari dandang.",
+        "t_start": 354.1,
+        "t_end": 369.4,
+        "words": 28,
+        "visual": "Medium lorong kosong -> close-up lantai: jejak seretan kain di lantai basah + satu tulang kecil di tengah lorong",
+        "shot": "medium lorong -> close-up lantai lorong",
+        "camera": "STATIS (cut)",
+        "movement": "Sosok HILANG pelan saat Rian berkedip (bukan jump-cut); kamera tetap pada lorong kosong, lalu ke jejak",
+        "highlight": "jejak-seretan + tulang-kecil",
+        "sfx": [
+          "13-detak-jantung (masuk pelan)"
+        ],
+        "pose": "Rian heran (close-up, menatap lantai)"
+      },
+      {
+        "id": "C27",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Rian memungut tulang kecil itu. Tulang ayam, katanya dalam hati. Tapi tulang ayam tidak berjalan sendiri ke tengah lorong. Seseorang — atau sesuatu — membawanya ke sana. Rian menatap tulang itu lama, lalu menyimpannya di saku celemeknya.",
+        "t_start": 369.4,
+        "t_end": 389.4,
+        "words": 37,
+        "visual": "Close-up tangan Rian memungut tulang kecil -> close-up Rian (bertanya dalam hati, tangan di dagu) -> medium Rian menyimpan tulang di saku celemek",
+        "shot": "close-up tangan -> close-up Rian -> medium Rian",
+        "camera": "STATIS (cut)",
+        "movement": "Rian memungut tulang, menatapnya, menyimpannya di saku celemek",
+        "highlight": "tulang-kecil",
+        "sfx": [
+          "38-serangga-malam (kembali pelan)",
+          "59-drone-horor"
+        ],
+        "pose": "Rian memungut-tulang; Rian bertanya-dalam-hati (reuse pose rian-bertanya v3)"
+      },
+      {
+        "id": "C28",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Rian membawa tulang kecil itu ke ruang makan. Pak Hendra berdiri di sana, di dekat papan menu. Papan itu masih kosong, seperti biasa. Dia tidak bertanya dari mana tulang itu berasal. Dia hanya menatap Rian, lama, seperti sedang menimbang sesuatu.",
+        "t_start": 389.4,
+        "t_end": 410.9,
+        "words": 40,
+        "visual": "Wide ruang makan sepi (1 figuran duduk jauh) -> medium Hendra di dekat papan menu kosong -> two-shot Rian-Hendra",
+        "shot": "wide ruang makan -> medium Hendra -> two-shot",
+        "camera": "STATIS (cut)",
+        "movement": "Hendra berdiri diam, menatap Rian; Rian masuk ruang makan, geser lateral 900->700 (3 dtk), memegang saku celemek",
+        "highlight": "papan-menu (close-up, kosong + glow)",
+        "sfx": [
+          "38-serangga-malam (samar dari luar)",
+          "59-drone-horor"
+        ],
+        "pose": "Hendra berdiri-dingin (tangan di saku, menatap); Rian gugup-memegang-saku",
+        "v2_note": "FIX 10: geser A->B. FIX 3/5: ruang makan sepi = 1 figuran (v1: 6 duduk di semua dining)."
+      },
+      {
+        "id": "C29",
+        "speaker": "Pak Hendra",
+        "voice": "sam serious slow",
+        "text": "Rian. Dandang itu bukan urusanmu. Jangan tanya lagi soal dapur.",
+        "t_start": 410.9,
+        "t_end": 416.9,
+        "words": 10,
+        "visual": "Close-up Hendra (dingin, menatap lurus ke Rian — bukan ke kamera)",
+        "shot": "close-up Hendra",
+        "camera": "STATIS",
+        "movement": "Hendra berbicara pendek, dingin; Rian menunduk",
+        "highlight": "—",
+        "sfx": [
+          "59-drone-horor (rendah, dialog kering)"
+        ],
+        "pose": "Hendra berdiri-dingin; Rian menunduk"
+      },
+      {
+        "id": "C30",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Pak Hendra pergi tanpa menunggu jawaban. Rian berdiri sendiri di ruang makan yang sudah sepi. Di dapur, jam dinding berdetak lebih keras dari biasanya. Atau mungkin hanya dia yang mendengarnya begitu. Rian mengangguk, dan kembali ke dapur sendirian.",
+        "t_start": 416.9,
+        "t_end": 437.4,
+        "words": 38,
+        "visual": "Medium PINTU KELUAR resto (base baru, pintu ganda kanan + celah cahaya): Hendra berjalan ke pintu lalu memudar -> cut jam dinding -> medium dapur: Rian sendirian",
+        "shot": "medium pintu keluar (base baru) -> cut jam (2,5 dtk) -> medium dapur",
+        "camera": "STATIS (cut) + cut jam",
+        "movement": "Hendra berjalan ke pintu keluar (1100->1520) lalu alpha 1->0; Rian kembali ke dapur, geser lateral 860->620 (3 dtk)",
+        "highlight": "pintu-keluar + jam-dinding (glow saat berdetak — v1 melewatkan)",
+        "sfx": [
+          "20-detak-jam (lebih keras dari biasanya)",
+          "39-langkah-pelan (Hendra menjauh, sangat pelan, boost)"
+        ],
+        "pose": "Hendra berjalan-pergi (punggung); Rian sendirian-kembali-ke-dapur",
+        "v2_note": "FIX 11: background pintu keluar BARU (bukan ruang makan yang sama). FIX 8: cut+glow jam. FIX 10: Rian kembali A->B. SFX: 39-langkah-pelan sudah di mix t=421.73; derit pintu TIDAK ditambah (butuh rebuild mix — open item audio)."
+      },
+      {
+        "id": "C31",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Di saku celemeknya, tulang kecil itu terasa dingin. Rian merogoh sakunya. Tulang itu masih di sana. Kecil, putih, dan terasa lebih berat dari seharusnya.",
+        "t_start": 437.4,
+        "t_end": 450.6,
+        "words": 24,
+        "visual": "Close-up Rian: tangan merogoh saku celemek, mengeluarkan tulang kecil, menatapnya",
+        "shot": "close-up Rian",
+        "camera": "STATIS",
+        "movement": "Rian merogoh saku, menatap tulang kecil di telapak tangannya",
+        "highlight": "tulang-kecil (glow dingin tipis)",
+        "sfx": [
+          "59-drone-horor (rendah)"
+        ],
+        "pose": "Rian menatap-tulang-di-telapak-tangan"
+      },
+      {
+        "id": "C32",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Rian melihat ke jam dinding. Jam dua belas lewat tiga puluh lima menit. Pintu dapur sedikit terbuka. Dari celahnya, uap tipis keluar, seperti dandang itu sedang bernapas.",
+        "t_start": 450.6,
+        "t_end": 465.4,
+        "words": 27,
+        "visual": "Medium dapur: jam dinding 00:35 (push-in pelan) -> medium pintu dapur sedikit terbuka, uap tipis keluar (panci kecil, tanpa dandang)",
+        "shot": "medium dapur (push-in pelan ke jam) -> medium pintu dapur",
+        "camera": "push-in PELAN 1.06->1.085 ke jam (0,37%/dtk, 6,43 dtk) lalu STATIS (cut)",
+        "movement": "Uap tipis keluar dari celah pintu; Rian menatap pintu, tidak bergerak dulu",
+        "highlight": "jam-dinding (00:35, glow saat waktu disebut) + pintu-dapur",
+        "sfx": [
+          "24-derit-pintu (pelan, 1 deritan — pintu sedikit terbuka)"
+        ],
+        "pose": "Rian menatap-pintu (tegang, diam)",
+        "v2_note": "FIX 7 push-in #1 (ke jam). FIX 1: scene pintu tanpa dandang."
+      },
+      {
+        "id": "C33",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Jam dua belas lewat empat puluh menit, resto sudah gelap. Dari dapur, ada suara memanggil namanya. Pelan. Sekali. Suara itu memakai namanya seperti orang yang sudah lama mengenalnya.",
+        "t_start": 465.4,
+        "t_end": 480.7,
+        "words": 28,
+        "visual": "Wide dapur gelap, lampu meredup -> close-up Rian (membeku, mendengarkan) -> medium pintu dapur gelap",
+        "shot": "wide dapur -> close-up Rian -> medium pintu",
+        "camera": "STATIS (cut)",
+        "movement": "Rian MEMBEKU, mendengarkan; tidak ada sosok yang tampil di frame ini (panggilan hanya dinarasikan — TIDAK dirender sebagai suara pocong, menjaga cap 1 baris pocong)",
+        "highlight": "jam-dinding (00:40, glow saat waktu disebut)",
+        "sfx": [
+          "38-serangga-malam-DIPOTONG sejenak (hening sebelum panggilan)",
+          "59-drone-horor (rendah)"
+        ],
+        "pose": "Rian membeku-mendengarkan"
+      },
+      {
+        "id": "C34",
+        "speaker": "Rian",
+        "voice": "jon calm normal",
+        "text": "Saya menjawab tanpa berpikir. 'Ya? Siapa di sana?' Suara saya sendiri terdengar asing di dapur yang sepi itu. Tidak ada yang menjawab.",
+        "t_start": 480.7,
+        "t_end": 492.9,
+        "words": 22,
+        "visual": "Close-up Rian (menjawab, lalu diam mendengarkan) -> medium dapur sepi",
+        "shot": "close-up Rian -> medium dapur",
+        "camera": "STATIS (cut)",
+        "movement": "Rian menjawab, menoleh ke dapur; lalu diam, mendengarkan jawaban yang tidak datang",
+        "highlight": "—",
+        "sfx": [
+          "59-drone-horor (rendah)"
+        ],
+        "pose": "Rian menjawab-lalu-diam (tegang)"
+      },
+      {
+        "id": "C35",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Setelah itu, dapur menjadi sunyi sekali. Tidak ada langkah. Tidak ada kain. Hanya uap dari dandang yang naik pelan, tebal di bawah, tipis di atas.",
+        "t_start": 492.9,
+        "t_end": 506.7,
+        "words": 25,
+        "visual": "Cut jam dinding 00:45 -> wide dapur sunyi: dandang di tengah, uap naik, jam 00:45",
+        "shot": "cut jam 00:45 (2,5 dtk) -> wide dapur",
+        "camera": "STATIS (cut) + cut jam 00:45",
+        "movement": "Uap naik pelan; tidak ada gerakan tokoh (sunyi disengaja, 1 shot tahan — BUKAN frame kosong: dandang + uap + jam adalah subjek)",
+        "highlight": "dandang (glow pelan) + jam-dinding (00:45, glow — v1 melewatkan)",
+        "sfx": [
+          "59-drone-horor (rendah)",
+          "38-serangga-malam (sangat pelan)"
+        ],
+        "pose": "— (tidak ada tokoh di frame; subjek = dandang + uap)",
+        "v2_note": "FIX 8: cut+glow jam 00:45."
+      },
+      {
+        "id": "C36",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Tangannya dingin, padahal dapur itu panas. Rian berjalan ke dandang seperti ditarik oleh sesuatu yang tidak terlihat.",
+        "t_start": 506.7,
+        "t_end": 516.3,
+        "words": 17,
+        "visual": "Medium dapur: Rian berjalan pelan ke arah dandang (dari kiri frame ke tengah)",
+        "shot": "medium dapur",
+        "camera": "STATIS",
+        "movement": "Rian berjalan pelan ke dandang (langkah pelan, bukan lari); tangan dingin, gemetar tipis",
+        "highlight": "dandang",
+        "sfx": [
+          "39-langkah-pelan (sangat pelan, boost di mix)"
+        ],
+        "pose": "Rian berjalan-pelan-ke-dandang"
+      },
+      {
+        "id": "C37",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Tutup dandang itu sudah bergeser lagi, dua senti ke kiri. Dia tahu aturannya. Jangan menghitung tulang. Tapi malam itu, dia menghitung juga. Satu. Dua. Tiga. Sampai tiga puluh satu.",
+        "t_start": 516.3,
+        "t_end": 532.1,
+        "words": 29,
+        "visual": "Close-up dandang: tutup bergeser, tulang mengintip di rim -> close-up Rian menunduk menghitung (tangan menyentuh tulang)",
+        "shot": "close-up dandang -> close-up Rian",
+        "camera": "STATIS (cut)",
+        "movement": "Rian menunduk, tangannya menyentuh/memindahkan tulang satu per satu saat menghitung (melanggar aturan ke-3)",
+        "highlight": "dandang + tulang (glow dingin tipis)",
+        "sfx": [
+          "60-tulang-berderak (pelan, tulang bergeser saat dihitung)"
+        ],
+        "pose": "Rian menghitung-menunduk"
+      },
+      {
+        "id": "C38",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Di dasar dandang, di bawah tulang-tulang ayam, ada satu tulang yang berbeda. Lebih besar. Lebih putih. Dan di permukaannya, ada goresan seperti tulisan tangan. Rian mengambilnya dengan tangan yang gemetar. Tulang itu terasa dingin di tangannya.",
+        "t_start": 532.1,
+        "t_end": 551.6,
+        "words": 36,
+        "visual": "Close-up dasar dandang: TULANG BESAR putih (sprite preset beda 340x30px) di antara tulang ayam -> close-up Rian memegang tulang besar",
+        "shot": "close-up dasar dandang -> close-up tangan Rian",
+        "camera": "push-in PELAN 1.30->1.34 ke tulang besar (0,29%/dtk, 10,51 dtk) lalu STATIS (cut)",
+        "movement": "Rian mengambil tulang besar itu, mengangkatnya pelan ke arah lampu",
+        "highlight": "tulang-besar (sprite preset beda + glow dingin, reveal 3-5 dtk)",
+        "sfx": [
+          "60-tulang-berderak (pelan)",
+          "13-detak-jantung (pelan, di bawah narasi)"
+        ],
+        "pose": "Rian memegang-tulang-besar (sprite rian-tulang-besar)",
+        "v2_note": "FIX 7 push-in #2 (ke tulang besar). FIX 13: tulang besar = sprite beda, bukan tulang kecil dibesarkan."
+      },
+      {
+        "id": "C39",
+        "speaker": "Rian",
+        "voice": "jon calm normal",
+        "text": "Saya mendekatkan tulang itu ke lampu. Goresan itu membentuk huruf demi huruf. Sebuah nama. Nama saya sendiri. Tertulis di tulang, seperti sudah lama menunggu saya membacanya.",
+        "t_start": 551.6,
+        "t_end": 565.9,
+        "words": 26,
+        "visual": "Close-up Rian + TULANG BESAR di dekat lampu (cahaya lampu di tulang, goresan garis samar — NAMA TIDAK DITULIS SEBAGAI TEKS)",
+        "shot": "close-up Rian + tulang (reveal shot)",
+        "camera": "STATIS",
+        "movement": "Rian mendekatkan tulang ke lampu; tangannya gemetar; matanya membesar",
+        "highlight": "tulang-besar + lampu (glow hangat di tulang)",
+        "sfx": [
+          "13-detak-jantung (pelan)"
+        ],
+        "pose": "Rian memegang-tulang-besar di dekat lampu (sprite rian-tulang-besar)",
+        "v2_note": "FIX 13: sprite tulang-besar dipakai (v1: rian-tulang-lampu = tulang kecil)."
+      },
+      {
+        "id": "C40",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Rian tidak ingat kapan namanya ditulis di tulang itu. Dia hanya tahu satu hal. Tulang di dandang itu tidak pernah kosong. Dan malam ini, untuk pertama kalinya, dia tahu siapa yang akan ditagih berikutnya.",
+        "t_start": 565.9,
+        "t_end": 584.3,
+        "words": 34,
+        "visual": "Close-up Rian (menatap tulang besar, pucat) -> cut jam 01:00 -> wide dapur, dandang di tengah, jam 01:00",
+        "shot": "close-up Rian -> cut jam 01:00 (2,5 dtk) -> wide dapur",
+        "camera": "STATIS (cut) + cut jam 01:00",
+        "movement": "Rian menatap tulang, tidak bergerak; uap dandang naik pelan",
+        "highlight": "tulang-besar + dandang + jam-dinding (01:00, glow — v1 melewatkan)",
+        "sfx": [
+          "13-detak-jantung (melambat lalu hilang)"
+        ],
+        "pose": "Rian memegang-tulang-besar (pucat, diam)",
+        "v2_note": "FIX 8: cut+glow jam 01:00. FIX 13: sprite tulang-besar."
+      },
+      {
+        "id": "C41",
+        "speaker": "Nora",
+        "voice": "nina dramatic slow",
+        "text": "Tulang itu masih di tangannya. Dan namanya masih tertulis di sana.",
+        "t_start": 584.3,
+        "t_end": 595.8,
+        "words": 11,
+        "visual": "Close-up TULANG BESAR di tangan Rian -> black fade",
+        "shot": "close-up tulang -> black fade",
+        "camera": "STATIS",
+        "movement": "Tidak ada gerakan — diam disengaja, lalu black fade",
+        "highlight": "tulang-besar",
+        "sfx": [
+          "59-drone-horor (fade out bersama black fade)"
+        ],
+        "pose": "Rian memegang-tulang-besar (diam)",
+        "v2_note": "FIX 13: sprite tulang-besar (v1: rian-menatap-tulang = tulang kecil)."
+      }
+    ]
+  },
+  "sfx_audit": {
+    "bed": {
+      "drone": "59-drone-horor gain 0.12",
+      "insects": "38-serangga-malam gain 0.26",
+      "wind": "03-angin-malam gain 0.20"
+    },
+    "forbidden_in_10menit": [
+      "dentum 15/23 (hanya setelah pengakuan di episode penuh)",
+      "petir 32/52",
+      "flash",
+      "scale-jump",
+      "jumpscare"
+    ],
+    "missing_files_to_download_cc0": []
+  },
+  "poses": {
+    "Rian": [
+      "mengepel -> berhenti-menoleh (C20)",
+      "heran-tegang close-up (C21)",
+      "memungut-tulang + bertanya-dalam-hati reuse rian-bertanya v3 (C27)",
+      "menatap-tulang-di-telapak-tangan (C31)",
+      "membeku-mendengarkan (C33)",
+      "menjawab-lalu-diam (C34)",
+      "berjalan-pelan-ke-dandang (C36)",
+      "menghitung-menunduk (C37)",
+      "mendekatkan-tulang-ke-lampu (C39)"
+    ],
+    "Pak Wito": [
+      "serius-memberi-aturan (C16, C23)",
+      "menutup-dandang-kain + mengunci-pintu (C22)"
+    ],
+    "Pak Hendra": [
+      "berdiri-dingin (C28-C29)",
+      "berjalan-pergi punggung (C30)"
+    ],
+    "Pocong": [
+      "standing-lorong, kafan putih kusam sampai lantai, wajah tertutup penuh (C25)"
+    ]
+  },
+  "shots_part2": "27 chunk -> 30+ shot (cut antar shot, kamera STATIS; maju-mundur 0x; lateral/tilt hanya sbg cut, bukan gerakan kontinu)",
+  "camera_rule": "Default DIAM (v3 lock). Highlight = glow saja, TANPA nudge (0 statement `z *=`). Maju-mundur HANYA 2 push-in pelan v2: C32 jam 1.06->1.085 (0,37%/dtk) + C38 tulang besar 1.30->1.34 (0,29%/dtk). Gerakan lateral hanya lewat CUT antar shot statis + geser A->B termotivasi narasi (C20/C21/C28/C30/C36).",
+  "dandang_closeup_share_part2": "3 close-up dandang (C36/C37/C38) dari ~30 shot, ~13% durasi Bagian 2",
+  "version": "10menit-v2",
+  "render_script": "render_10menit_v2.py (salinan render_10menit.py v1 + perbaikan; v1 tidak diubah)",
+  "audio_timings_naskah": "TIDAK DIUBAH — timings-10menit.json (599,00 dtk), audio-mix-10menit-norm.mp3, naskah 42 chunk, casting: sama seperti v1",
+  "v2_changes": {
+    "FIX 2 flash": "Akar: chunk_at() v1 fallback C41 di 41 jeda antar-chunk (0,8 dtk) -> Rian-menatap-tulang + jam 01:00 ke-flash. Bukti v1: frame jeda t=191,43/255,83/343,16/560,9 (Rian+tulang+jam 01:00 di luar waktunya), MAD gap-vs-chunk 5,57-15,75 (Bagian 2) vs 0,76-2,18 (Bagian 1, scene time-based). Perbaikan: chunk_at() menahan chunk sebelumnya + frame_at() menjepit t ke [cs,ce]. Bukti v2 (check_v2.py): 41/41 jeda label benar, C41 0x di luar rentangnya (sampling 0,05 dtk), gap MAD 0,43-4,46 ~= kontrol ambient dalam-chunk 4,36.",
+    "FIX 1 dandang": "Audit semua shot: dandang hanya (960,640,skala 1.0) di dapur atau tidak ada. build_door() 0,62x DIHAPUS -> panci-kecil code-drawn (stainless bergagang). Sprite wito-menutup berisi panci kecil sendiri (didokumentasikan sebagai panci lain). 0 shot dandang digotong/dipindah.",
+    "FIX 3 antrean": "C19 (21:00) + C3: 6 duduk + 3 antrean berdiri (figuran g-i) sampai trotoar; C28-C30 sepi: 1 duduk.",
+    "FIX 4+12 cahaya": "Dinding/lantai/base diterangkan; overlay dark 70->32; wash glow dapur/lorong/dining diperkuat. YAVG dinding terukur v2 (check_v2.py, kotak dinding): dapur 44,9 (C18) / 41,4 (C35) / 38,1 (C40), dining 35,8, lorong 34,5 (v1: 3,7), pintu 38,8, pintu-keluar 39,0, dapur-gelap C33 36,0. LANTAI: YAVG dinding minimum 34,5 (lorong, scene tergelap). Full-frame YAVG 36,0-51,9 (v1: 15,9-23,3).",
+    "FIX 5+6 figuran": "9 varian sprites/figuran/ (a-f duduk, g-i berdiri): beda baju (merah/biru/kuning/hijau/ungu/putih/coklat/pink/abu), rambut (pendek/panjang/ikal/uban/kerudung/botak), wajah sederhana (mata-hidung-mulut). Goyang lateral +-4px, periode 2,0/2,6/3,1/2,3/2,9/3,4 dtk (duduk) + 2,2/2,8/3,3 dtk (antrean), fase 0,0/1,1/2,2/0,7/1,9/2,8 — tidak seragam.",
+    "FIX 7 kamera": "Push-in 2x, satu arah, sangat pelan: C32 jam 1.06->1.085 = 0,37%/dtk (6,43 dtk); C38 tulang besar 1.30->1.34 = 0,29%/dtk (10,51 dtk). 0 `z *=` eksekusi; hanya 2 key z0!=z1 di Bagian 2.",
+    "FIX 8 jam": "Cut jam + glow di SEMUA penyebutan waktu: C6 21:00, C10 00:07, C19 21:00, C20 22:30 (BARU — v1 tidak ada shot jam di C20), C24 00:11, C30 detak (BARU), C32 00:35, C33 00:40, C35 00:45 (BARU), C40 01:00 (BARU). Jarum terverifikasi via clock_time() di check_v2.py.",
+    "FIX 10 A->B": "C20 Rian 620->470 (3 dtk, ke lorong), C21 620->585 (3 dtk), C28 Rian 900->700 (3 dtk, masuk ruang makan), C30 Rian 860->620 (3 dtk, kembali ke dapur), C36 sudah ada 450->850 (9,84 dtk, ~41 px/dtk).",
+    "FIX 11 Hendra pergi": "Base BARU pintu_keluar (pintu ganda + celah cahaya hangat); Hendra punggung 1100->1520 lalu alpha 1->0. SFX 39-langkah-pelan sudah di mix t=421,73.",
+    "FIX 13 tulang besar": "sprites/tulang-besar.png 459x227 (tulang 340x30px, goresan garis samar, bukan teks) vs tulang-kecil.png 175x111 (130x13px) — rasio panjang 2,6x, tebal 2,3x. sprites/rian-tulang-besar.png (komposit dari rian-menatap-tulang, tulang kecil di telapak diganti tulang besar). Dipakai C38 (reveal di dandang), C39, C40, C41. C31 tetap tulang KECIL (benar — tulang lorong).",
+    "FIX E SFX": "0 file SFX baru. Visual baru memakai SFX yang SUDAH ada di mix: antrean -> 34-keramaian-resto (C19, di mix); geser C20 -> 45-kain-diseret t=262,06; Hendra pergi -> 39-langkah-pelan t=421,73; Rian kembali/jalan C30/C36 -> 39 t=421,73/513,58; tulang besar -> 60-tulang-berderak t=555,29 + 13-detak-jantung; pintu dapur C32 -> 24-derit-pintu t=466,0. OPEN ITEM (audio, di luar scope video): tidak ada SFX derit pintu di mix pada saat Hendra keluar pintu (C30, ~421-432 dtk) — pintu keluar digambar sudah sedikit terbuka + celah cahaya, tanpa gerakan buka; kalau gantari mau derit di sana, mix harus di-rebuild oleh agen audio.",
+    "FIX C copy-paste": "Skenario/beatmap dibersihkan: visual v1 (dolly/nudge/lateral tracking) diperbaiki ke camera map v2; tidak ada lagi \"Joko\" sebagai tokoh / \"Kuntilanak\" sebagai makhluk di naskah/shot (satu-satunya penyebutan adalah catatan temuan ini sendiri). Sisa copy-paste di LUAR folder ini (dicatat, tidak diubah di tugas ini): LAPORAN-10menit.md v1 §11.3 \"langkah Joko\" dan ~/workspace/custom-skills/hororidtumbal/SKILL.md \"Narasumber: Joko = jon, Pak Darman = omar\" (casting Kuntilanak bocor ke skill Tumbal — seharusnya Rian = jon, Pak Wito = omar)."
+  },
+  "clock_shots": [
+    {
+      "chunk": "C6",
+      "waktu": "21:00",
+      "shot": "jam tampil di two-shot dapur + glow"
+    },
+    {
+      "chunk": "C10",
+      "waktu": "00:07",
+      "shot": "jam tampil di close-up Rian + glow"
+    },
+    {
+      "chunk": "C19",
+      "waktu": "21:00",
+      "shot": "jam tampil di dining (1500,200) + glow"
+    },
+    {
+      "chunk": "C20",
+      "waktu": "22:30",
+      "shot": "CUT JAM 2,5 dtk di awal chunk + glow (BARU v2)"
+    },
+    {
+      "chunk": "C24",
+      "waktu": "00:11",
+      "shot": "jam tampil di wide dapur + glow"
+    },
+    {
+      "chunk": "C30",
+      "waktu": "— (jam berdetak)",
+      "shot": "CUT JAM 2,5 dtk di paruh 2 + glow (BARU v2)"
+    },
+    {
+      "chunk": "C32",
+      "waktu": "00:35",
+      "shot": "push-in pelan ke jam + glow"
+    },
+    {
+      "chunk": "C33",
+      "waktu": "00:40",
+      "shot": "jam tampil + glow"
+    },
+    {
+      "chunk": "C35",
+      "waktu": "00:45",
+      "shot": "CUT JAM 2,5 dtk di awal chunk + glow (BARU v2)"
+    },
+    {
+      "chunk": "C40",
+      "waktu": "01:00",
+      "shot": "CUT JAM 2,5 dtk di paruh 2 + glow (BARU v2)"
+    }
+  ],
+  "lighting_floor_yavg": {
+    "definisi": "YAVG = rerata luminansi (0-255) kotak dinding per scene, diukur dari still frame_at() v2 (check_v2.py)",
+    "lantai_minimum": 34.5,
+    "per_scene": {
+      "dapur C18": 44.9,
+      "dining C19": 35.8,
+      "lorong C24": 34.5,
+      "pintu C32": 38.8,
+      "pintu_keluar C30": 39.0,
+      "dapur-gelap C33": 36.0,
+      "dapur C35": 41.4,
+      "dapur C40": 38.1
+    },
+    "v1_pembanding": {
+      "dapur": "11,8-15,0",
+      "dining": 21.8,
+      "lorong": 3.7
+    }
+  },
+  "figuran_library": {
+    "lokasi": "sprites/figuran/",
+    "varian": [
+      "figuran-a-baju-merah.png (pendek, flat)",
+      "figuran-b-baju-biru.png (panjang, smile)",
+      "figuran-c-baju-kuning.png (ikal, flat)",
+      "figuran-d-baju-hijau.png (uban, flat)",
+      "figuran-e-baju-ungu.png (kerudung, smile)",
+      "figuran-f-baju-putih.png (botak, open)",
+      "figuran-g-berdiri-baju-coklat.png (pendek)",
+      "figuran-h-berdiri-baju-pink.png (panjang)",
+      "figuran-i-berdiri-baju-abu.png (ikal)"
+    ],
+    "goyang": "lateral +-4px (duduk) / sway +-1,2 derajat (berdiri); periode duduk 2,0/2,6/3,1/2,3/2,9/3,4 dtk, fase 0,0/1,1/2,2/0,7/1,9/2,8; antrean 2,2/2,8/3,3 dtk, fase 0,4/1,6/2,5.",
+    "dipakai": "C3/C4/C19 ramai (6 duduk + 3 antrean); C28/C29/C30 sepi (1 duduk)."
+  },
+  "dandang_audit_v2": {
+    "ukuran": "SATU: (960,640,skala 1.0) di dapur; (0,0,0) = tidak ada. Tanpa 0,62x.",
+    "digotong_dipindah": "0 shot. Semua pemakaian draw_dandang_body hanya di build_kitchen().",
+    "panci_lain": "draw_panci_kecil() di build_door() (620,780) + panci di sprite wito-menutup — stainless, bergagang, jelas beda."
+  }
+}
