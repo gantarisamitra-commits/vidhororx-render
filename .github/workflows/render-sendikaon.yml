@@ -1,0 +1,105 @@
+name: Render Sendikaon Segment
+
+# Sendikaon (/hororbromuse) render farm — per-frame Python/Pillow renderer.
+# One job per segment (matrix), each job renders ONE time range from
+# staging/segments.json with staging/render.py (project-specific, vendored
+# with sendikaon_lib.py + sprites + timings). Output is video-only;
+# audio mix + concat + effects + mux stay LOCAL (see SENDIKAON.md).
+# The ZombieX workflow (render-chapter.yml) is untouched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Episode slug, e.g. tulang-di-dandang"
+        required: true
+        default: "tulang-di-dandang"
+      segment_start:
+        description: "First segment index (0-based, see staging/segments.json)"
+        required: true
+        default: "0"
+      segment_end:
+        description: "Last segment index (inclusive)"
+        required: true
+        default: "0"
+      ref:
+        description: "Branch to render from (staging branch)"
+        required: true
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Build segment matrix
+        id: plan
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          segs = json.load(open("staging/segments.json"))["segments"]
+          start = int("${{ inputs.segment_start }}")
+          end = int("${{ inputs.segment_end }}")
+          assert 0 <= start <= end < len(segs), \
+              f"range {start}..{end} out of 0..{len(segs) - 1}"
+          matrix = list(range(start, end + 1))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"matrix={json.dumps(matrix)}\n")
+              f.write(f"count={len(matrix)}\n")
+          print(f"segments {matrix} of {len(segs)}")
+          EOF
+
+  render:
+    needs: plan
+    strategy:
+      matrix:
+        segment: ${{ fromJson(needs.plan.outputs.matrix) }}
+      fail-fast: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Install ffmpeg and Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet Pillow numpy
+
+      - name: Check staging size (must stay under 20 MB)
+        run: |
+          ls -R staging
+          du -sb staging
+          python3 -c "import os; t=sum(os.path.getsize(os.path.join(r,f)) for r,_,fs in os.walk('staging') for f in fs); print(f'staging total: {t} bytes'); assert t <= 20*1024*1024, 'staging exceeds 20 MB'"
+
+      - name: Render segment
+        run: |
+          python3 render_sendikaon.py \
+            --staging staging \
+            --segment "${{ matrix.segment }}" \
+            --out "sendikaon-${{ inputs.slug }}-seg${{ matrix.segment }}.mp4"
+          ls -lh "sendikaon-${{ inputs.slug }}-seg${{ matrix.segment }}.mp4"
+          cat render-report.json
+
+      - name: Upload rendered segment
+        uses: actions/upload-artifact@v4
+        with:
+          name: sendikaon-${{ inputs.slug }}-seg${{ matrix.segment }}
+          path: |
+            sendikaon-${{ inputs.slug }}-seg${{ matrix.segment }}.mp4
+            render-report.json
+          retention-days: 1
+          if-no-files-found: error
