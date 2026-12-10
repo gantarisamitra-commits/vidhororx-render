@@ -1,0 +1,471 @@
+{
+  "total": 178.9,
+  "version": "3menit-v1",
+  "cold_open_s": 5.0,
+  "chunk_starts": [
+    5.0,
+    17.88,
+    27.77,
+    44.43,
+    57.91,
+    69.91,
+    83.03,
+    96.72,
+    111.0,
+    126.99,
+    141.63,
+    153.62,
+    164.03,
+    174.14
+  ],
+  "chunk_durations": [
+    12.08,
+    9.09,
+    15.86,
+    12.68,
+    11.2,
+    12.32,
+    12.89,
+    13.48,
+    15.19,
+    13.84,
+    11.19,
+    9.61,
+    9.31,
+    3.26
+  ],
+  "chunk_names": [
+    "tulang-nora-1-dramatic-slow.wav",
+    "tulang-nora-2-dramatic-slow.wav",
+    "tulang-nora-3-dramatic-slow.wav",
+    "tulang-nora-4-dramatic-slow.wav",
+    "tulang-nora-5-dramatic-slow.wav",
+    "tulang-rian-6-calm-normal.wav",
+    "tulang-nora-7-dramatic-slow.wav",
+    "tulang-wito-8-serious-slow.wav",
+    "tulang-nora-9-dramatic-slow.wav",
+    "tulang-nora-10-dramatic-slow.wav",
+    "tulang-rian-11-calm-normal.wav",
+    "tulang-nora-12-dramatic-slow.wav",
+    "tulang-nora-13-dramatic-slow.wav",
+    "tulang-pocong-14-whispering-slow.wav"
+  ],
+  "chunk_labels": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14"
+  ],
+  "chunk_speakers": [
+    "nora",
+    "nora",
+    "nora",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "wito",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "nora",
+    "pocong"
+  ],
+  "chunk_words": [
+    24,
+    15,
+    29,
+    22,
+    22,
+    26,
+    25,
+    26,
+    28,
+    25,
+    24,
+    18,
+    19,
+    4
+  ],
+  "chunk_segments": [
+    [
+      [
+        0.04,
+        7.66
+      ],
+      [
+        8.47,
+        12.08
+      ]
+    ],
+    [
+      [
+        0.08,
+        1.47
+      ],
+      [
+        2.16,
+        4.91
+      ],
+      [
+        5.56,
+        9.09
+      ]
+    ],
+    [
+      [
+        0.04,
+        2.62
+      ],
+      [
+        3.03,
+        4.41
+      ],
+      [
+        4.94,
+        8.43
+      ],
+      [
+        8.87,
+        13.36
+      ],
+      [
+        13.88,
+        15.86
+      ]
+    ],
+    [
+      [
+        0.3,
+        4.85
+      ],
+      [
+        6.12,
+        7.86
+      ],
+      [
+        8.27,
+        9.5
+      ],
+      [
+        10.52,
+        12.68
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.04
+      ],
+      [
+        1.41,
+        3.04
+      ],
+      [
+        3.64,
+        5.31
+      ],
+      [
+        5.87,
+        8.98
+      ],
+      [
+        9.36,
+        11.2
+      ]
+    ],
+    [
+      [
+        0.0,
+        2.77
+      ],
+      [
+        3.37,
+        6.59
+      ],
+      [
+        7.05,
+        8.44
+      ],
+      [
+        8.92,
+        11.67
+      ]
+    ],
+    [
+      [
+        0.08,
+        2.35
+      ],
+      [
+        2.81,
+        4.67
+      ],
+      [
+        5.24,
+        7.57
+      ],
+      [
+        8.15,
+        9.19
+      ],
+      [
+        9.6,
+        12.89
+      ]
+    ],
+    [
+      [
+        0.05,
+        1.67
+      ],
+      [
+        2.17,
+        4.18
+      ],
+      [
+        4.95,
+        8.92
+      ],
+      [
+        9.73,
+        11.9
+      ],
+      [
+        12.4,
+        13.48
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.75
+      ],
+      [
+        2.37,
+        4.73
+      ],
+      [
+        5.12,
+        7.61
+      ],
+      [
+        8.15,
+        10.0
+      ],
+      [
+        10.38,
+        12.46
+      ],
+      [
+        13.13,
+        14.16
+      ],
+      [
+        14.58,
+        15.19
+      ]
+    ],
+    [
+      [
+        0.04,
+        0.94
+      ],
+      [
+        1.35,
+        4.6
+      ],
+      [
+        5.0,
+        9.76
+      ],
+      [
+        10.33,
+        11.71
+      ],
+      [
+        12.27,
+        13.84
+      ]
+    ],
+    [
+      [
+        0.07,
+        1.81
+      ],
+      [
+        2.32,
+        4.87
+      ],
+      [
+        5.45,
+        6.35
+      ],
+      [
+        6.8,
+        7.72
+      ],
+      [
+        8.31,
+        11.19
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.67
+      ],
+      [
+        2.19,
+        7.76
+      ],
+      [
+        8.12,
+        9.61
+      ]
+    ],
+    [
+      [
+        0.08,
+        3.89
+      ],
+      [
+        4.25,
+        9.31
+      ]
+    ],
+    [
+      [
+        0.06,
+        1.61
+      ],
+      [
+        2.11,
+        3.26
+      ]
+    ]
+  ],
+  "gap_s": 0.8,
+  "total_speech_s": 162.0,
+  "fade_out": [
+    177.4,
+    178.9
+  ],
+  "events": {
+    "paper_c5": 58.58,
+    "bone_c10": 140.12,
+    "heartbeat_c10": 131.47,
+    "cloth_c11": 144.64,
+    "breath_c11": 150.32,
+    "lid_c12": 160.21,
+    "heartbeat_c13": 164.53
+  },
+  "insects_cuts": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      152.11570833333332,
+      154.11570833333332
+    ]
+  ],
+  "ambience_gains": {
+    "drone_59": 0.12,
+    "insects_38": 0.26,
+    "wind_03": 0.2,
+    "crowd_34": 0.15
+  },
+  "sfx": [
+    {
+      "file": "61-tutup-dandang-logam",
+      "t": 0.8,
+      "gain": 0.6,
+      "dur": 0.8,
+      "file_peak": 0.834,
+      "offset": 1.4
+    },
+    {
+      "file": "60-tulang-berderak",
+      "t": 1.5,
+      "gain": 0.7,
+      "dur": 2.2,
+      "file_peak": 1.0,
+      "offset": 0.0
+    },
+    {
+      "file": "22-kertas-dibalik",
+      "t": 58.58,
+      "gain": 0.5,
+      "dur": 1.0,
+      "file_peak": 0.699,
+      "offset": 1.5
+    },
+    {
+      "file": "60-tulang-berderak",
+      "t": 140.12,
+      "gain": 0.7,
+      "dur": 1.5,
+      "file_peak": 1.0,
+      "offset": 0.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 131.47,
+      "gain": 0.08,
+      "dur": 5.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    },
+    {
+      "file": "58-kain-berdesir",
+      "t": 144.64,
+      "gain": 0.15,
+      "dur": 1.2,
+      "file_peak": 0.973,
+      "offset": 0.0
+    },
+    {
+      "file": "35-napas-berat",
+      "t": 150.32,
+      "gain": 0.5,
+      "dur": 2.0,
+      "file_peak": 0.197,
+      "offset": 0.0
+    },
+    {
+      "file": "61-tutup-dandang-logam",
+      "t": 160.21,
+      "gain": 0.6,
+      "dur": 0.8,
+      "file_peak": 0.834,
+      "offset": 5.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 164.53,
+      "gain": 0.08,
+      "dur": 4.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    }
+  ],
+  "guardrails": {
+    "heartbeat_gain": 0.08,
+    "no_dentum": true,
+    "no_petir": true,
+    "no_flash": true,
+    "no_jumpscare": true
+  }
+}
