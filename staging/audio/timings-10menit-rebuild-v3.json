@@ -1,0 +1,1416 @@
+{
+  "total": 599.27,
+  "version": "10menit-rebuild-v3",
+  "based_on": "10menit-rebuild-v1 (mix 6A) + bisikan C33 + C22 re-render teks baru v3 (Nora, 33 kata), geser +0.15 dtk dari C23",
+  "cold_open_s": 5.0,
+  "chunk_starts": [
+    5.0,
+    18.03,
+    31.43,
+    47.72,
+    58.78,
+    71.34,
+    83.44,
+    97.54,
+    111.82,
+    126.61,
+    147.27,
+    158.91,
+    169.44,
+    179.38,
+    183.44,
+    197.67,
+    214.03,
+    227.62,
+    242.18,
+    262.53,
+    277.79,
+    297.74,
+    317.36,
+    332.17,
+    353.15,
+    369.11,
+    383.45,
+    403.53,
+    420.92,
+    427.11,
+    445.82,
+    459.86,
+    477.95,
+    493.98,
+    505.37,
+    513.17,
+    523.96,
+    542.11,
+    561.46,
+    575.08,
+    592.15
+  ],
+  "chunk_durations": [
+    12.23,
+    12.59,
+    15.49,
+    10.26,
+    11.75,
+    11.31,
+    13.29,
+    13.48,
+    14.0,
+    19.85,
+    10.85,
+    9.73,
+    9.13,
+    3.26,
+    13.43,
+    15.56,
+    12.79,
+    13.75,
+    19.56,
+    14.46,
+    19.14,
+    18.82,
+    14.01,
+    20.19,
+    15.15,
+    13.54,
+    19.28,
+    16.6,
+    5.39,
+    17.91,
+    13.24,
+    17.29,
+    15.22,
+    10.59,
+    6.99,
+    9.99,
+    17.35,
+    18.55,
+    12.81,
+    16.28,
+    5.62
+  ],
+  "chunk_names": [
+    "tulang-ch1-nora-dramatic-slow.wav",
+    "tulang-ch2-nora-dramatic-slow.wav",
+    "tulang-ch3-nora-dramatic-slow.wav",
+    "tulang-ch4-nora-dramatic-slow.wav",
+    "tulang-ch5-nora-dramatic-slow.wav",
+    "tulang-ch6-rian-calm-normal.wav",
+    "tulang-ch7-nora-dramatic-slow.wav",
+    "tulang-ch8-wito-serious-slow.wav",
+    "tulang-ch9-nora-dramatic-slow.wav",
+    "tulang-ch10-nora-dramatic-slow.wav",
+    "tulang-ch11-rian-calm-normal.wav",
+    "tulang-ch12-nora-dramatic-slow.wav",
+    "tulang-ch13-nora-dramatic-slow.wav",
+    "tulang-ch14-pocong-whispering-slow.wav",
+    "tulang-ch15-nora-dramatic-slow.wav",
+    "tulang-ch16-wito-serious-slow.wav",
+    "tulang-ch17-nora-dramatic-slow.wav",
+    "tulang-ch18-nora-dramatic-slow.wav",
+    "tulang-ch19-nora-dramatic-slow.wav",
+    "tulang-ch20-rian-calm-normal.wav",
+    "tulang-ch21-nora-dramatic-slow.wav",
+    "tulang-ch22-nora-dramatic-slow.wav",
+    "tulang-ch23-wito-serious-slow.wav",
+    "tulang-ch24-nora-dramatic-slow.wav",
+    "tulang-ch25-rian-calm-normal.wav",
+    "tulang-ch26-nora-dramatic-slow.wav",
+    "tulang-ch27-nora-dramatic-slow.wav",
+    "tulang-ch28-nora-dramatic-slow.wav",
+    "tulang-ch29-hendra-serious-slow.wav",
+    "tulang-ch30-nora-dramatic-slow.wav",
+    "tulang-ch31-nora-dramatic-slow.wav",
+    "tulang-ch32-nora-dramatic-slow.wav",
+    "tulang-ch33-nora-dramatic-slow.wav",
+    "tulang-ch34-rian-calm-normal.wav",
+    "tulang-ch35-nora-dramatic-slow.wav",
+    "tulang-ch36-nora-dramatic-slow.wav",
+    "tulang-ch37-nora-dramatic-slow.wav",
+    "tulang-ch38-nora-dramatic-slow.wav",
+    "tulang-ch39-rian-calm-normal.wav",
+    "tulang-ch40-nora-dramatic-slow.wav",
+    "tulang-ch41-nora-dramatic-slow.wav"
+  ],
+  "chunk_labels": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41"
+  ],
+  "chunk_speakers": [
+    "nora",
+    "nora",
+    "nora",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "wito",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "nora",
+    "pocong",
+    "nora",
+    "wito",
+    "nora",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "nora",
+    "wito",
+    "nora",
+    "rian",
+    "nora",
+    "nora",
+    "nora",
+    "hendra",
+    "nora",
+    "nora",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "nora",
+    "nora",
+    "nora",
+    "rian",
+    "nora",
+    "nora"
+  ],
+  "chunk_words": [
+    25,
+    26,
+    22,
+    22,
+    23,
+    25,
+    27,
+    26,
+    24,
+    35,
+    23,
+    17,
+    17,
+    4,
+    27,
+    28,
+    21,
+    24,
+    38,
+    31,
+    36,
+    33,
+    21,
+    39,
+    31,
+    29,
+    35,
+    37,
+    8,
+    29,
+    24,
+    34,
+    29,
+    24,
+    12,
+    18,
+    29,
+    34,
+    26,
+    35,
+    11
+  ],
+  "chunk_segments": [
+    [
+      [
+        0.07,
+        2.88
+      ],
+      [
+        3.56,
+        12.23
+      ]
+    ],
+    [
+      [
+        0.04,
+        2.46
+      ],
+      [
+        2.91,
+        5.17
+      ],
+      [
+        5.54,
+        8.2
+      ],
+      [
+        8.72,
+        12.59
+      ]
+    ],
+    [
+      [
+        0.3,
+        2.47
+      ],
+      [
+        3.13,
+        8.34
+      ],
+      [
+        9.19,
+        13.24
+      ],
+      [
+        13.93,
+        15.49
+      ]
+    ],
+    [
+      [
+        0.08,
+        4.12
+      ],
+      [
+        4.79,
+        7.45
+      ],
+      [
+        8.07,
+        10.26
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.04
+      ],
+      [
+        1.43,
+        3.06
+      ],
+      [
+        3.64,
+        5.41
+      ],
+      [
+        6.0,
+        11.75
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.91
+      ],
+      [
+        1.28,
+        2.8
+      ],
+      [
+        3.37,
+        8.09
+      ],
+      [
+        8.54,
+        11.31
+      ]
+    ],
+    [
+      [
+        0.08,
+        2.96
+      ],
+      [
+        3.44,
+        5.28
+      ],
+      [
+        5.88,
+        8.28
+      ],
+      [
+        8.65,
+        13.29
+      ]
+    ],
+    [
+      [
+        0.05,
+        1.67
+      ],
+      [
+        2.17,
+        4.18
+      ],
+      [
+        4.95,
+        8.92
+      ],
+      [
+        9.73,
+        11.9
+      ],
+      [
+        12.4,
+        13.48
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.77
+      ],
+      [
+        2.5,
+        8.0
+      ],
+      [
+        8.56,
+        12.93
+      ],
+      [
+        13.33,
+        14.0
+      ]
+    ],
+    [
+      [
+        0.04,
+        0.92
+      ],
+      [
+        1.45,
+        4.68
+      ],
+      [
+        5.31,
+        10.09
+      ],
+      [
+        10.69,
+        12.08
+      ],
+      [
+        12.63,
+        14.06
+      ],
+      [
+        14.6,
+        16.1
+      ],
+      [
+        16.56,
+        18.13
+      ],
+      [
+        18.49,
+        19.85
+      ]
+    ],
+    [
+      [
+        0.07,
+        1.83
+      ],
+      [
+        2.32,
+        4.83
+      ],
+      [
+        5.37,
+        6.16
+      ],
+      [
+        6.6,
+        7.47
+      ],
+      [
+        8.04,
+        10.85
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.67
+      ],
+      [
+        2.23,
+        3.91
+      ],
+      [
+        4.31,
+        9.73
+      ]
+    ],
+    [
+      [
+        0.02,
+        3.97
+      ],
+      [
+        4.32,
+        9.13
+      ]
+    ],
+    [
+      [
+        0.06,
+        1.61
+      ],
+      [
+        2.11,
+        3.26
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.17
+      ],
+      [
+        1.54,
+        3.6
+      ],
+      [
+        4.21,
+        7.22
+      ],
+      [
+        7.6,
+        9.87
+      ],
+      [
+        10.47,
+        13.43
+      ]
+    ],
+    [
+      [
+        0.06,
+        1.56
+      ],
+      [
+        2.13,
+        3.28
+      ],
+      [
+        3.89,
+        5.54
+      ],
+      [
+        6.39,
+        11.2
+      ],
+      [
+        11.85,
+        13.09
+      ],
+      [
+        13.59,
+        15.56
+      ]
+    ],
+    [
+      [
+        0.3,
+        1.32
+      ],
+      [
+        1.71,
+        3.22
+      ],
+      [
+        4.29,
+        6.09
+      ],
+      [
+        6.88,
+        10.05
+      ],
+      [
+        10.41,
+        12.79
+      ]
+    ],
+    [
+      [
+        0.07,
+        3.15
+      ],
+      [
+        3.8,
+        6.76
+      ],
+      [
+        7.12,
+        10.53
+      ],
+      [
+        11.0,
+        12.79
+      ],
+      [
+        13.16,
+        13.75
+      ]
+    ],
+    [
+      [
+        0.04,
+        5.65
+      ],
+      [
+        6.25,
+        9.76
+      ],
+      [
+        10.34,
+        16.46
+      ],
+      [
+        17.02,
+        17.78
+      ],
+      [
+        18.16,
+        19.56
+      ]
+    ],
+    [
+      [
+        0.04,
+        2.54
+      ],
+      [
+        3.13,
+        6.05
+      ],
+      [
+        6.62,
+        8.65
+      ],
+      [
+        9.15,
+        10.62
+      ],
+      [
+        11.12,
+        14.46
+      ]
+    ],
+    [
+      [
+        0.04,
+        3.86
+      ],
+      [
+        4.51,
+        5.68
+      ],
+      [
+        6.13,
+        11.16
+      ],
+      [
+        11.78,
+        16.41
+      ],
+      [
+        16.98,
+        19.14
+      ]
+    ],
+    [
+      [
+        0.26,
+        4.58
+      ],
+      [
+        5.13,
+        7.43
+      ],
+      [
+        8.27,
+        10.36
+      ],
+      [
+        11.13,
+        15.12
+      ],
+      [
+        15.62,
+        18.82
+      ]
+    ],
+    [
+      [
+        0.04,
+        0.68
+      ],
+      [
+        1.26,
+        2.83
+      ],
+      [
+        3.52,
+        6.65
+      ],
+      [
+        7.3,
+        8.8
+      ],
+      [
+        9.38,
+        10.67
+      ],
+      [
+        11.31,
+        12.33
+      ],
+      [
+        12.93,
+        14.01
+      ]
+    ],
+    [
+      [
+        0.04,
+        2.39
+      ],
+      [
+        2.84,
+        5.2
+      ],
+      [
+        5.85,
+        7.79
+      ],
+      [
+        8.15,
+        8.89
+      ],
+      [
+        9.51,
+        12.25
+      ],
+      [
+        12.71,
+        14.43
+      ],
+      [
+        15.08,
+        15.98
+      ],
+      [
+        16.34,
+        17.6
+      ],
+      [
+        18.07,
+        20.19
+      ]
+    ],
+    [
+      [
+        0.07,
+        1.98
+      ],
+      [
+        2.55,
+        6.1
+      ],
+      [
+        6.63,
+        7.97
+      ],
+      [
+        8.46,
+        9.89
+      ],
+      [
+        10.35,
+        12.82
+      ],
+      [
+        13.34,
+        15.15
+      ]
+    ],
+    [
+      [
+        0.04,
+        3.91
+      ],
+      [
+        4.31,
+        11.33
+      ],
+      [
+        11.85,
+        13.54
+      ]
+    ],
+    [
+      [
+        0.04,
+        2.21
+      ],
+      [
+        2.81,
+        13.69
+      ],
+      [
+        14.3,
+        19.28
+      ]
+    ],
+    [
+      [
+        0.04,
+        3.16
+      ],
+      [
+        3.82,
+        8.09
+      ],
+      [
+        8.55,
+        11.41
+      ],
+      [
+        11.88,
+        16.6
+      ]
+    ],
+    [
+      [
+        0.04,
+        0.6
+      ],
+      [
+        1.16,
+        3.41
+      ],
+      [
+        3.94,
+        5.39
+      ]
+    ],
+    [
+      [
+        0.26,
+        3.81
+      ],
+      [
+        4.37,
+        8.55
+      ],
+      [
+        9.07,
+        9.71
+      ],
+      [
+        10.32,
+        13.84
+      ],
+      [
+        14.3,
+        15.62
+      ],
+      [
+        16.28,
+        17.91
+      ]
+    ],
+    [
+      [
+        0.04,
+        1.67
+      ],
+      [
+        2.13,
+        4.41
+      ],
+      [
+        4.78,
+        6.24
+      ],
+      [
+        6.84,
+        8.55
+      ],
+      [
+        9.05,
+        13.24
+      ]
+    ],
+    [
+      [
+        0.04,
+        2.04
+      ],
+      [
+        2.73,
+        5.3
+      ],
+      [
+        5.9,
+        7.66
+      ],
+      [
+        8.23,
+        13.58
+      ],
+      [
+        13.95,
+        17.29
+      ]
+    ],
+    [
+      [
+        0.04,
+        3.92
+      ],
+      [
+        4.48,
+        7.93
+      ],
+      [
+        8.46,
+        8.88
+      ],
+      [
+        9.34,
+        15.22
+      ]
+    ],
+    [
+      [
+        0.0,
+        1.97
+      ],
+      [
+        2.46,
+        2.71
+      ],
+      [
+        3.15,
+        3.92
+      ],
+      [
+        4.45,
+        7.48
+      ],
+      [
+        7.97,
+        9.15
+      ],
+      [
+        9.62,
+        10.59
+      ]
+    ],
+    [
+      [
+        0.07,
+        1.1
+      ],
+      [
+        1.48,
+        3.65
+      ],
+      [
+        4.29,
+        6.99
+      ]
+    ],
+    [
+      [
+        0.08,
+        1.55
+      ],
+      [
+        1.99,
+        4.3
+      ],
+      [
+        4.65,
+        9.99
+      ]
+    ],
+    [
+      [
+        0.07,
+        2.76
+      ],
+      [
+        3.16,
+        4.68
+      ],
+      [
+        5.24,
+        6.8
+      ],
+      [
+        7.16,
+        8.53
+      ],
+      [
+        9.06,
+        12.07
+      ],
+      [
+        12.63,
+        13.28
+      ],
+      [
+        13.8,
+        14.27
+      ],
+      [
+        14.83,
+        15.32
+      ],
+      [
+        15.86,
+        17.35
+      ]
+    ],
+    [
+      [
+        0.05,
+        1.31
+      ],
+      [
+        1.73,
+        5.99
+      ],
+      [
+        6.45,
+        8.46
+      ],
+      [
+        9.08,
+        12.5
+      ],
+      [
+        13.05,
+        15.88
+      ],
+      [
+        16.26,
+        18.55
+      ]
+    ],
+    [
+      [
+        0.07,
+        2.4
+      ],
+      [
+        2.93,
+        5.85
+      ],
+      [
+        6.3,
+        7.1
+      ],
+      [
+        7.63,
+        8.52
+      ],
+      [
+        8.95,
+        12.81
+      ]
+    ],
+    [
+      [
+        0.04,
+        3.68
+      ],
+      [
+        4.4,
+        7.08
+      ],
+      [
+        7.45,
+        9.87
+      ],
+      [
+        10.52,
+        16.28
+      ]
+    ],
+    [
+      [
+        0.07,
+        2.37
+      ],
+      [
+        2.94,
+        5.62
+      ]
+    ]
+  ],
+  "gap_s": 0.8,
+  "total_speech_s": 560.77,
+  "fade_out": [
+    597.77,
+    599.27
+  ],
+  "events": {
+    "paper_c5": 59.48,
+    "bone_c10": 139.8,
+    "heartbeat_c10": 131.1,
+    "cloth_c11": 150.3,
+    "breath_c11": 155.62,
+    "lid_c12": 164.79,
+    "heartbeat_c13": 169.94,
+    "paper_c15": 190.6,
+    "clock_c18": 231.54,
+    "drag_c20": 268.5,
+    "drip_c21": 288.04,
+    "switch_c21": 292.04,
+    "lid_c22": 312.45,
+    "key_c22": 316.45,
+    "cloth_c25": 354.15,
+    "breath_c25": 365.8,
+    "heartbeat_c26": 369.61,
+    "clock_c30": 437.5,
+    "steps_c30": 428.65,
+    "creak_c32": 467.15,
+    "steps_c36": 513.67,
+    "bone_c37": 531.98,
+    "bone_c38": 555.79,
+    "heartbeat_c38": 542.61,
+    "heartbeat_c39": 561.46,
+    "heartbeat_c40": 575.08
+  },
+  "insects_cuts": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      157.41,
+      159.41
+    ],
+    [
+      332.17,
+      334.17
+    ],
+    [
+      477.95,
+      479.95
+    ]
+  ],
+  "ambience_gains": {
+    "amb62": 0.15,
+    "insects_38": 0.26,
+    "wind_03": 0.2,
+    "crowd_34": 0.15
+  },
+  "sfx": [
+    {
+      "file": "61-tutup-dandang-logam",
+      "t": 0.8,
+      "gain": 0.6,
+      "dur": 0.8,
+      "file_peak": 0.834,
+      "offset": 1.4
+    },
+    {
+      "file": "60-tulang-berderak",
+      "t": 1.5,
+      "gain": 0.7,
+      "dur": 2.2,
+      "file_peak": 1.0,
+      "offset": 0.0
+    },
+    {
+      "file": "22-kertas-dibalik",
+      "t": 59.48,
+      "gain": 0.5,
+      "dur": 1.0,
+      "file_peak": 0.699,
+      "offset": 1.5
+    },
+    {
+      "file": "60-tulang-berderak",
+      "t": 139.8,
+      "gain": 0.7,
+      "dur": 1.5,
+      "file_peak": 1.0,
+      "offset": 0.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 131.1,
+      "gain": 0.08,
+      "dur": 5.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    },
+    {
+      "file": "58-kain-berdesir",
+      "t": 150.3,
+      "gain": 0.15,
+      "dur": 1.2,
+      "file_peak": 0.973,
+      "offset": 0.0
+    },
+    {
+      "file": "35-napas-berat",
+      "t": 155.62,
+      "gain": 0.5,
+      "dur": 2.0,
+      "file_peak": 0.197,
+      "offset": 0.0
+    },
+    {
+      "file": "61-tutup-dandang-logam",
+      "t": 164.79,
+      "gain": 0.6,
+      "dur": 0.8,
+      "file_peak": 0.834,
+      "offset": 5.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 169.94,
+      "gain": 0.08,
+      "dur": 4.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    },
+    {
+      "file": "22-kertas-dibalik",
+      "t": 190.6,
+      "gain": 0.5,
+      "dur": 1.0,
+      "file_peak": 0.699,
+      "offset": 1.5
+    },
+    {
+      "file": "20-detak-jam",
+      "t": 231.54,
+      "gain": 1.5,
+      "dur": 2.0,
+      "file_peak": 0.059,
+      "offset": 0.0
+    },
+    {
+      "file": "45-kain-diseret",
+      "t": 268.5,
+      "gain": 0.7,
+      "dur": 3.2,
+      "file_peak": 0.17,
+      "offset": 0.0
+    },
+    {
+      "file": "36-tetesan-air",
+      "t": 288.04,
+      "gain": 2.0,
+      "dur": 3.0,
+      "file_peak": 0.034,
+      "offset": 0.0
+    },
+    {
+      "file": "57-sakelar-lampu",
+      "t": 292.04,
+      "gain": 0.15,
+      "dur": 0.5,
+      "file_peak": 0.983,
+      "offset": 0.0
+    },
+    {
+      "file": "61-tutup-dandang-logam",
+      "t": 312.45,
+      "gain": 0.6,
+      "dur": 0.8,
+      "file_peak": 0.834,
+      "offset": 5.0
+    },
+    {
+      "file": "54-kunci-pintu",
+      "t": 316.45,
+      "gain": 0.35,
+      "dur": 0.8,
+      "file_peak": 0.442,
+      "offset": 0.0
+    },
+    {
+      "file": "58-kain-berdesir",
+      "t": 354.15,
+      "gain": 0.15,
+      "dur": 1.2,
+      "file_peak": 0.973,
+      "offset": 0.0
+    },
+    {
+      "file": "35-napas-berat",
+      "t": 365.8,
+      "gain": 0.35,
+      "dur": 2.0,
+      "file_peak": 0.197,
+      "offset": 0.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 369.61,
+      "gain": 0.08,
+      "dur": 5.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    },
+    {
+      "file": "20-detak-jam",
+      "t": 437.5,
+      "gain": 2.5,
+      "dur": 3.0,
+      "file_peak": 0.059,
+      "offset": 0.0
+    },
+    {
+      "file": "39-langkah-pelan",
+      "t": 428.65,
+      "gain": 2.0,
+      "dur": 4.0,
+      "file_peak": 0.046,
+      "offset": 0.0
+    },
+    {
+      "file": "24-derit-pintu",
+      "t": 467.15,
+      "gain": 0.5,
+      "dur": 1.4,
+      "file_peak": 0.503,
+      "offset": 0.0
+    },
+    {
+      "file": "39-langkah-pelan",
+      "t": 513.67,
+      "gain": 2.0,
+      "dur": 4.0,
+      "file_peak": 0.046,
+      "offset": 0.0
+    },
+    {
+      "file": "60-tulang-berderak",
+      "t": 531.98,
+      "gain": 0.7,
+      "dur": 1.5,
+      "file_peak": 1.0,
+      "offset": 0.0
+    },
+    {
+      "file": "60-tulang-berderak",
+      "t": 555.79,
+      "gain": 0.6,
+      "dur": 1.5,
+      "file_peak": 1.0,
+      "offset": 0.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 542.61,
+      "gain": 0.08,
+      "dur": 5.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 561.46,
+      "gain": 0.08,
+      "dur": 4.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    },
+    {
+      "file": "13-detak-jantung",
+      "t": 575.08,
+      "gain": 0.08,
+      "dur": 4.0,
+      "file_peak": 0.869,
+      "offset": 0.0
+    }
+  ],
+  "voice_events": [
+    {
+      "id": "whisper_c33_pemanggil",
+      "file": "tulang-ch33-pemanggil-whispering-slow.wav",
+      "raw_file": "tulang-ch33-pemanggil-whispering-slow-raw.wav",
+      "voice": "maya",
+      "style": "whispering",
+      "pace": "slow",
+      "pitch_factor": 0.95,
+      "gain_db": -5.0,
+      "text": "Rian... Rian...",
+      "t_start": 485.88,
+      "t_end": 488.07,
+      "dur_trimmed_s": 2.19,
+      "rms_dbfs": -23.4,
+      "bed_c33_rms_dbfs": -34.8,
+      "above_bed_db": 11.4,
+      "placement_note": "tepat setelah Nora '...memanggil namanya.' (akhir segmen ke-2 C33, 485.88 dtk setelah geser +0.15 dtk v3b); 'Rian' #1 bersih 0.53 dtk sebelum Nora lanjut 'Pelan.'"
+    }
+  ],
+  "guardrails": {
+    "heartbeat_gain": 0.08,
+    "no_dentum": true,
+    "no_petir": true,
+    "no_flash": true,
+    "no_jumpscare": true,
+    "creak_24_only_c32": true,
+    "c33_call_not_rendered": false,
+    "c33_whisper_rendered": true,
+    "c0_two_sfx_kept_p6": true,
+    "c30_no_creak_p10": true
+  }
+}
