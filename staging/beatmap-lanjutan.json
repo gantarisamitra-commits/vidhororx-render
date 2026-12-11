@@ -1,0 +1,1107 @@
+{
+ "project": "hororidtumbal-tulang-di-dandang-episode-penuh",
+ "title": "TULANG DI DANDANG! Surat Karyawan Resto yang Kuasanya Bukan dari Dapur",
+ "format": "1920x1080 24fps",
+ "subtitle": "ON (semua teks PUTIH, DejaVu Sans Bold 33px, stroke hitam 2px)",
+ "watermark": false,
+ "version": "lanjutan-1 (C42-C73, sambungan v5 LOCKED C0-C41)",
+ "duration_target_s": 1200,
+ "duration_estimated_s": 1240.8,
+ "duration_v5_measured_s": 573.71,
+ "duration_lanjutan_estimated_s": 667.1,
+ "wpm_measured": 115.8,
+ "words_per_sec_measured": 1.635,
+ "gap_allowance_s_per_chunk": 0.8,
+ "word_count": {
+  "lanjutan_c42_c73": 1091,
+  "total_episode_penuh": 2018
+ },
+ "trim_rule": "Kalau durasi nyata render melar di atas 1260 dtk, potong kata dari chunk Nora C67 dulu, lalu C60 — jangan percepat pace, jangan biarkan melar.",
+ "bed": {
+  "drone": "62-ambience-dalam gain 0,15",
+  "insects": "38-serangga-malam gain 0,26",
+  "wind": "03-angin-malam gain 0,20"
+ },
+ "camera_rule": "Default DIAM (statis). Shot ganti maks 8 dtk; momen kunci (C54-C55 penampakan penuh) boleh tahan 50-60 dtk. Nudge berdenyut DILARANG total.",
+ "dandang_kanonik": {
+  "badan_px": 406,
+  "rim_y": 630,
+  "dasar_y": 990,
+  "tengah_x": 960,
+  "tutup_px": "415x90"
+ },
+ "tulang_preset": {
+  "kecil": "130x13 px",
+  "besar": "340x30 px (2,6x/2,3x); goresan = 3 garis samar diagonal, BUKAN teks terbaca"
+ },
+ "jam_dinamis": {
+  "alur_lanjutan": [
+   "01:05 (C42)",
+   "01:20 (C47)",
+   "21:00 malam ketiga (C49)",
+   "00:15 (C53)",
+   "21:00 Jumat Kliwon (C62)",
+   "00:00 Jumat Kliwon (C64)",
+   "00:07 (C69)"
+  ],
+  "cut_jam_total_lanjutan": 7
+ },
+ "lighting_floor_yavg": {
+  "target_minimum": 45,
+  "diukur_di": "BASE/still pra-efek (kotak dinding)"
+ },
+ "layering_terkunci": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek; elemen lantai TIDAK BOLEH di atas badan karakter",
+ "forbidden": [
+  "jumpscare",
+  "flash",
+  "scale-jump",
+  "nudge berdenyut",
+  "onomatope diucapkan",
+  "dentum kecuali 1x di C59",
+  "wajah pocong detail penuh"
+ ],
+ "penampakan_episode_penuh": [
+  {
+   "n": 1,
+   "mode": "kilasan",
+   "chunk": "C11 (v5)",
+   "posisi_pct": 12.7
+  },
+  {
+   "n": 2,
+   "mode": "parsial",
+   "chunk": "C24-C25 (v5)",
+   "posisi_pct": "27.0-30.1"
+  },
+  {
+   "n": 3,
+   "mode": "penuh",
+   "chunk": "C54-C55",
+   "posisi_pct": 65.0,
+   "tahan_dtk": "50-55"
+  },
+  {
+   "n": 4,
+   "mode": "twist (kilasan distant-v3)",
+   "chunk": "C68-C70, puncak C70",
+   "posisi_pct": 91.2
+  }
+ ],
+ "dentum": "TEPAT 1x di seluruh video penuh, di C59 setelah pengakuan (15-dentum-rendah); v5 dentum 0",
+ "keputusan": {
+  "cap_pocong": "0 baris di lanjutan (total episode penuh tetap 1 baris, C14) — penampakan penuh diam, memaksa pengakuan lewat kehadiran",
+  "pemanggil_maya": "TIDAK dipakai lagi — panggilan C33 sudah dijawab + dilanggar",
+  "jembatan": "Black fade v5 DIPERTAHANKAN sebagai jeda bab; C42 jangkar waktu 01:05 + dapur",
+  "benang_saku": "DIJANGKAR ULANG narasi/dialog: C45, C48, C61, C69 (tulang kecil kembali di twist)"
+ },
+ "chunks": [
+  {
+   "id": "C42",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam itu belum selesai. Jam satu lewat lima menit, Rian masih berdiri di dapur, tulang besar itu masih di tangannya. Dan dari ruang makan, langkah Pak Hendra mendekat. Pelan. Tidak terburu-buru. Seperti orang yang sudah lama menunggu malam ini tiba. Tidak ada yang menyapa.",
+   "words": 44,
+   "t_start": 573.7,
+   "t_end": 600.6,
+   "visual": "Medium dapur, Rian memegang tulang besar; Hendra masuk dari ruang makan; jangkar bab baru setelah black fade v5",
+   "shot": "medium dapur",
+   "camera": "STATIS",
+   "pose": "Rian berdiri-memegang-tulang; Hendra berjalan-masuk-pelan",
+   "highlight": "jam 01:05 + tulang besar",
+   "sfx": [
+    "39-langkah-pelan",
+    "62-ambience-dalam 0,15",
+    "38-serangga-malam sangat pelan"
+   ],
+   "trace": {
+    "karakter": "Rian + Hendra (kanan menghadap kiri)",
+    "objek": "Tulang besar 340x30 px; jam dinding 01:05",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Langkah pelan Hendra; bed 62 + serangga sangat pelan",
+    "cahaya": "Lampu gantung dapur + wash dapur; dinding min 45",
+    "kontinuitas": "Lanjut C41 (tulang di tangan Rian, jam ~01:00 -> 01:05); black fade v5 = jeda bab",
+    "emosi": "Tegang-menunggu",
+    "suara": "Nora dramatic slow",
+    "transisi": "Black fade v5 -> medium dapur",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "01:05",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C43",
+   "speaker": "Pak Hendra",
+   "voice": "sam serious slow",
+   "text": "Letakkan tulang itu, Rian. Malam ini, jangan bawa pulang apa pun dari dapur ini. Apa yang sudah dicatat di sini, biarlah tetap di sini.",
+   "words": 24,
+   "t_start": 600.6,
+   "t_end": 615.3,
+   "visual": "Two-shot Hendra-Rian saling berhadapan; Hendra dingin menatap tulang",
+   "shot": "two-shot",
+   "camera": "STATIS",
+   "pose": "Hendra dingin-melarang; Rian memegang-tulang",
+   "highlight": "tulang besar",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra kanan menghadap kiri; Rian kiri menghadap kanan; tremble tipis saat bicara",
+    "objek": "Tulang besar di tangan Rian",
+    "kamera": "STATIS; two-shot diam",
+    "sfx": "Dialog kering; tanpa SFX diskrit baru",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Hendra muncul pertama kali sejak C30; nada dingin sama seperti C29",
+    "emosi": "Dingin-mengancam pelan",
+    "suara": "Hendra sam serious slow, DRAMATIS",
+    "transisi": "Medium -> two-shot",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C44",
+   "speaker": "Rian (dalam hati)",
+   "voice": "jon calm slow gain -3 dB",
+   "text": "Tangan saya gemetar. Tulang itu dingin, tapi nama saya di permukaannya terasa hangat. Seperti baru saja ditulis.",
+   "words": 17,
+   "t_start": 615.3,
+   "t_end": 625.7,
+   "visual": "Close-up tangan Rian + tulang besar; goresan 3 garis samar",
+   "shot": "close-up tangan + tulang",
+   "camera": "STATIS",
+   "pose": "Rian menatap-tulang-di-telapak-tangan",
+   "highlight": "tulang besar",
+   "sfx": [
+    "13-detak-jantung pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian close-up; tremble tangan",
+    "objek": "Tulang besar 340x30 px; goresan BUKAN teks terbaca",
+    "kamera": "STATIS",
+    "sfx": "Detak jantung pelan",
+    "cahaya": "Cahaya lampu di tulang; glow dingin tipis",
+    "kontinuitas": "Nama Rian di tulang (C39-C41); 'baru saja ditulis' = jangkar ke C57",
+    "emosi": "Takut-heran",
+    "suara": "Rian jon calm slow, inner monolog, gain -3 dB",
+    "transisi": "Two-shot -> close-up",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C45",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Pak Hendra tidak menatap tulang besar itu. Matanya berhenti di saku celana Rian. Di sana, tulang kecil dari lorong itu masih tersimpan. Kecil, tapi lebih berat dari seharusnya. Dan malam ini, saku itu terasa lebih berat lagi.",
+   "words": 37,
+   "t_start": 625.7,
+   "t_end": 648.3,
+   "visual": "Close-up saku Rian; Hendra menatap saku — jangkar ulang benang saku C27-C31",
+   "shot": "close-up saku",
+   "camera": "STATIS",
+   "pose": "Hendra menatap-saku; Rian gugup-pegang-saku",
+   "highlight": "saku + tulang kecil",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra + Rian; Hendra tahu tulang kecil ada di saku",
+    "objek": "Tulang kecil 130x13 px di saku (tidak terlihat, dijaga narasi)",
+    "kamera": "STATIS",
+    "sfx": "Bed rendah; tanpa SFX diskrit baru",
+    "cahaya": "Lampu gantung dapur; glow dingin tipis di saku",
+    "kontinuitas": "Tulang kecil lorong C26-C27, disimpan di saku C27, 'lebih berat' C31 — DIJANGKAR ULANG",
+    "emosi": "Curiga-tegang",
+    "suara": "Nora dramatic slow",
+    "transisi": "Close-up tangan -> close-up saku",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C46",
+   "speaker": "Pak Hendra",
+   "voice": "sam serious slow",
+   "text": "Kau sudah melihat terlalu banyak malam ini. Pulanglah. Tidurlah. Dan besok, jangan datang dengan pertanyaan. Datanglah seperti biasa, atau jangan datang sama sekali.",
+   "words": 23,
+   "t_start": 648.3,
+   "t_end": 662.4,
+   "visual": "Two-shot; Hendra berbalik, berjalan menjauh (punggung ke kamera — BOLEH, adegan pergi)",
+   "shot": "two-shot",
+   "camera": "STATIS",
+   "pose": "Hendra dingin-memerintah lalu berjalan-pergi-punggung",
+   "highlight": "Hendra",
+   "sfx": [
+    "39-langkah-pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra kanan menghadap kiri lalu punggung; Rian diam",
+    "objek": "Pintu keluar (latar)",
+    "kamera": "STATIS",
+    "sfx": "Langkah menjauh",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Hendra pergi seperti C30 (ke pintu keluar), tanpa menunggu jawaban",
+    "emosi": "Dingin-menutup",
+    "suara": "Hendra sam serious slow, DRAMATIS",
+    "transisi": "Two-shot -> Hendra pergi",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C47",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Jam satu lewat dua puluh menit, Rian berjalan pulang melewati jalan yang sepi. Di sakunya, tulang kecil itu terasa dingin menembus kain. Di belakangnya, resto itu masih menyala. Tapi tidak ada satu pun suara dari dalamnya.",
+   "words": 36,
+   "t_start": 662.4,
+   "t_end": 684.4,
+   "visual": "Wide jalan sepi malam, Rian berjalan menjauh; resto menyala di belakang",
+   "shot": "wide jalan malam",
+   "camera": "STATIS",
+   "pose": "Rian berjalan-pulang-gelisah",
+   "highlight": "jam 01:20 + resto menyala",
+   "sfx": [
+    "38-serangga-malam pelan",
+    "03-angin-malam pelan",
+    "62-ambience-dalam 0,15"
+   ],
+   "trace": {
+    "karakter": "Rian berjalan menjauh (punggung, adegan pergi)",
+    "objek": "Jam dinding 01:20 (cut); resto di latar",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Serangga + angin malam kembali pelan",
+    "cahaya": "Lampu jalan redup; dinding min 45 (interior tidak berlaku di eksterior singkat ini)",
+    "kontinuitas": "Jam 01:05 -> 01:20; tulang kecil masih di saku",
+    "emosi": "Sepi-tidak tenang",
+    "suara": "Nora dramatic slow",
+    "transisi": "Dapur -> wide jalan",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "01:20",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C48",
+   "speaker": "Rian (kutipan surat)",
+   "voice": "jon calm slow",
+   "text": "Saya meletakkan tulang kecil itu di atas meja, di samping surat yang belum selesai saya tulis. Semalaman saya tidak bisa tidur. Setiap kali saya memejamkan mata, saya mendengar suara tulang berderak dari dapur yang sudah jauh di belakang saya.",
+   "words": 39,
+   "t_start": 684.4,
+   "t_end": 708.3,
+   "visual": "Close-up surat/amplop + tulang kecil di atas meja (callback C5/C15)",
+   "shot": "close-up surat + tulang kecil",
+   "camera": "STATIS",
+   "pose": "Rian menulis-surat-gelisah (tangan + surat, tanpa wajah penuh)",
+   "highlight": "surat + tulang kecil",
+   "sfx": [
+    "22-kertas-dibalik (SATU bunyi)",
+    "60-tulang-berderak pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian (kutipan surat, framing C)",
+    "objek": "Amplop + tulisan tangan; tulang kecil 130x13 px di meja",
+    "kamera": "STATIS",
+    "sfx": "Kertas dibalik 1x; tulang berderak pelan (suara yang didengar Rian)",
+    "cahaya": "Lampu meja hangat; dinding min 45",
+    "kontinuitas": "Tulang kecil dari saku (C45) kini di meja — jangkar ulang benang saku",
+    "emosi": "Gelisah-tidak bisa tidur",
+    "suara": "Rian jon calm slow, monolog surat dramatis",
+    "transisi": "Wide jalan -> close-up surat",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C49",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam ketiga, jam sembilan malam, resto itu sepi. Tidak ada antrean di trotoar. Tidak ada piring kosong menumpuk. Dan di dapur, tidak ada Pak Wito. Kursi di sudut dapur itu kosong, seperti sudah lama tidak diduduki siapa pun.",
+   "words": 38,
+   "t_start": 708.3,
+   "t_end": 731.5,
+   "visual": "Wide ruang makan sepi (1 figuran duduk jauh); kursi kosong di sudut dapur",
+   "shot": "wide ruang makan sepi",
+   "camera": "STATIS",
+   "pose": "Rian masuk-resto-gelisah; kursi kosong",
+   "highlight": "jam 21:00 + kursi kosong",
+   "sfx": [
+    "62-ambience-dalam 0,15",
+    "38-serangga-malam sangat pelan"
+   ],
+   "trace": {
+    "karakter": "Rian; Wito TIDAK ADA (harga pertama, tersirat)",
+    "objek": "Jam dinding 21:00; kursi kosong sudut dapur",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Bed + serangga sangat pelan; resto sepi = tanpa keramaian 34",
+    "cahaya": "Lampu gantung + lampu meja; dinding min 45",
+    "kontinuitas": "Malam ketiga (v5: malam pertama C6-C14, malam kedua C15-C41); resto ramai C3/C19 -> sepi; Wito pamit C24 'bergegas tanpa menoleh'",
+    "emosi": "Sepi-janggal",
+    "suara": "Nora dramatic slow",
+    "transisi": "Close-up surat -> wide ruang makan",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "21:00",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C50",
+   "speaker": "Pak Hendra",
+   "voice": "sam serious slow",
+   "text": "Pak Wito sudah tidak bekerja di sini lagi. Jangan tanyakan ke mana dia pergi. Di resto ini, orang yang pergi tidak pernah kembali untuk menjelaskan.",
+   "words": 25,
+   "t_start": 731.5,
+   "t_end": 746.8,
+   "visual": "Medium Hendra di dekat papan menu (tetap kosong)",
+   "shot": "medium Hendra + papan menu",
+   "camera": "STATIS",
+   "pose": "Hendra berdiri-dingin-papan-menu",
+   "highlight": "papan menu kosong",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra kanan menghadap kiri; tremble tipis",
+    "objek": "Papan menu kosong (glow tipis)",
+    "kamera": "STATIS",
+    "sfx": "Dialog kering; tanpa SFX diskrit baru",
+    "cahaya": "Lampu gantung ruang makan; dinding min 45",
+    "kontinuitas": "Wito hilang (C49); Hendra tidak menjelaskan — pengakuan dicadangkan ke C56",
+    "emosi": "Dingin-menutup",
+    "suara": "Hendra sam serious slow, DRAMATIS",
+    "transisi": "Wide -> medium Hendra",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C51",
+   "speaker": "Rian (dalam hati)",
+   "voice": "jon calm slow gain -3 dB",
+   "text": "Celemek Pak Wito masih tergantung di paku dekat pintu dapur. Masih ada noda kuah di ujungnya. Seperti dia baru saja melepasnya, lalu tidak pernah kembali mengambilnya.",
+   "words": 26,
+   "t_start": 746.8,
+   "t_end": 762.7,
+   "visual": "Close-up celemek tergantung di paku dekat pintu dapur",
+   "shot": "close-up celemek",
+   "camera": "STATIS",
+   "pose": "Rian menatap-celemek-lama",
+   "highlight": "celemek Wito",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian close-up; Wito hanya lewat benda",
+    "objek": "Celemek + paku + noda kuah (objek bukti)",
+    "kamera": "STATIS",
+    "sfx": "Bed rendah; tanpa SFX diskrit baru",
+    "cahaya": "Lampu kecil pintu dapur; glow tipis di celemek",
+    "kontinuitas": "Wito pergi tanpa pamit (C24); celemek tertinggal = dia tidak berencana pergi",
+    "emosi": "Heran-ngeri pelan",
+    "suara": "Rian jon calm slow, inner monolog, gain -3 dB",
+    "transisi": "Medium Hendra -> close-up celemek",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C52",
+   "speaker": "Rian (kutipan surat)",
+   "voice": "jon calm slow",
+   "text": "Saya memutuskan pulang sebelum tengah malam. Tapi pintu dapur itu sudah terkunci dari dalam. Padahal tidak ada yang menguncinya. Dan kunci itu, saya lihat sendiri, masih tergantung di paku, di samping celemek Pak Wito.",
+   "words": 34,
+   "t_start": 762.7,
+   "t_end": 783.5,
+   "visual": "Medium pintu dapur terkunci; kunci tergantung di paku di samping celemek",
+   "shot": "medium pintu dapur",
+   "camera": "STATIS",
+   "pose": "Rian menatap-pintu-diam",
+   "highlight": "pintu dapur + kunci",
+   "sfx": [
+    "54-kunci-pintu (SATU bunyi)",
+    "13-detak-jantung pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian; tidak ada yang mengunci (pintu terkunci sendiri)",
+    "objek": "Pintu dapur terkunci dari dalam; kunci di paku",
+    "kamera": "STATIS",
+    "sfx": "Kunci 1x; detak jantung pelan",
+    "cahaya": "Lampu kecil pintu dapur; dinding min 45",
+    "kontinuitas": "Callback C22 (Wito mengunci dari dalam) — kini kunci sudah tidak mengunci apa-apa; pintu terkunci sendiri",
+    "emosi": "Terjebak",
+    "suara": "Rian jon calm slow, monolog surat dramatis",
+    "transisi": "Close-up celemek -> medium pintu",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C53",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Jam dua belas lewat lima belas menit, serangga di luar mendadak berhenti. Angin berhenti. Dapur itu menjadi sunyi sekali. Rian berdiri di tengah dapur, sendirian. Dan dia tahu, malam ini, dia tidak sendirian. Tidak ada suara langkah.",
+   "words": 37,
+   "t_start": 783.5,
+   "t_end": 806.1,
+   "visual": "Wide dapur sepi; HENING disengaja SEBELUM penampakan penuh",
+   "shot": "wide dapur",
+   "camera": "STATIS",
+   "pose": "Rian berdiri-diam-sendirian",
+   "highlight": "jam 00:15",
+   "sfx": [
+    "38-serangga-malam DIPOTONG 2 dtk",
+    "03-angin-malam DIPOTONG",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian sendirian di tengah dapur",
+    "objek": "Jam dinding 00:15; dandang tertutup + kain di tutup",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Serangga + angin DIPOTONG (hening sebelum penampakan penuh)",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Jam 21:00 -> 00:15; pintu terkunci (C52) = Rian tidak bisa pulang",
+    "emosi": "Sunyi-tegang: hening sebelum reveal",
+    "suara": "Nora dramatic slow; hening = SFX terkuat",
+    "transisi": "Medium pintu -> wide dapur",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "00:15",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C54",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Di ujung ruang makan, di balik uap tipis dari dapur, sosok putih itu berdiri. Kain kafannya putih kusam, menjuntai sampai ke lantai. Lengan menyilang di dada. Wajahnya tertutup penuh. Dia tidak bergerak. Dia hanya berdiri di sana, menghadap ke arah Pak Hendra.",
+   "words": 42,
+   "t_start": 806.1,
+   "t_end": 831.8,
+   "visual": "Medium ruang makan + pocong-standing-v3 penuh badan di ujung ruang makan — PENAMPARAN PENUH dimulai (65,0% durasi penuh)",
+   "shot": "medium ruang makan + pocong",
+   "camera": "STATIS (tahan shot)",
+   "pose": "Pocong standing-v3 BERDIRI DIAM (55-65% tinggi frame); Hendra pucat",
+   "highlight": "pocong + uap",
+   "sfx": [
+    "58-kain-berdesir SANGAT pelan",
+    "35-napas-berat SANGAT pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Pocong v3: kafan putih kusam, 3 ikatan, wajah tertutup penuh, kolom sempit, lengan menyilang di dada; Hendra menghadap pocong",
+    "objek": "Uap tipis dapur; dandang di latar",
+    "kamera": "STATIS; shot DITAHAN — diamnya disengaja",
+    "sfx": "Kain berdesir + napas berat SANGAT pelan; TANPA dentum/flash",
+    "cahaya": "Glow dingin tipis di ujung ruang makan; dinding min 45",
+    "kontinuitas": "Penampakan ke-3 episode penuh (kilasan C11, parsial C24-C25, penuh C54); pocong menghadap Hendra, bukan Rian",
+    "emosi": "Mencekam-diam",
+    "suara": "Nora dramatic slow",
+    "transisi": "Wide dapur -> medium ruang makan + pocong",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C55",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Tidak ada yang berbicara. Kain itu bergerak pelan, seperti ditiup angin dari dalam. Uap dari dandang naik, lalu berhenti, seolah dapur itu sendiri menahan napas. Pak Hendra pucat. Tangannya gemetar. Dan untuk pertama kalinya, dia tidak memalingkan wajah.",
+   "words": 38,
+   "t_start": 831.8,
+   "t_end": 855.0,
+   "visual": "Shot DITAHAN pada pocong + Hendra (two-shot diam); uap naik lalu berhenti",
+   "shot": "two-shot diam pocong + Hendra",
+   "camera": "STATIS (tahan shot ~49 dtk lisan + hening ≈ 50-55 dtk bersama C54)",
+   "pose": "Pocong berdiri-diam; Hendra pucat-gemetar-menatap",
+   "highlight": "pocong + dandang + uap",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Pocong sway ±8 px + tilt ±1,5°; Hendra tremble",
+    "objek": "Dandang kanonik + uap (tebal di bawah, wispy di atas, maks 110 px)",
+    "kamera": "STATIS; tahan — diamnya ITU yang menakutkan",
+    "sfx": "Tanpa SFX diskrit baru; hening di antara napas kain",
+    "cahaya": "Glow dingin tipis; dinding min 45",
+    "kontinuitas": "C54+C55 = penampakan penuh ~49 dtk lisan + hening ≈ 50-55 dtk; wajah detail penuh TIDAK PERNAH ditunjukkan",
+    "emosi": "Mencekam-diam; Hendra tidak bisa memalingkan wajah",
+    "suara": "Nora dramatic slow",
+    "transisi": "Tahan shot (tanpa cut)",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C56",
+   "speaker": "Pak Hendra (PENGAKUAN 1)",
+   "voice": "sam serious slow",
+   "text": "Baiklah. Kau mau tahu? Dulu resto ini sepi. Kursi kosong, dapur dingin. Aku yang meminta. Bukan ke dukun. Ke yang menunggu di dapur ini. Dia memberi aku resto yang ramai, ayam yang tidak pernah habis. Harganya satu tulang masuk, satu nama dicatat. Aku serakah. Aku mau semua itu, apa pun yang harus dibayar.",
+   "words": 53,
+   "t_start": 855.0,
+   "t_end": 887.4,
+   "visual": "Close-up Hendra (menghadap Rian, BUKAN kamera); pocong tetap berdiri di latar, diam",
+   "shot": "close-up Hendra",
+   "camera": "STATIS",
+   "pose": "Hendra mengaku-tertekan",
+   "highlight": "Hendra + pocong di latar",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah",
+    "hening 1-2 dtk SEBELUM pengakuan (ambience dipotong sejenak)"
+   ],
+   "trace": {
+    "karakter": "Hendra (manusia, dipaksa penampakan); pocong saksi diam di latar; Rian mendengar",
+    "objek": "Dandang di latar (tempat perjanjian)",
+    "kamera": "STATIS",
+    "sfx": "HENING 1-2 dtk sebelum pengakuan; pengakuan diucapkan kering",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Pengakuan mulai 68,9% durasi penuh; motif 'serakah' dinamai lagi",
+    "emosi": "Pengakuan kering-tegang",
+    "suara": "Hendra sam serious slow, DRAMATIS; <long pause> sebelum kalimat kunci",
+    "transisi": "Two-shot diam -> close-up Hendra",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C57",
+   "speaker": "Pak Hendra (PENGAKUAN 2)",
+   "voice": "sam serious slow",
+   "text": "Tiga puluh satu nama sebelum kamu. Tiga puluh satu karyawan yang tidak pernah kembali. Bukan aku yang menulis namamu di tulang itu. Dia yang menulis. Setiap orang yang melanggar tiga aturan, namanya ditulis sendiri. Tulang kecil di lorong itu milik karyawan sebelum kamu. Dia mencoba lari, tidak sampai ke pintu.",
+   "words": 50,
+   "t_start": 887.4,
+   "t_end": 918.0,
+   "visual": "Two-shot Hendra-Rian; pocong di latar tetap diam",
+   "shot": "two-shot",
+   "camera": "STATIS",
+   "pose": "Hendra mengaku; Rian mendengarkan-tegang",
+   "highlight": "Hendra",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra + Rian saling berhadapan; pocong diam di latar",
+    "objek": "Tulang kecil (disebut, tidak tampil); lorong (disebut)",
+    "kamera": "STATIS",
+    "sfx": "Bed rendah; tanpa SFX diskrit baru",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Menjawab: siapa menulis nama Rian (penagih) + arti tulang kecil (karyawan sebelumnya yang mencoba lari); 31 nama = 31 tulang kecil (30 dihitung di dandang C37 + 1 di lorong C26; 32 total incl. tulang besar Rian)",
+    "emosi": "Pengakuan-berat",
+    "suara": "Hendra sam serious slow, DRAMATIS",
+    "transisi": "Close-up -> two-shot",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C58",
+   "speaker": "Pak Hendra (PENGAKUAN 3)",
+   "voice": "sam serious slow",
+   "text": "Dan aku tidak pernah makan di restoranku sendiri, karena yang dimasak di dandang itu bukan cuma ayam. Sekali kau makan di sini, namamu ikut dicatat. Aku tahu itu sejak malam pertama. Aku tahu, dan aku tetap membuka resto ini setiap malam.",
+   "words": 41,
+   "t_start": 918.0,
+   "t_end": 943.1,
+   "visual": "Close-up Hendra, lalu cut ke dandang kanonik + uap",
+   "shot": "close-up Hendra -> medium dandang",
+   "camera": "STATIS (cut)",
+   "pose": "Hendra mengaku-menunduk",
+   "highlight": "dandang kanonik",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra; Rian mendengar",
+    "objek": "Dandang kanonik badan 406 px, rim y=630; uap",
+    "kamera": "STATIS; cut ke dandang saat disebut",
+    "sfx": "Bed rendah; tanpa SFX diskrit baru",
+    "cahaya": "Lampu gantung dapur; glow di dandang",
+    "kontinuitas": "Menjawab: kenapa Hendra tidak pernah makan di restorannya + apa yang ia lakukan + tumbal apa yang ia bayar",
+    "emosi": "Pengakuan-pasrah",
+    "suara": "Hendra sam serious slow, DRAMATIS",
+    "transisi": "Two-shot -> close-up -> medium dandang",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C59",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Pak Hendra berhenti bicara. Dapur itu sunyi. Lalu, satu dentum rendah mengguncang lantai dapur, sekali saja, lalu hilang. Tidak ada yang berani bergerak. Sosok putih itu masih berdiri di ujung ruang makan.",
+   "words": 32,
+   "t_start": 943.1,
+   "t_end": 962.7,
+   "visual": "Wide dapur sunyi; pocong masih berdiri di ujung ruang makan",
+   "shot": "wide dapur",
+   "camera": "STATIS",
+   "pose": "Hendra terdiam; Rian membeku; pocong berdiri-diam",
+   "highlight": "lantai dapur + pocong",
+   "sfx": [
+    "15-dentum-rendah (SATU-SATUNYA dentum di video penuh)",
+    "13-detak-jantung fade out",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra + Rian membeku; pocong diam",
+    "objek": "Lantai dapur (dentum mengguncang lantai)",
+    "kamera": "STATIS",
+    "sfx": "DENTUM 1x tepat setelah pengakuan; lalu detak melambat lalu hilang",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Dentum mulai 76,0% durasi penuh; v5 dentum 0; TANPA flash/scale-jump",
+    "emosi": "Sunyi setelah dentum",
+    "suara": "Nora dramatic slow",
+    "transisi": "Medium dandang -> wide dapur",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C60",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Keesokan harinya, Rian mendengar kabar dari tetangga resto. Rumah Pak Hendra gelap sejak semalam. Istrinya pergi membawa anak mereka, tanpa pesan, tanpa pamit. Kursi di beranda itu kosong. Seperti rumah itu sudah lama tidak ditinggali siapa pun.",
+   "words": 37,
+   "t_start": 962.7,
+   "t_end": 985.3,
+   "visual": "Wide rumah Hendra gelap; kursi beranda kosong (lokasi satelit singkat, 1 shot)",
+   "shot": "wide rumah gelap",
+   "camera": "STATIS",
+   "pose": "Tanpa tokoh; kursi beranda kosong",
+   "highlight": "kursi beranda kosong",
+   "sfx": [
+    "62-ambience-dalam 0,15",
+    "38-serangga-malam pelan"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh (kabar dari tetangga, dinarasikan)",
+    "objek": "Rumah Hendra gelap; kursi beranda kosong",
+    "kamera": "STATIS",
+    "sfx": "Bed + serangga pelan",
+    "cahaya": "Lampu beranda padam; rumah gelap (eksterior singkat)",
+    "kontinuitas": "Harga kedua, TERSIRAT: istri + anak pergi (setelah Wito C49-C51); transisi ditandai kalimat jangkar",
+    "emosi": "Sepi-ditinggalkan",
+    "suara": "Nora dramatic slow",
+    "transisi": "Wide dapur -> wide rumah (kalimat jangkar)",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C61",
+   "speaker": "Rian (kutipan surat)",
+   "voice": "jon calm slow",
+   "text": "Saya ingin pergi dari Sidoarjo malam itu juga. Tapi surat ini belum selesai saya tulis. Dan tulang kecil itu, yang saya letakkan di atas meja, pagi ini sudah tidak ada di sana. Saya tidak memindahkannya. Saya yakin saya tidak memindahkannya.",
+   "words": 40,
+   "t_start": 985.3,
+   "t_end": 1009.8,
+   "visual": "Close-up meja kosong (tempat tulang kecil tadi)",
+   "shot": "close-up meja kosong",
+   "camera": "STATIS",
+   "pose": "Rian menulis-surat-gelisah",
+   "highlight": "meja kosong + surat",
+   "sfx": [
+    "22-kertas-dibalik (SATU bunyi)",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian (kutipan surat, framing C)",
+    "objek": "Meja kosong; surat/amplop",
+    "kamera": "STATIS",
+    "sfx": "Kertas dibalik 1x",
+    "cahaya": "Lampu meja hangat; dinding min 45",
+    "kontinuitas": "Tulang kecil HILANG dari meja (C48) — benang saku tidak ditutup diam-diam; kembali di C69 (twist)",
+    "emosi": "Yakin-takut",
+    "suara": "Rian jon calm slow, monolog surat dramatis",
+    "transisi": "Wide rumah -> close-up meja",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C62",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Sehari kemudian, malam Jumat Kliwon tiba. Jam sembilan malam, resto itu gelap. Tidak ada lampu di ruang makan. Tidak ada antrean. Hanya dandang itu, di dapur, masih mengepul pelan, seperti menunggu satu malam terakhir.",
+   "words": 34,
+   "t_start": 1009.8,
+   "t_end": 1030.6,
+   "visual": "Wide resto gelap; dandang kanonik + uap mengepul pelan",
+   "shot": "wide resto gelap",
+   "camera": "STATIS",
+   "pose": "Tanpa tokoh; dandang sebagai subjek",
+   "highlight": "jam 21:00 + dandang",
+   "sfx": [
+    "38-serangga-malam DIPOTONG sejenak",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh",
+    "objek": "Dandang kanonik badan 406 px, rim y=630; uap tebal di bawah, wispy di atas, maks 110 px; jam 21:00",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Serangga dipotong sejenak (tenggat tiba = bahaya)",
+    "cahaya": "Lampu dapur redup; dandang di-highlight glow; dinding min 45",
+    "kontinuitas": "Tenggat tiba 81,4% durasi penuh (disebut C18 v5, tiga malam lagi; malam pertama + kedua v5, malam ketiga C49, malam keempat berlalu tanpa ditampilkan - C62 'Sehari kemudian' - Jumat Kliwon malam kelima)",
+    "emosi": "Menunggu-mencekam",
+    "suara": "Nora dramatic slow",
+    "transisi": "Close-up meja -> wide resto",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "21:00",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C63",
+   "speaker": "Pak Hendra",
+   "voice": "sam serious slow",
+   "text": "Tinggal satu malam, Rian. Setelah malam ini lewat, terserah. Kau boleh pergi, kau boleh menulis apa pun di suratmu. Tapi malam ini, jangan buka dandang itu. Sekali lagi. Jangan.",
+   "words": 29,
+   "t_start": 1030.6,
+   "t_end": 1048.3,
+   "visual": "Two-shot Hendra-Rian saling berhadapan; Hendra memohon, bukan memerintah",
+   "shot": "two-shot",
+   "camera": "STATIS",
+   "pose": "Hendra memohon-tegang; Rian mendengarkan",
+   "highlight": "Hendra",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra kanan menghadap kiri; Rian kiri menghadap kanan; tremble tipis",
+    "objek": "Dandang di latar (yang tidak boleh dibuka)",
+    "kamera": "STATIS",
+    "sfx": "Dialog kering; tanpa SFX diskrit baru",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Gema C18 ('Sesudahnya, terserah') — kini diucapkan Hendra sendiri, sebagai permohonan",
+    "emosi": "Memohon-tegang",
+    "suara": "Hendra sam serious slow, DRAMATIS (intonasi rendah/tegang, pace slow)",
+    "transisi": "Wide resto -> two-shot",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C64",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Jam dua belas malam, tutup dandang itu terangkat sendiri. Pelan. Di dasar dandang, di bawah tulang-tulang yang sudah dihitung, ada satu tulang yang baru. Lebih besar. Lebih putih. Dan di permukaannya, ada goresan seperti tulisan tangan. Sebuah nama. Bukan nama Rian. Nama Pak Hendra.",
+   "words": 44,
+   "t_start": 1048.3,
+   "t_end": 1075.2,
+   "visual": "Close-up dandang, tutup terangkat sendiri (callback Cold Open C0); tulang besar baru dengan goresan",
+   "shot": "close-up dandang",
+   "camera": "STATIS",
+   "pose": "Tanpa tokoh; tutup bergerak sendiri",
+   "highlight": "jam 00:00 + dandang + tulang besar",
+   "sfx": [
+    "60-tulang-berderak pelan",
+    "61-tutup-dandang-logam (SATU geseran)",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh (Rian + Hendra menyaksikan dari luar frame, reaksi di C65-C66)",
+    "objek": "Dandang kanonik; tutup bergeser; tulang besar baru 340x30 px, goresan 3 garis samar BUKAN teks terbaca",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Tulang berderak + tutup logam 1x (satu momen: tutup terangkat -> tulang terlihat)",
+    "cahaya": "Lampu gantung dapur; glow dingin di tulang",
+    "kontinuitas": "Callback C0 (tutup terangkat) + C38 (tulang besar pertama); harga terakhir menimpa Hendra sendiri",
+    "emosi": "Reveal-diam",
+    "suara": "Nora dramatic slow",
+    "transisi": "Two-shot -> close-up dandang",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "00:00",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C65",
+   "speaker": "Rian (dalam hati)",
+   "voice": "jon calm slow gain -3 dB",
+   "text": "Jadi begitu cara penagih itu bekerja. Satu nama dicatat, satu nama ditagih. Dan malam ini, giliran itu bukan giliran saya. Malam ini, giliran itu giliran dia.",
+   "words": 26,
+   "t_start": 1075.2,
+   "t_end": 1091.1,
+   "visual": "Close-up Rian pucat menatap tulang",
+   "shot": "close-up Rian",
+   "camera": "STATIS",
+   "pose": "Rian pucat-menatap-tulang",
+   "highlight": "Rian",
+   "sfx": [
+    "13-detak-jantung pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian close-up; tremble tipis",
+    "objek": "Tulang besar bernama Hendra (di luar frame close-up ini)",
+    "kamera": "STATIS",
+    "sfx": "Detak jantung pelan",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Rian memahami aturan tagihan: satu nama dicatat, satu nama ditagih (C9/C56)",
+    "emosi": "Paham-ngeri",
+    "suara": "Rian jon calm slow, inner monolog, gain -3 dB",
+    "transisi": "Close-up dandang -> close-up Rian",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C66",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Pak Hendra tidak lari. Dia berdiri di samping dandang itu, menatap tulang dengan namanya sendiri. Lalu dia mengangguk pelan, seperti orang yang akhirnya mengerti harga yang harus dibayarnya. Rian pergi malam itu, tanpa menoleh ke belakang.",
+   "words": 36,
+   "t_start": 1091.1,
+   "t_end": 1113.1,
+   "visual": "Medium Hendra di SAMPING dandang (lock layering v4/v5); Rian pergi",
+   "shot": "medium Hendra + dandang",
+   "camera": "STATIS",
+   "pose": "Hendra berdiri-mengangguk-pasrah; Rian berjalan-pergi",
+   "highlight": "Hendra + dandang",
+   "sfx": [
+    "39-langkah-pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Hendra di SAMPING dandang (tidak di dalam objek — QC layering ketat); Rian pergi (punggung)",
+    "objek": "Dandang kanonik badan 406 px, rim y=630 (sepinggang Hendra)",
+    "kamera": "STATIS",
+    "sfx": "Langkah Rian menjauh",
+    "cahaya": "Lampu gantung dapur; dinding min 45",
+    "kontinuitas": "Hendra menerima tagihannya; Rian pergi — akhir Bagian 5",
+    "emosi": "Pasrah-perpisahan",
+    "suara": "Nora dramatic slow",
+    "transisi": "Close-up Rian -> medium Hendra + dandang",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C67",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Di suratnya, Rian menulis akhir kisahnya begini. Resto itu tutup keesokan harinya. Papan menunya tetap kosong. Dan dandang itu, kata orang-orang di sana, tidak pernah dibuka lagi oleh siapa pun.",
+   "words": 30,
+   "t_start": 1113.1,
+   "t_end": 1131.4,
+   "visual": "Close-up surat/amplop; wide resto tutup, papan menu kosong",
+   "shot": "close-up surat -> wide resto tutup",
+   "camera": "STATIS (cut)",
+   "pose": "Tanpa tokoh (penutup Bagian 5)",
+   "highlight": "surat + papan menu kosong",
+   "sfx": [
+    "22-kertas-dibalik (SATU bunyi)",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh; Rian lewat surat (framing C)",
+    "objek": "Amplop + tulisan tangan; papan menu kosong",
+    "kamera": "STATIS; cut close-up -> wide",
+    "sfx": "Kertas dibalik 1x",
+    "cahaya": "Lampu meja hangat -> resto gelap; dinding min 45",
+    "kontinuitas": "Resto tutup; dandang tidak pernah dibuka lagi — seolah selesai (sebelum twist C68)",
+    "emosi": "Penutup-tenang semu",
+    "suara": "Nora dramatic slow",
+    "transisi": "Medium Hendra -> close-up surat -> wide resto",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C68",
+   "speaker": "Rian (kutipan surat)",
+   "voice": "jon calm slow",
+   "text": "Saya bekerja di warung makan lain sekarang, jauh dari Sidoarjo. Warung kecil, sepi, biasa saja. Tidak ada dandang besar di dapurnya. Tidak ada aturan yang ditempel di dinding. Saya pikir, akhirnya, saya aman.",
+   "words": 33,
+   "t_start": 1131.4,
+   "t_end": 1151.6,
+   "visual": "Wide warung baru, kecil, sepi (lokasi satelit singkat, 1 shot) — TWIST dimulai (91,2% durasi penuh)",
+   "shot": "wide warung baru",
+   "camera": "STATIS",
+   "pose": "Rian bekerja-biasa (medium jauh)",
+   "highlight": "warung baru",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah",
+    "38-serangga-malam pelan"
+   ],
+   "trace": {
+    "karakter": "Rian (kutipan surat, framing C)",
+    "objek": "Warung kecil tanpa dandang besar; tanpa aturan di dinding",
+    "kamera": "STATIS",
+    "sfx": "Ambience malam normal kembali — seolah aman (kontras sebelum twist)",
+    "cahaya": "Lampu warung hangat; dinding min 45",
+    "kontinuitas": "Transisi ditandai kalimat jangkar 'jauh dari Sidoarjo'; twist mulai 91,2%",
+    "emosi": "Tenang semu",
+    "suara": "Rian jon calm slow, monolog surat dramatis",
+    "transisi": "Wide resto tutup -> wide warung baru",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C69",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Tapi suatu malam, jam dua belas lewat tujuh menit, Rian membuka laci di dapur warung barunya. Di dalamnya, di antara sendok dan kain lap, ada satu tulang kecil. Kecil. Tapi lebih berat dari seharusnya.",
+   "words": 34,
+   "t_start": 1151.6,
+   "t_end": 1172.4,
+   "visual": "Close-up laci + tulang kecil di antara sendok dan kain lap",
+   "shot": "close-up laci + tulang kecil",
+   "camera": "STATIS",
+   "pose": "Rian membuka-laci-kaget",
+   "highlight": "jam 00:07 + tulang kecil",
+   "sfx": [
+    "60-tulang-berderak pelan",
+    "38-serangga-malam DIPOTONG sejenak",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Rian",
+    "objek": "Tulang kecil 130x13 px (glow dingin tipis); laci + sendok + kain lap",
+    "kamera": "STATIS; cut jam 2,5 dtk + glow hangat",
+    "sfx": "Tulang berderak pelan; serangga dipotong sejenak",
+    "cahaya": "Lampu dapur warung; glow dingin di tulang",
+    "kontinuitas": "Tulang kecil yang hilang C61 muncul lagi; jam 00:07 = gema C10 (pelanggaran pertama); benang saku DITUTUP sebagai twist",
+    "emosi": "Kaget-ngeri",
+    "suara": "Nora dramatic slow",
+    "transisi": "Wide warung -> close-up laci",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "clock_cut": {
+    "waktu": "00:07",
+    "durasi_cut_dtk": 2.5,
+    "glow": "hangat"
+   }
+  },
+  {
+   "id": "C70",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Rian menoleh ke pintu dapur warung itu. Di ujung pintu, di balik uap tipis, ada sosok putih berdiri diam. Kain kafannya putih kusam. Wajahnya tertutup penuh. Dia tidak bergerak. Dia hanya berdiri di sana, menunggu.",
+   "words": 35,
+   "t_start": 1172.4,
+   "t_end": 1193.8,
+   "visual": "Medium pintu dapur warung baru + pocong-distant-v3 (kilasan, 2-3 dtk) — penampakan ke-4, TWIST",
+   "shot": "medium pintu dapur + pocong",
+   "camera": "STATIS",
+   "pose": "Pocong distant-v3 BERDIRI DIAM di ujung pintu; Rian menoleh-kaget-pintu",
+   "highlight": "pocong + pintu dapur",
+   "sfx": [
+    "58-kain-berdesir SANGAT pelan",
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Pocong distant-v3 (lebih gelap/redup); Rian menoleh",
+    "objek": "Pintu dapur warung baru; uap tipis",
+    "kamera": "STATIS",
+    "sfx": "Kain berdesir SANGAT pelan; TANPA dentum (sudah dipakai C59), TANPA flash",
+    "cahaya": "Lampu dapur warung; glow dingin tipis di ujung pintu",
+    "kontinuitas": "Penampakan ke-4 episode penuh; mode BEDA dari penuh C54-C55 (kilasan distant, bukan penuh badan); wajah detail penuh TIDAK PERNAH ditunjukkan",
+    "emosi": "Twist-mencekam",
+    "suara": "Nora dramatic slow",
+    "transisi": "Close-up laci -> medium pintu + pocong",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C71",
+   "speaker": "Nora + Rian (kutipan surat)",
+   "voice": "nina dramatic slow + jon calm slow",
+   "text": "Dan inilah yang ditulis Rian di akhir suratnya, satu kalimat saja. Serakah tidak selalu mengambil, kadang serakah hanya menunggu, dan yang sudah dicatat namanya tidak pernah benar-benar pergi.",
+   "words": 28,
+   "t_start": 1193.8,
+   "t_end": 1210.9,
+   "visual": "Close-up surat (kalimat moral p2 = kutipan surat Rian, suara jon calm slow)",
+   "shot": "close-up surat",
+   "camera": "STATIS",
+   "pose": "Tanpa tokoh; surat sebagai subjek",
+   "highlight": "surat",
+   "sfx": [
+    "62-ambience-dalam 0,15 rendah"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh; Rian lewat surat (framing C)",
+    "objek": "Amplop + tulisan tangan (kalimat moral)",
+    "kamera": "STATIS",
+    "sfx": "Bed rendah; ambience malam normal kembali",
+    "cahaya": "Lampu meja hangat; dinding min 45",
+    "kontinuitas": "MORAL 1 kalimat (p2, suara Rian): 'Serakah tidak selalu mengambil, kadang serakah hanya menunggu, dan yang sudah dicatat namanya tidak pernah benar-benar pergi.'",
+    "emosi": "Moral-tenang",
+    "suara": "Nora dramatic slow (p1); kalimat moral p2 = Rian jon calm slow, kutipan surat - BUKAN whispering (larangan jon whispering: F0 tabrakan dengan maya)",
+    "transisi": "Medium pintu -> close-up surat",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   },
+   "subchunks": [
+    {
+     "speaker": "Nora",
+     "voice": "nina dramatic slow",
+     "text": "Dan inilah yang ditulis Rian di akhir suratnya, satu kalimat saja.",
+     "words": 11
+    },
+    {
+     "speaker": "Rian (kutipan surat)",
+     "voice": "jon calm slow",
+     "text": "Serakah tidak selalu mengambil, kadang serakah hanya menunggu, dan yang sudah dicatat namanya tidak pernah benar-benar pergi.",
+     "words": 17
+    }
+   ]
+  },
+  {
+   "id": "C72",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Kalau kamu pernah bekerja di tempat yang aturannya aneh, atau pernah melihat sesuatu di dapur setelah tengah malam, tulis ceritamu di komentar. Ceritamu bisa jadi kisah kita berikutnya.",
+   "words": 28,
+   "t_start": 1210.9,
+   "t_end": 1228.0,
+   "visual": "Black fade dimulai pelan di akhir chunk",
+   "shot": "black fade",
+   "camera": "STATIS",
+   "pose": "Tanpa tokoh",
+   "highlight": "—",
+   "sfx": [
+    "62-ambience-dalam fade out"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh; Nora menyapa penonton langsung (orang pertama, host)",
+    "objek": "—",
+    "kamera": "STATIS; fade dimulai",
+    "sfx": "Bed fade out; tanpa SFX diskrit baru",
+    "cahaya": "Fade ke gelap",
+    "kontinuitas": "CTA komentar 1 kalimat — pipeline cerita episode berikutnya",
+    "emosi": "Ajakan-tenang",
+    "suara": "Nora dramatic slow",
+    "transisi": "Close-up surat -> black fade",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  },
+  {
+   "id": "C73",
+   "speaker": "Nora",
+   "voice": "nina whispering slow gain -2 dB",
+   "text": "Dan kalau malam ini kamu mendengar suara memanggil namamu dari dapur, jangan dijawab. Jangan dicari suaranya. Tutup saja pintunya, dan tidurlah.",
+   "words": 21,
+   "t_start": 1228.0,
+   "t_end": 1240.8,
+   "visual": "Black fade penuh (YAVG akhir -> gelap, seperti penutup v5)",
+   "shot": "black fade penuh",
+   "camera": "STATIS",
+   "pose": "Tanpa tokoh",
+   "highlight": "—",
+   "sfx": [
+    "62-ambience-dalam fade out total",
+    "hening terakhir 1-2 dtk"
+   ],
+   "trace": {
+    "karakter": "Tanpa tokoh; Nora penutup (whispering)",
+    "objek": "—",
+    "kamera": "STATIS",
+    "sfx": "Bed fade out total; hening terakhir",
+    "cahaya": "Gelap penuh",
+    "kontinuitas": "Penutup episode penuh; gema aturan 2 (C16) sebagai peringatan terakhir ke penonton",
+    "emosi": "Penutup-berbisik",
+    "suara": "Nora whispering slow, gain -2 dB",
+    "transisi": "Black fade -> gelap penuh",
+    "layering": "background -> lantai -> objek belakang -> karakter -> objek depan -> efek"
+   }
+  }
+ ]
+}
