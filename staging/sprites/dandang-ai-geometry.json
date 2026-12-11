@@ -1,0 +1,31 @@
+{
+  "seam_y_ref": 490,
+  "body_bottom_ref": 1447,
+  "body_height_ref": 958,
+  "scale": 0.3757828810020877,
+  "rim_y_frame": 630,
+  "base_y_frame": 990,
+  "center_x_frame": 960,
+  "body": {
+    "file": "dandang-ai-body.png",
+    "size": [
+      1354,
+      1090
+    ],
+    "seam_in_sprite": [
+      678.5,
+      120
+    ]
+  },
+  "lid": {
+    "file": "dandang-ai-lid.png",
+    "size": [
+      1145,
+      252
+    ],
+    "seam_in_sprite": [
+      573.5,
+      252
+    ]
+  }
+}
