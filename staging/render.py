@@ -417,9 +417,9 @@ PLAN = {
         (1.0, SH("L2", "gelap", [OBJ("surat-amplop-cokelat", 960, 900, 800)], z=1.25, cc=(960, 640),
         note="surat selintas"))],
 "C62": [(0.55, SH("L1", "gelap", [E("tangan-gemetar-di-atas-api", 1090, 800, h=240, tremble=1,
-        move=(250, 110)), SARI("sari-duduk-diam-lelah", 1400, 450), BASK("bergoyang")],
-        z=1.35, cc=(1120, 740), hl=(1020, 700, 320),
-        note="tangan ditarik kembali ke pangkuan")),
+        move=(250, 110), fade_out=(0.45, 0.95)), BASK("bergoyang")],
+        z=1.45, cc=(1040, 740), hl=(1020, 700, 320),
+        note="close-up tangan ditarik kembali lalu fade; badan Sari shot berikutnya agar skala tidak campur")),
         (1.0, SH("L1", "gelap", [SARI("sari-duduk-diam-lelah", 1380, 450), BASK("bergoyang")],
         z=1.3, cc=(1180, 720), note="tidak menjaganya lagi"))],
 "C63": [(0.416, SH("L1", "gelap", [SARI("sari-duduk-diam-lelah", 1380, 450), BASK("bergoyang")],
@@ -787,6 +787,10 @@ def frame_at(t):
             frame.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)),
                                   (round(cx - sw / 2 - 16), round(base - 32)))
         alpha = el.get("alpha", 1.0)
+        if el.get("fade_out"):
+            f0, f1 = el["fade_out"]
+            if u_shot > f0:
+                alpha *= max(0.0, 1.0 - (u_shot - f0) / max(1e-6, f1 - f0))
         if alpha < 1.0:
             spr = spr.copy()
             spr.putalpha(spr.getchannel("A").point(lambda v: int(v * alpha)))
