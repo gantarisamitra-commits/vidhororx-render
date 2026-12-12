@@ -815,9 +815,11 @@ def frame_at(t):
         x0 = int(min(max(cc[0] - cw / 2, 0), W - cw))
         y0 = int(min(max(cc[1] - chh / 2, 0), H - chh))
         frame = frame.crop((x0, y0, x0 + cw, y0 + chh)).resize((W, H), Image.LANCZOS)
-    # cut jam 2,5 dtk saat waktu disebut
-    if shot["clock"]:
-        hh, mm, frac = shot["clock"]
+    # cut jam 2,5 dtk saat waktu disebut (lookup per chunk, bukan per shot:
+    # jendela jam bisa jatuh di shot berikutnya, mis. C1)
+    clock = next((sh["clock"] for _, sh in PLAN[lab] if sh["clock"]), None)
+    if clock:
+        hh, mm, frac = clock
         cs = CH[lab]["t_start"] + frac * (CH[lab]["t_end"] - CH[lab]["t_start"])
         if cs <= t < cs + 2.5:
             frame = draw_clock(frame, hh, mm)
