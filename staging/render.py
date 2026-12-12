@@ -680,7 +680,7 @@ def draw_subtitle(frame, t):
 
 def draw_clock(frame, hour, minute):
     """Cut jam: latar gelap blur + jam dinding code besar + glow."""
-    bg = frame.filter(ImageFilter.GaussianBlur(12))
+    bg = frame.convert("RGB").filter(ImageFilter.GaussianBlur(12))
     arr = np.array(bg).astype(np.float32) * 0.62
     bg = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
     a = np.array(bg).astype(np.float32)
