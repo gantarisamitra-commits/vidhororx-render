@@ -1,0 +1,3859 @@
+{
+  "project": "lilin-di-baskom",
+  "total_s": 1235.19,
+  "cold_open_s": 5.0,
+  "gap_s": 0.8,
+  "pre_gaps": {
+    "C34": 1.8,
+    "C43": 1.6,
+    "C47": 2.3,
+    "C48": 1.4,
+    "C58": 1.6,
+    "C62": 2.8,
+    "C63": 1.2,
+    "C64": 1.2,
+    "C74": 2.3,
+    "C75": 1.4
+  },
+  "sub_gaps": {
+    "C7": 0.6,
+    "C9": 1.2,
+    "C75": 1.0
+  },
+  "pitch_factors": {
+    "sari": 1.1,
+    "laras": 0.88
+  },
+  "treatment": "highpass=f=70,equalizer=f=250:width_type=o:width=1:g=-3,equalizer=f=3000:width_type=o:width=1:g=2.5,equalizer=f=7000:width_type=o:width=1:g=2,acompressor=threshold=0.12:ratio=3:attack=8:release=180:makeup=2.2,aecho=0.85:0.6:32|57:0.10|0.05",
+  "beds": {
+    "63-latar-misteri-gaib": 0.15,
+    "03-angin-malam": 0.2,
+    "38-serangga-malam": 0.26,
+    "50-api-lilin": 0.22
+  },
+  "chunks": {
+    "C0": {
+      "t_start": 0.0,
+      "t_end": 5.0,
+      "subs": []
+    },
+    "C1": {
+      "t_start": 5.8,
+      "t_end": 23.32,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch1-nora-dramatic-slow.wav",
+          "processed": "lilin-ch1-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Selama lilin itu menyala tegak, suaminya sedang menggesek dinding rumah tetangga, dan uang tetangga itu berpindah ke kain hitamnya. Tujuh malam berturut-turut, dari jam sebelas sampai sebelum fajar, Sari tidak boleh tidur.",
+          "words": 32,
+          "gain": 1.529,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 5.8,
+          "t_end": 23.32,
+          "segments": [
+            [
+              5.86,
+              8.28
+            ],
+            [
+              8.74,
+              15.56
+            ],
+            [
+              16.35,
+              18.21
+            ],
+            [
+              18.64,
+              23.32
+            ]
+          ]
+        }
+      ]
+    },
+    "C2": {
+      "t_start": 24.12,
+      "t_end": 39.52,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch2-nora-dramatic-slow.wav",
+          "processed": "lilin-ch2-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Cerita ini datang sebagai surat. Surat seorang ibu, untuk anak perempuannya yang sudah dewasa. Di dalam amplopnya, ada selembar kain hitam yang dilipat rapi. Nama dan tempat sudah disamarkan.",
+          "words": 29,
+          "gain": 1.463,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 24.12,
+          "t_end": 39.52,
+          "segments": [
+            [
+              24.2,
+              26.48
+            ],
+            [
+              27.1,
+              31.31
+            ],
+            [
+              31.95,
+              36.22
+            ],
+            [
+              37.04,
+              39.52
+            ]
+          ]
+        }
+      ]
+    },
+    "C3": {
+      "t_start": 40.32,
+      "t_end": 56.54,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch3-nora-dramatic-slow.wav",
+          "processed": "lilin-ch3-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Kampung itu dekat Gunung Kawi, Malang, tahun dua ribu delapan belas. Sari tinggal di rumah kecil bersama suaminya, Bambang, dan anak mereka, Laras, yang baru berumur enam tahun.",
+          "words": 28,
+          "gain": 1.459,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 40.32,
+          "t_end": 56.54,
+          "segments": [
+            [
+              40.4,
+              42.94
+            ],
+            [
+              43.36,
+              46.55
+            ],
+            [
+              47.63,
+              56.53
+            ]
+          ]
+        }
+      ]
+    },
+    "C4": {
+      "t_start": 57.34,
+      "t_end": 78.82,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch4-sari-sad-slow.wav",
+          "processed": "lilin-ch4-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Laras, kalau surat ini sampai ke tanganmu, berarti Ibu sudah tidak bisa menjelaskan sendiri. Dulu dapur kita kosong berhari-hari. Beras tinggal segenggam, dan utang Bapakmu ditagih hampir tiap sore, kadang sampai malam, di depan pintu rumah kita.",
+          "words": 37,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 57.34,
+          "t_end": 78.82,
+          "segments": [
+            [
+              57.4,
+              58.17
+            ],
+            [
+              58.73,
+              64.64
+            ],
+            [
+              65.33,
+              67.79
+            ],
+            [
+              68.8,
+              70.63
+            ],
+            [
+              71.17,
+              72.54
+            ],
+            [
+              72.89,
+              76.72
+            ],
+            [
+              77.2,
+              78.82
+            ]
+          ]
+        }
+      ]
+    },
+    "C5": {
+      "t_start": 79.62,
+      "t_end": 96.66,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch5-nora-dramatic-slow.wav",
+          "processed": "lilin-ch5-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Bambang sudah mencoba semuanya. Kerja serabutan, pinjam ke saudara, jual motor satu-satunya. Semuanya habis. Lalu suatu sore, dia pulang dari arah Gunung Kawi membawa kain hitam.",
+          "words": 26,
+          "gain": 1.559,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 79.62,
+          "t_end": 96.66,
+          "segments": [
+            [
+              79.66,
+              82.23
+            ],
+            [
+              82.91,
+              87.8
+            ],
+            [
+              88.25,
+              89.62
+            ],
+            [
+              90.24,
+              91.04
+            ],
+            [
+              91.43,
+              96.66
+            ]
+          ]
+        }
+      ]
+    },
+    "C6": {
+      "t_start": 97.46,
+      "t_end": 110.23,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch6-bambang-serious-slow.wav",
+          "processed": "lilin-ch6-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Sari, dengarkan aku. Mulai malam ini, jam sebelas, nyalakan lilin di baskom air itu. Jaga apinya. Jangan tidur sampai aku pulang sebelum fajar.",
+          "words": 23,
+          "gain": 1.464,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 97.46,
+          "t_end": 110.23,
+          "segments": [
+            [
+              97.52,
+              99.45
+            ],
+            [
+              100.21,
+              104.83
+            ],
+            [
+              105.41,
+              106.37
+            ],
+            [
+              107.36,
+              110.23
+            ]
+          ]
+        }
+      ]
+    },
+    "C7": {
+      "t_start": 111.03,
+      "t_end": 124.57,
+      "subs": [
+        {
+          "part": "p1",
+          "file": "lilin-ch7-sari-calm-slow-p1.wav",
+          "processed": "lilin-ch7-sari-calm-slow-p1-pd110-treated.wav",
+          "speaker": "Sari",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Lilin untuk apa, Mas? Kamu mau ke mana tengah malam begini?",
+          "words": 11,
+          "gain": 1.678,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 111.03,
+          "t_end": 115.19,
+          "segments": [
+            [
+              111.07,
+              112.67
+            ],
+            [
+              113.22,
+              115.19
+            ]
+          ]
+        },
+        {
+          "part": "p2",
+          "file": "lilin-ch7-bambang-serious-slow-p2.wav",
+          "processed": "lilin-ch7-bambang-serious-slow-p2-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Jangan banyak tanya dulu. Kalau apinya tegak, aku aman. Kalau apinya bergoyang, padamkan. Cepat.",
+          "words": 14,
+          "gain": 1.388,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 115.79,
+          "t_end": 124.57,
+          "segments": [
+            [
+              115.83,
+              117.35
+            ],
+            [
+              117.92,
+              120.35
+            ],
+            [
+              120.85,
+              122.24
+            ],
+            [
+              122.63,
+              123.29
+            ],
+            [
+              123.98,
+              124.57
+            ]
+          ]
+        }
+      ]
+    },
+    "C8": {
+      "t_start": 125.37,
+      "t_end": 138.03,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch8-nora-dramatic-slow.wav",
+          "processed": "lilin-ch8-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Bambang tidak bilang dia pergi ke mana. Dia juga tidak bilang apa syaratnya. Yang Sari tahu, dapur mereka kosong, dan suaminya baru saja memberi jalan keluar.",
+          "words": 26,
+          "gain": 1.396,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 125.37,
+          "t_end": 138.03,
+          "segments": [
+            [
+              125.41,
+              126.98
+            ],
+            [
+              127.33,
+              128.64
+            ],
+            [
+              129.33,
+              131.52
+            ],
+            [
+              132.29,
+              133.32
+            ],
+            [
+              133.71,
+              138.03
+            ]
+          ]
+        }
+      ]
+    },
+    "C9": {
+      "t_start": 138.83,
+      "t_end": 156.07,
+      "subs": [
+        {
+          "part": "p1",
+          "file": "lilin-ch9-nora-dramatic-slow-p1.wav",
+          "processed": "lilin-ch9-nora-dramatic-slow-p1-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Motifnya dua kata: rezeki curian. Dan harganya begini.",
+          "words": 8,
+          "gain": 1.462,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 138.83,
+          "t_end": 145.04,
+          "segments": [
+            [
+              138.87,
+              140.66
+            ],
+            [
+              141.06,
+              142.44
+            ],
+            [
+              143.29,
+              145.04
+            ]
+          ]
+        },
+        {
+          "part": "p2",
+          "file": "lilin-ch9-nora-whispering-slow-p2.wav",
+          "processed": "lilin-ch9-nora-whispering-slow-p2-treated.wav",
+          "speaker": "Nora [bisik]",
+          "voice": "nina",
+          "style": "whispering",
+          "text": "Suami Sari menjanjikan anak yang paling ia sayangi sebagai tumbal agar bisa berubah jadi babi ngepet dan mencuri uang tetangga.",
+          "words": 20,
+          "gain": 1.152,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 146.24,
+          "t_end": 156.07,
+          "segments": [
+            [
+              146.3,
+              156.08
+            ]
+          ]
+        }
+      ]
+    },
+    "C10": {
+      "t_start": 156.87,
+      "t_end": 170.83,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch10-nora-dramatic-slow.wav",
+          "processed": "lilin-ch10-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam pertama, jam sebelas tepat, Sari menyalakan lilin itu. Lilin kecil, berdiri di tengah baskom berisi air, di lantai ruang tengah. Bambang sudah tidak ada di kamar.",
+          "words": 27,
+          "gain": 1.385,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 156.87,
+          "t_end": 170.83,
+          "segments": [
+            [
+              156.91,
+              158.0
+            ],
+            [
+              158.45,
+              162.11
+            ],
+            [
+              162.69,
+              163.61
+            ],
+            [
+              164.03,
+              168.06
+            ],
+            [
+              168.68,
+              170.82
+            ]
+          ]
+        }
+      ]
+    },
+    "C11": {
+      "t_start": 171.63,
+      "t_end": 182.76,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch11-sari-calm-slow.wav",
+          "processed": "lilin-ch11-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Api ini tegak. Berarti dia aman, kata Mas Bambang. Tapi aman dari apa? Dan kenapa aku yang harus menjaganya, seperti menjaga nyawa orang?",
+          "words": 23,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 171.63,
+          "t_end": 182.76,
+          "segments": [
+            [
+              171.67,
+              172.95
+            ],
+            [
+              173.45,
+              175.11
+            ],
+            [
+              175.49,
+              176.65
+            ],
+            [
+              177.15,
+              178.17
+            ],
+            [
+              178.75,
+              182.77
+            ]
+          ]
+        }
+      ]
+    },
+    "C12": {
+      "t_start": 183.56,
+      "t_end": 199.61,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch12-nora-dramatic-slow.wav",
+          "processed": "lilin-ch12-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Rumah itu sunyi sekali. Laras tidur di kamar belakang. Sari duduk bersila di depan baskom, menatap api, mendengar serangga malam dari luar jendela, dan sesekali suara kentongan jauh dari pos ronda.",
+          "words": 31,
+          "gain": 1.47,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 183.56,
+          "t_end": 199.61,
+          "segments": [
+            [
+              183.6,
+              185.53
+            ],
+            [
+              186.14,
+              188.22
+            ],
+            [
+              188.99,
+              191.32
+            ],
+            [
+              191.74,
+              199.61
+            ]
+          ]
+        }
+      ]
+    },
+    "C13": {
+      "t_start": 200.41,
+      "t_end": 209.64,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch13-nora-dramatic-slow.wav",
+          "processed": "lilin-ch13-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Lewat tengah malam, dari rumah seberang terdengar suara gesekan pelan di dinding. Sekali. Lalu berhenti. Api lilin Sari tetap tegak, tidak bergoyang sedikit pun.",
+          "words": 24,
+          "gain": 1.448,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 200.41,
+          "t_end": 209.64,
+          "segments": [
+            [
+              200.47,
+              201.89
+            ],
+            [
+              202.35,
+              206.25
+            ],
+            [
+              206.62,
+              207.18
+            ],
+            [
+              207.97,
+              209.11
+            ]
+          ]
+        }
+      ]
+    },
+    "C14": {
+      "t_start": 210.44,
+      "t_end": 220.97,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch14-sari-frightened-slow.wav",
+          "processed": "lilin-ch14-sari-frightened-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "frightened",
+          "text": "Itu suara apa? Dinding rumah siapa yang digesek tengah malam begini? Kenapa bulu kudukku berdiri, padahal apinya baik-baik saja?",
+          "words": 19,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 210.44,
+          "t_end": 220.97,
+          "segments": [
+            [
+              210.72,
+              211.99
+            ],
+            [
+              212.51,
+              215.74
+            ],
+            [
+              216.38,
+              217.99
+            ],
+            [
+              218.65,
+              219.18
+            ],
+            [
+              219.75,
+              220.97
+            ]
+          ]
+        }
+      ]
+    },
+    "C15": {
+      "t_start": 221.77,
+      "t_end": 234.95,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch15-nora-dramatic-slow.wav",
+          "processed": "lilin-ch15-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Menjelang fajar, pintu belakang berderit. Bambang masuk, bajunya basah oleh embun, dan di tangannya kain hitam itu menggembung, berat, penuh uang kertas.",
+          "words": 22,
+          "gain": 1.38,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 221.77,
+          "t_end": 234.95,
+          "segments": [
+            [
+              221.81,
+              223.13
+            ],
+            [
+              223.56,
+              225.2
+            ],
+            [
+              225.74,
+              226.83
+            ],
+            [
+              227.38,
+              232.32
+            ],
+            [
+              232.74,
+              233.29
+            ],
+            [
+              233.65,
+              234.94
+            ]
+          ]
+        }
+      ]
+    },
+    "C16": {
+      "t_start": 235.75,
+      "t_end": 247.49,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch16-bambang-serious-slow.wav",
+          "processed": "lilin-ch16-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Lihat, Sari. Kita tidak akan kelaparan lagi. Besok bayar utang yang paling mendesak dulu. Sisanya simpan, jangan diceritakan ke siapa pun.",
+          "words": 21,
+          "gain": 1.404,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 235.75,
+          "t_end": 247.49,
+          "segments": [
+            [
+              235.8,
+              237.11
+            ],
+            [
+              237.74,
+              243.13
+            ],
+            [
+              244.11,
+              245.15
+            ],
+            [
+              245.61,
+              247.5
+            ]
+          ]
+        }
+      ]
+    },
+    "C17": {
+      "t_start": 248.29,
+      "t_end": 261.9,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch17-sari-sad-slow.wav",
+          "processed": "lilin-ch17-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Malam itu aku menghitung uangnya tiga kali. Jumlahnya pas untuk utang kami. Terlalu pas, Laras. Seperti ada yang tahu persis berapa yang kami butuhkan.",
+          "words": 24,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 248.29,
+          "t_end": 261.9,
+          "segments": [
+            [
+              248.34,
+              252.05
+            ],
+            [
+              252.61,
+              254.5
+            ],
+            [
+              255.48,
+              256.43
+            ],
+            [
+              256.82,
+              257.44
+            ],
+            [
+              258.34,
+              261.9
+            ]
+          ]
+        }
+      ]
+    },
+    "C18": {
+      "t_start": 262.7,
+      "t_end": 277.26,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch18-nora-dramatic-slow.wav",
+          "processed": "lilin-ch18-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Pagi harinya, tetangga seberang rumah ribut. Uang simpanan di lemarinya hilang semalam, padahal pintu dan jendelanya terkunci rapat dari dalam, dan tidak ada bekas congkelan di mana pun.",
+          "words": 28,
+          "gain": 1.489,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 262.7,
+          "t_end": 277.26,
+          "segments": [
+            [
+              262.78,
+              263.74
+            ],
+            [
+              264.11,
+              265.97
+            ],
+            [
+              266.78,
+              269.53
+            ],
+            [
+              270.01,
+              277.25
+            ]
+          ]
+        }
+      ]
+    },
+    "C19": {
+      "t_start": 278.06,
+      "t_end": 290.56,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch19-nora-dramatic-slow.wav",
+          "processed": "lilin-ch19-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Sari mendengar ribut itu dari dapur. Tangannya berhenti mengaduk nasi. Jumlah uang yang hilang itu, sama persis dengan uang yang dia hitung semalam.",
+          "words": 23,
+          "gain": 1.416,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 278.06,
+          "t_end": 290.56,
+          "segments": [
+            [
+              278.11,
+              280.82
+            ],
+            [
+              281.49,
+              283.69
+            ],
+            [
+              284.98,
+              290.57
+            ]
+          ]
+        }
+      ]
+    },
+    "C20": {
+      "t_start": 291.36,
+      "t_end": 302.76,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch20-sari-frightened-slow.wav",
+          "processed": "lilin-ch20-sari-frightened-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "frightened",
+          "text": "Tidak mungkin. Mas Bambang tidak mungkin mencuri dari tetangga sendiri. Tapi uang itu datang dari mana? Dan kenapa harus ada lilin yang kujaga semalaman?",
+          "words": 24,
+          "gain": 1.728,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 291.36,
+          "t_end": 302.76,
+          "segments": [
+            [
+              291.4,
+              292.56
+            ],
+            [
+              293.09,
+              296.71
+            ],
+            [
+              297.29,
+              299.43
+            ],
+            [
+              300.02,
+              302.76
+            ]
+          ]
+        }
+      ]
+    },
+    "C21": {
+      "t_start": 303.56,
+      "t_end": 318.08,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch21-nora-dramatic-slow.wav",
+          "processed": "lilin-ch21-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam kedua, api itu bergoyang kecil untuk pertama kalinya. Hanya sebentar, seperti ditiup napas. Sari langsung duduk tegak, tangannya melayang di atas api, siap memadamkan.",
+          "words": 25,
+          "gain": 1.42,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 303.56,
+          "t_end": 318.08,
+          "segments": [
+            [
+              303.6,
+              304.66
+            ],
+            [
+              305.14,
+              308.57
+            ],
+            [
+              308.97,
+              311.79
+            ],
+            [
+              312.58,
+              314.32
+            ],
+            [
+              314.67,
+              318.08
+            ]
+          ]
+        }
+      ]
+    },
+    "C22": {
+      "t_start": 318.88,
+      "t_end": 334.35,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch22-nora-dramatic-slow.wav",
+          "processed": "lilin-ch22-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Tapi api itu tegak lagi. Dan sebelum fajar, Bambang pulang lebih cepat dari biasanya, napasnya memburu, kain hitamnya hanya terisi separuh. Malam itu, ada yang hampir menangkapnya.",
+          "words": 27,
+          "gain": 1.509,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 318.88,
+          "t_end": 334.35,
+          "segments": [
+            [
+              318.96,
+              321.13
+            ],
+            [
+              321.64,
+              330.41
+            ],
+            [
+              331.34,
+              332.18
+            ],
+            [
+              332.57,
+              334.35
+            ]
+          ]
+        }
+      ]
+    },
+    "C23": {
+      "t_start": 335.15,
+      "t_end": 349.79,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch23-nora-dramatic-slow.wav",
+          "processed": "lilin-ch23-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam ketiga, warga mulai berjaga bergiliran. Ada yang membawa kentongan, ada yang duduk di pos ronda sampai pagi. Sari tetap di depan baskomnya, jam sebelas, seperti biasa.",
+          "words": 27,
+          "gain": 1.498,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 335.15,
+          "t_end": 349.79,
+          "segments": [
+            [
+              335.19,
+              338.98
+            ],
+            [
+              339.67,
+              344.19
+            ],
+            [
+              345.06,
+              347.04
+            ],
+            [
+              347.52,
+              349.79
+            ]
+          ]
+        }
+      ]
+    },
+    "C24": {
+      "t_start": 350.59,
+      "t_end": 364.59,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch24-nora-dramatic-slow.wav",
+          "processed": "lilin-ch24-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam itu api lilinnya tegak lebih lama dari biasanya. Lalu serangga di luar berhenti berbunyi. Sunyi. Dan dari jendela, Sari melihat dinding rumah seberang.",
+          "words": 24,
+          "gain": 1.325,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 350.59,
+          "t_end": 364.59,
+          "segments": [
+            [
+              350.63,
+              354.69
+            ],
+            [
+              355.27,
+              358.44
+            ],
+            [
+              358.89,
+              359.5
+            ],
+            [
+              360.58,
+              361.83
+            ],
+            [
+              362.34,
+              364.6
+            ]
+          ]
+        }
+      ]
+    },
+    "C25": {
+      "t_start": 365.39,
+      "t_end": 379.24,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch25-sari-frightened-slow.wav",
+          "processed": "lilin-ch25-sari-frightened-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "frightened",
+          "text": "Ada bayangan besar di dinding itu. Bergerak pelan, menggesek. Itu bukan anjing. Itu terlalu besar untuk anjing, dan bentuknya... seperti babi.",
+          "words": 21,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 365.39,
+          "t_end": 379.24,
+          "segments": [
+            [
+              365.62,
+              368.56
+            ],
+            [
+              369.24,
+              370.11
+            ],
+            [
+              370.69,
+              371.57
+            ],
+            [
+              372.15,
+              373.37
+            ],
+            [
+              373.96,
+              375.92
+            ],
+            [
+              376.54,
+              377.3
+            ],
+            [
+              378.24,
+              379.23
+            ]
+          ]
+        }
+      ]
+    },
+    "C26": {
+      "t_start": 380.04,
+      "t_end": 395.56,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch26-nora-dramatic-slow.wav",
+          "processed": "lilin-ch26-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Lampu rumah seberang padam. Bayangan itu berhenti, seperti tahu sedang dilihat. Sari menahan napas di depan baskomnya, tangannya gemetar di atas lutut.",
+          "words": 22,
+          "gain": 1.554,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 380.04,
+          "t_end": 395.56,
+          "segments": [
+            [
+              380.32,
+              382.59
+            ],
+            [
+              383.64,
+              385.04
+            ],
+            [
+              385.82,
+              387.61
+            ],
+            [
+              388.87,
+              391.73
+            ],
+            [
+              392.6,
+              393.33
+            ],
+            [
+              393.68,
+              395.56
+            ]
+          ]
+        }
+      ]
+    },
+    "C27": {
+      "t_start": 396.36,
+      "t_end": 409.77,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch27-nora-dramatic-slow.wav",
+          "processed": "lilin-ch27-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Lalu bayangan itu hilang ke arah lorong kampung. Api lilin Sari tetap tegak. Dan menjelang fajar, Bambang pulang membawa kain hitam yang kembali penuh.",
+          "words": 24,
+          "gain": 1.371,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 396.36,
+          "t_end": 409.77,
+          "segments": [
+            [
+              396.41,
+              399.77
+            ],
+            [
+              400.46,
+              402.96
+            ],
+            [
+              403.93,
+              405.72
+            ],
+            [
+              406.07,
+              409.77
+            ]
+          ]
+        }
+      ]
+    },
+    "C28": {
+      "t_start": 410.57,
+      "t_end": 424.56,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch28-sari-sad-slow.wav",
+          "processed": "lilin-ch28-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Malam itu aku tidak berani bertanya. Tapi aku mulai mengerti, Laras. Yang menggesek dinding tetangga itu bukan orang. Dan yang menjaganya tetap hidup... aku.",
+          "words": 24,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 410.57,
+          "t_end": 424.56,
+          "segments": [
+            [
+              410.62,
+              413.74
+            ],
+            [
+              414.29,
+              416.06
+            ],
+            [
+              416.45,
+              417.23
+            ],
+            [
+              417.66,
+              420.41
+            ],
+            [
+              420.84,
+              422.99
+            ],
+            [
+              424.14,
+              424.57
+            ]
+          ]
+        }
+      ]
+    },
+    "C29": {
+      "t_start": 425.36,
+      "t_end": 444.53,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch29-nora-dramatic-slow.wav",
+          "processed": "lilin-ch29-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Pagi harinya, di tanah basah depan rumah seberang, ada jejak kaki babi. Besar, dalam, hanya sepasang jejak yang datang dan pergi. Warga berkumpul, dan tidak ada yang berani menyentuhnya.",
+          "words": 29,
+          "gain": 1.682,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 425.36,
+          "t_end": 444.53,
+          "segments": [
+            [
+              425.66,
+              426.93
+            ],
+            [
+              427.63,
+              430.22
+            ],
+            [
+              430.72,
+              432.19
+            ],
+            [
+              433.14,
+              433.82
+            ],
+            [
+              434.46,
+              434.98
+            ],
+            [
+              435.68,
+              437.77
+            ],
+            [
+              438.19,
+              438.85
+            ],
+            [
+              440.09,
+              441.19
+            ],
+            [
+              441.98,
+              444.52
+            ]
+          ]
+        }
+      ]
+    },
+    "C30": {
+      "t_start": 445.33,
+      "t_end": 457.01,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch30-nora-dramatic-slow.wav",
+          "processed": "lilin-ch30-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam keempat, sebelum jam sebelas, Sari memberanikan diri bertanya. Bambang sedang melipat kain hitam itu, menyimpannya di bawah kasur mereka.",
+          "words": 20,
+          "gain": 1.376,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 445.33,
+          "t_end": 457.01,
+          "segments": [
+            [
+              445.37,
+              450.94
+            ],
+            [
+              452.07,
+              454.42
+            ],
+            [
+              454.87,
+              457.01
+            ]
+          ]
+        }
+      ]
+    },
+    "C31": {
+      "t_start": 457.81,
+      "t_end": 468.58,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch31-sari-calm-slow.wav",
+          "processed": "lilin-ch31-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Mas, jawab aku sekali ini saja. Kamu berubah jadi apa di luar sana? Dan kain hitam itu, kamu dapat dari siapa di Gunung Kawi?",
+          "words": 24,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 457.81,
+          "t_end": 468.58,
+          "segments": [
+            [
+              457.84,
+              458.29
+            ],
+            [
+              458.65,
+              460.53
+            ],
+            [
+              461.22,
+              463.31
+            ],
+            [
+              463.92,
+              467.81
+            ]
+          ]
+        }
+      ]
+    },
+    "C32": {
+      "t_start": 469.38,
+      "t_end": 482.54,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch32-bambang-serious-slow.wav",
+          "processed": "lilin-ch32-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Dari kuncen. Syaratnya cuma satu, dan sudah aku sanggupi. Tugasmu cuma menjaga lilin itu. Jangan tanya syaratnya. Percaya saja sama aku.",
+          "words": 21,
+          "gain": 1.413,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 469.38,
+          "t_end": 482.54,
+          "segments": [
+            [
+              469.41,
+              470.4
+            ],
+            [
+              471.05,
+              472.57
+            ],
+            [
+              472.97,
+              474.66
+            ],
+            [
+              475.4,
+              477.39
+            ],
+            [
+              477.9,
+              479.21
+            ],
+            [
+              480.38,
+              481.37
+            ],
+            [
+              481.79,
+              482.53
+            ]
+          ]
+        }
+      ]
+    },
+    "C33": {
+      "t_start": 483.34,
+      "t_end": 494.33,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch33-sari-calm-slow.wav",
+          "processed": "lilin-ch33-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Syarat apa yang tidak boleh diketahui istri sendiri? Kalau memang tidak berbahaya, kenapa aku tidak boleh tidur? Kenapa apinya tidak boleh padam sendiri?",
+          "words": 23,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 483.34,
+          "t_end": 494.33,
+          "segments": [
+            [
+              483.41,
+              487.08
+            ],
+            [
+              487.54,
+              491.33
+            ],
+            [
+              491.96,
+              494.33
+            ]
+          ]
+        }
+      ]
+    },
+    "C34": {
+      "t_start": 496.13,
+      "t_end": 507.56,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch34-bambang-serious-slow.wav",
+          "processed": "lilin-ch34-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Karena kalau api itu padam sendiri sebelum aku pulang, aku tidak akan pernah pulang, Sari. Itu saja yang perlu kamu tahu. Jaga apinya.",
+          "words": 23,
+          "gain": 1.485,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 496.13,
+          "t_end": 507.56,
+          "segments": [
+            [
+              496.18,
+              500.45
+            ],
+            [
+              500.96,
+              503.5
+            ],
+            [
+              504.05,
+              505.82
+            ],
+            [
+              506.47,
+              507.56
+            ]
+          ]
+        }
+      ]
+    },
+    "C35": {
+      "t_start": 508.36,
+      "t_end": 522.91,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch35-nora-dramatic-slow.wav",
+          "processed": "lilin-ch35-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam itu Sari menguji aturan itu. Jam dua belas, api masih tegak, dan Sari memadamkannya dengan jarinya sendiri. Bukan karena bergoyang. Karena dia ingin tahu.",
+          "words": 25,
+          "gain": 1.396,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 508.36,
+          "t_end": 522.91,
+          "segments": [
+            [
+              508.4,
+              511.3
+            ],
+            [
+              511.9,
+              518.33
+            ],
+            [
+              519.08,
+              520.51
+            ],
+            [
+              521.54,
+              522.92
+            ]
+          ]
+        }
+      ]
+    },
+    "C36": {
+      "t_start": 523.71,
+      "t_end": 542.12,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch36-nora-dramatic-slow.wav",
+          "processed": "lilin-ch36-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Tidak sampai semenit, pintu belakang terbuka. Bambang berdiri di sana, napasnya berat, kain hitamnya kosong. Dia menatap baskom itu, lalu menatap istrinya.",
+          "words": 22,
+          "gain": 1.551,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 523.71,
+          "t_end": 542.12,
+          "segments": [
+            [
+              524.01,
+              525.83
+            ],
+            [
+              526.36,
+              527.95
+            ],
+            [
+              528.93,
+              530.79
+            ],
+            [
+              531.48,
+              535.49
+            ],
+            [
+              536.56,
+              538.48
+            ],
+            [
+              539.45,
+              542.11
+            ]
+          ]
+        }
+      ]
+    },
+    "C37": {
+      "t_start": 542.92,
+      "t_end": 554.79,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch37-bambang-serious-slow.wav",
+          "processed": "lilin-ch37-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Kamu mau membunuhku? Kalau kamu padamkan saat api tegak, aku pulang dengan tangan kosong, dan perjanjiannya tidak batal. Besok malam kita ulangi lagi.",
+          "words": 23,
+          "gain": 1.383,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 542.92,
+          "t_end": 554.79,
+          "segments": [
+            [
+              542.97,
+              544.21
+            ],
+            [
+              544.97,
+              547.21
+            ],
+            [
+              547.58,
+              551.66
+            ],
+            [
+              552.77,
+              554.79
+            ]
+          ]
+        }
+      ]
+    },
+    "C38": {
+      "t_start": 555.59,
+      "t_end": 568.97,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch38-sari-sad-slow.wav",
+          "processed": "lilin-ch38-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Malam itu aku belajar dua hal, Laras. Api yang kupadamkan hanya menarik Bapakmu pulang. Tapi api yang padam sendiri... itu yang tidak boleh terjadi.",
+          "words": 24,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 555.59,
+          "t_end": 568.97,
+          "segments": [
+            [
+              555.65,
+              559.25
+            ],
+            [
+              559.84,
+              563.23
+            ],
+            [
+              563.75,
+              566.04
+            ],
+            [
+              567.27,
+              568.97
+            ]
+          ]
+        }
+      ]
+    },
+    "C39": {
+      "t_start": 569.77,
+      "t_end": 582.34,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch39-nora-dramatic-slow.wav",
+          "processed": "lilin-ch39-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam kelima, warga berjaga lebih banyak. Kentongan dipukul tiap jam. Lorong kampung dijaga dua orang bergiliran, dan tidak ada rumah yang lampunya padam.",
+          "words": 23,
+          "gain": 1.414,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 569.77,
+          "t_end": 582.34,
+          "segments": [
+            [
+              569.81,
+              570.8
+            ],
+            [
+              571.19,
+              573.51
+            ],
+            [
+              573.89,
+              575.84
+            ],
+            [
+              576.78,
+              582.34
+            ]
+          ]
+        }
+      ]
+    },
+    "C40": {
+      "t_start": 583.14,
+      "t_end": 597.16,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch40-nora-dramatic-slow.wav",
+          "processed": "lilin-ch40-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Jam satu malam, untuk pertama kalinya, api lilin Sari bergoyang hebat. Bukan tertiup angin. Jendela tertutup rapat. Api itu miring, seperti ditarik ke satu arah.",
+          "words": 25,
+          "gain": 1.546,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 583.14,
+          "t_end": 597.16,
+          "segments": [
+            [
+              583.18,
+              589.0
+            ],
+            [
+              589.48,
+              591.03
+            ],
+            [
+              591.54,
+              593.18
+            ],
+            [
+              593.74,
+              597.16
+            ]
+          ]
+        }
+      ]
+    },
+    "C41": {
+      "t_start": 597.96,
+      "t_end": 609.56,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch41-sari-frightened-slow.wav",
+          "processed": "lilin-ch41-sari-frightened-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "frightened",
+          "text": "Mas... Mas Bambang dalam bahaya. Kata Mas, kalau bergoyang, padamkan. Cepat. Tapi tanganku kenapa tidak mau bergerak? Ada apa di luar sana?",
+          "words": 22,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 597.96,
+          "t_end": 609.56,
+          "segments": [
+            [
+              598.01,
+              598.72
+            ],
+            [
+              599.09,
+              603.96
+            ],
+            [
+              604.4,
+              605.04
+            ],
+            [
+              605.41,
+              607.95
+            ],
+            [
+              608.37,
+              609.56
+            ]
+          ]
+        }
+      ]
+    },
+    "C42": {
+      "t_start": 610.36,
+      "t_end": 623.59,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch42-nora-dramatic-slow.wav",
+          "processed": "lilin-ch42-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Dari lorong terdengar kentongan dipukul bertalu-talu, dan suara warga berlari. Sari berdiri, membuka jendela sedikit, dan melihat halaman rumahnya sendiri.",
+          "words": 20,
+          "gain": 1.529,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 610.36,
+          "t_end": 623.59,
+          "segments": [
+            [
+              610.41,
+              614.2
+            ],
+            [
+              614.72,
+              616.62
+            ],
+            [
+              617.39,
+              618.55
+            ],
+            [
+              619.1,
+              623.6
+            ]
+          ]
+        }
+      ]
+    },
+    "C43": {
+      "t_start": 625.19,
+      "t_end": 638.49,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch43-nora-dramatic-slow.wav",
+          "processed": "lilin-ch43-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Seekor babi besar melintas di halaman itu. Punggungnya terluka, basah mengkilap kena cahaya bulan. Babi itu berhenti, menoleh ke jendela Sari, lalu hilang ke gelap.",
+          "words": 25,
+          "gain": 1.408,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 625.19,
+          "t_end": 638.49,
+          "segments": [
+            [
+              625.24,
+              628.08
+            ],
+            [
+              628.76,
+              629.9
+            ],
+            [
+              630.33,
+              632.51
+            ],
+            [
+              633.32,
+              634.59
+            ],
+            [
+              635.05,
+              636.52
+            ],
+            [
+              637.01,
+              638.49
+            ]
+          ]
+        }
+      ]
+    },
+    "C44": {
+      "t_start": 639.29,
+      "t_end": 652.61,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch44-sari-sad-slow.wav",
+          "processed": "lilin-ch44-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Tanganku akhirnya bergerak. Kupadamkan api itu dengan telapak tanganku sendiri. Dan tidak lama kemudian, Bapakmu pulang lewat pintu belakang, memegangi punggungnya.",
+          "words": 21,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 639.29,
+          "t_end": 652.61,
+          "segments": [
+            [
+              639.37,
+              641.55
+            ],
+            [
+              642.16,
+              645.14
+            ],
+            [
+              646.13,
+              648.1
+            ],
+            [
+              648.53,
+              650.73
+            ],
+            [
+              651.2,
+              652.61
+            ]
+          ]
+        }
+      ]
+    },
+    "C45": {
+      "t_start": 653.41,
+      "t_end": 668.56,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch45-nora-dramatic-slow.wav",
+          "processed": "lilin-ch45-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Pagi harinya Sari melihat luka itu jelas. Luka memanjang di punggung Bambang, persis di tempat yang sama dengan luka babi di halamannya semalam.",
+          "words": 23,
+          "gain": 1.436,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 653.41,
+          "t_end": 668.56,
+          "segments": [
+            [
+              653.71,
+              655.0
+            ],
+            [
+              655.55,
+              658.45
+            ],
+            [
+              659.3,
+              659.7
+            ],
+            [
+              660.18,
+              662.58
+            ],
+            [
+              663.36,
+              668.56
+            ]
+          ]
+        }
+      ]
+    },
+    "C46": {
+      "t_start": 669.36,
+      "t_end": 681.7,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch46-nora-dramatic-slow.wav",
+          "processed": "lilin-ch46-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam keenam, Sari tidak menyalakan lilin itu. Dia duduk di depan baskom kosong, menunggu Bambang pulang dari pos ronda, dan bertanya untuk terakhir kalinya.",
+          "words": 24,
+          "gain": 1.384,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 669.36,
+          "t_end": 681.7,
+          "segments": [
+            [
+              669.4,
+              670.48
+            ],
+            [
+              670.88,
+              673.06
+            ],
+            [
+              673.95,
+              676.05
+            ],
+            [
+              676.63,
+              681.7
+            ]
+          ]
+        }
+      ]
+    },
+    "C47": {
+      "t_start": 684.0,
+      "t_end": 694.97,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch47-sari-calm-slow.wav",
+          "processed": "lilin-ch47-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Luka di punggungmu itu luka babi semalam, Mas. Aku melihatnya sendiri. Sekarang jawab aku. Apa syarat dari kuncen itu? Siapa yang kamu janjikan?",
+          "words": 23,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 684.0,
+          "t_end": 694.97,
+          "segments": [
+            [
+              684.05,
+              687.44
+            ],
+            [
+              687.96,
+              689.42
+            ],
+            [
+              689.83,
+              690.91
+            ],
+            [
+              691.49,
+              693.01
+            ],
+            [
+              693.53,
+              694.97
+            ]
+          ]
+        }
+      ]
+    },
+    "C48": {
+      "t_start": 696.37,
+      "t_end": 718.13,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch48-bambang-serious-slow.wav",
+          "processed": "lilin-ch48-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Yang paling aku sayangi, Sari. Itu syaratnya. Kuncen bilang, yang dijanjikan harus yang paling disayangi, kalau tidak, kain hitam ini tidak akan bekerja. Aku menandatangani janji itu dengan menyebut namanya, Sari. Nama Laras.",
+          "words": 33,
+          "gain": 1.374,
+          "pitch_factor": 1.0,
+          "extended_gaps": [
+            0.62,
+            0.56,
+            0.68,
+            0.56,
+            0.83,
+            0.55
+          ],
+          "t_start": 696.37,
+          "t_end": 718.13,
+          "segments": [
+            [
+              696.41,
+              698.66
+            ],
+            [
+              699.86,
+              700.84
+            ],
+            [
+              702.04,
+              705.84
+            ],
+            [
+              707.04,
+              710.32
+            ],
+            [
+              711.52,
+              714.32
+            ],
+            [
+              715.52,
+              716.03
+            ],
+            [
+              717.23,
+              718.14
+            ]
+          ]
+        }
+      ]
+    },
+    "C49": {
+      "t_start": 718.93,
+      "t_end": 730.22,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch49-sari-calm-slow.wav",
+          "processed": "lilin-ch49-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Yang paling kamu sayangi... Mas. Jangan bilang. Jangan bilang itu Laras. Bilang sama aku itu bukan anak kita. Bilang sekarang, Mas.",
+          "words": 21,
+          "gain": 1.776,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 718.93,
+          "t_end": 730.22,
+          "segments": [
+            [
+              718.96,
+              720.6
+            ],
+            [
+              721.24,
+              721.65
+            ],
+            [
+              722.14,
+              725.13
+            ],
+            [
+              725.7,
+              728.0
+            ],
+            [
+              728.53,
+              729.41
+            ],
+            [
+              729.81,
+              730.22
+            ]
+          ]
+        }
+      ]
+    },
+    "C50": {
+      "t_start": 731.02,
+      "t_end": 750.18,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch50-bambang-serious-slow.wav",
+          "processed": "lilin-ch50-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Malam ketujuh, sebelum fajar, dia akan ditagih. Aku pikir kita bisa berhenti sebelum itu. Aku pikir tujuh malam cukup untuk membayar semua utang kita, lalu kita berhenti, dan tidak ada yang perlu tahu syaratnya.",
+          "words": 34,
+          "gain": 1.47,
+          "pitch_factor": 1.0,
+          "extended_gaps": [
+            0.64,
+            0.45,
+            0.1,
+            0.45
+          ],
+          "t_start": 731.02,
+          "t_end": 750.18,
+          "segments": [
+            [
+              731.09,
+              732.12
+            ],
+            [
+              733.32,
+              735.86
+            ],
+            [
+              737.06,
+              739.57
+            ],
+            [
+              740.77,
+              744.86
+            ],
+            [
+              746.06,
+              750.18
+            ]
+          ]
+        }
+      ]
+    },
+    "C51": {
+      "t_start": 750.98,
+      "t_end": 766.74,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch51-sari-sad-slow.wav",
+          "processed": "lilin-ch51-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Jadi selama ini aku menjaga lilin, supaya anakku sendiri yang diambil? Enam malam aku duduk di depan baskom ini, Laras. Enam malam aku ikut membunuhnya.",
+          "words": 25,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [
+            0.79,
+            0.42,
+            0.45,
+            0.85
+          ],
+          "t_start": 750.98,
+          "t_end": 766.74,
+          "segments": [
+            [
+              751.02,
+              754.43
+            ],
+            [
+              755.63,
+              757.58
+            ],
+            [
+              758.78,
+              762.11
+            ],
+            [
+              763.31,
+              764.09
+            ],
+            [
+              765.29,
+              766.74
+            ]
+          ]
+        }
+      ]
+    },
+    "C52": {
+      "t_start": 767.54,
+      "t_end": 793.3,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch52-bambang-serious-slow.wav",
+          "processed": "lilin-ch52-bambang-serious-slow-treated.wav",
+          "speaker": "Bambang",
+          "voice": "sam",
+          "style": "serious",
+          "text": "Kalau janji itu tidak dipenuhi, nyawaku yang jadi gantinya, Sari. Itu kata kuncen. Jadi malam ketujuh nanti, jaga apinya. Apa pun yang terjadi, jaga apinya. Kalau apinya tegak sampai fajar, mungkin dia hanya mengambil uangnya saja. Mungkin.",
+          "words": 37,
+          "gain": 1.444,
+          "pitch_factor": 1.0,
+          "extended_gaps": [
+            0.72,
+            0.76,
+            0.57,
+            0.64,
+            0.67,
+            0.49,
+            0.76,
+            0.19
+          ],
+          "t_start": 767.54,
+          "t_end": 793.3,
+          "segments": [
+            [
+              767.6,
+              769.77
+            ],
+            [
+              770.97,
+              772.79
+            ],
+            [
+              773.99,
+              774.54
+            ],
+            [
+              775.74,
+              776.66
+            ],
+            [
+              777.86,
+              780.81
+            ],
+            [
+              782.01,
+              784.76
+            ],
+            [
+              785.96,
+              787.9
+            ],
+            [
+              789.1,
+              791.54
+            ],
+            [
+              792.74,
+              793.3
+            ]
+          ]
+        }
+      ]
+    },
+    "C53": {
+      "t_start": 794.1,
+      "t_end": 810.16,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch53-sari-calm-slow.wav",
+          "processed": "lilin-ch53-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Tidak. Malam ketujuh nanti, aku yang memutuskan. Bukan kuncen itu, bukan kain hitam itu. Aku ibunya, Mas. Aku yang memutuskan siapa yang pulang.",
+          "words": 23,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [
+            0.7,
+            0.56,
+            0.6,
+            0.8,
+            0.83
+          ],
+          "t_start": 794.1,
+          "t_end": 810.16,
+          "segments": [
+            [
+              794.14,
+              794.64
+            ],
+            [
+              795.84,
+              798.75
+            ],
+            [
+              799.95,
+              802.88
+            ],
+            [
+              804.08,
+              804.86
+            ],
+            [
+              806.06,
+              806.61
+            ],
+            [
+              807.81,
+              810.16
+            ]
+          ]
+        }
+      ]
+    },
+    "C54": {
+      "t_start": 810.96,
+      "t_end": 823.35,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch54-nora-dramatic-slow.wav",
+          "processed": "lilin-ch54-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam itu juga Sari mencoba membakar kain hitam itu di dapur. Apinya tidak mau menyentuh kain itu. Kain itu tetap dingin, seperti baru diangkat dari air.",
+          "words": 26,
+          "gain": 1.419,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 810.96,
+          "t_end": 823.35,
+          "segments": [
+            [
+              811.0,
+              815.72
+            ],
+            [
+              816.14,
+              818.52
+            ],
+            [
+              819.57,
+              820.92
+            ],
+            [
+              821.31,
+              823.35
+            ]
+          ]
+        }
+      ]
+    },
+    "C55": {
+      "t_start": 824.15,
+      "t_end": 838.91,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch55-nora-dramatic-slow.wav",
+          "processed": "lilin-ch55-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam ketujuh. Jam sebelas, Sari menyalakan lilin itu untuk terakhir kalinya. Tangannya tenang. Terlalu tenang, untuk seorang ibu yang tahu apa yang akan ditagih sebelum fajar.",
+          "words": 26,
+          "gain": 1.424,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 824.15,
+          "t_end": 838.91,
+          "segments": [
+            [
+              824.19,
+              825.55
+            ],
+            [
+              826.23,
+              830.73
+            ],
+            [
+              831.32,
+              832.49
+            ],
+            [
+              833.32,
+              834.23
+            ],
+            [
+              834.69,
+              838.91
+            ]
+          ]
+        }
+      ]
+    },
+    "C56": {
+      "t_start": 839.71,
+      "t_end": 852.5,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch56-sari-calm-slow.wav",
+          "processed": "lilin-ch56-sari-calm-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "calm",
+          "text": "Kalau api ini tegak sampai fajar, Laras yang diambil. Kalau kupadamkan, Bapakmu pulang, dan besok malam semuanya terulang lagi. Jadi malam ini, aku menunggu.",
+          "words": 24,
+          "gain": 1.774,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 839.71,
+          "t_end": 852.5,
+          "segments": [
+            [
+              839.76,
+              843.73
+            ],
+            [
+              844.4,
+              849.7
+            ],
+            [
+              850.33,
+              852.51
+            ]
+          ]
+        }
+      ]
+    },
+    "C57": {
+      "t_start": 853.3,
+      "t_end": 866.91,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch57-nora-dramatic-slow.wav",
+          "processed": "lilin-ch57-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Lewat tengah malam, kentongan mulai dipukul dari ujung kampung. Makin lama makin dekat. Api lilin Sari mulai miring, pelan, lalu bergoyang tidak stabil.",
+          "words": 23,
+          "gain": 1.461,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 853.3,
+          "t_end": 866.91,
+          "segments": [
+            [
+              853.36,
+              854.77
+            ],
+            [
+              855.16,
+              857.97
+            ],
+            [
+              858.65,
+              860.67
+            ],
+            [
+              861.38,
+              866.91
+            ]
+          ]
+        }
+      ]
+    },
+    "C58": {
+      "t_start": 868.51,
+      "t_end": 886.52,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch58-nora-dramatic-slow.wav",
+          "processed": "lilin-ch58-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Serangga di luar berhenti. Sunyi sekali. Dari jendela, di halaman yang gelap, bayangan babi besar itu berhenti bergerak. Dia menatap ke arah rumah Sari, lama sekali, seperti menunggu keputusan dari dalam rumah itu sendiri.",
+          "words": 34,
+          "gain": 1.488,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 868.51,
+          "t_end": 886.52,
+          "segments": [
+            [
+              868.57,
+              870.48
+            ],
+            [
+              871.05,
+              872.24
+            ],
+            [
+              872.59,
+              878.86
+            ],
+            [
+              879.51,
+              886.52
+            ]
+          ]
+        }
+      ]
+    },
+    "C59": {
+      "t_start": 887.32,
+      "t_end": 897.67,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch59-sari-frightened-slow.wav",
+          "processed": "lilin-ch59-sari-frightened-slow-pd110-treated.wav",
+          "speaker": "Sari (dalam hati)",
+          "voice": "sofia",
+          "style": "frightened",
+          "text": "Dia melihatku. Dia tahu aku di sini, di depan baskom ini. Mas, kenapa kamu berhenti? Lari, Mas. Warga sudah dekat sekali.",
+          "words": 21,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 887.32,
+          "t_end": 897.67,
+          "segments": [
+            [
+              887.36,
+              888.52
+            ],
+            [
+              888.98,
+              891.92
+            ],
+            [
+              892.55,
+              894.24
+            ],
+            [
+              894.76,
+              897.67
+            ]
+          ]
+        }
+      ]
+    },
+    "C60": {
+      "t_start": 898.47,
+      "t_end": 922.5,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch60-nora-dramatic-slow.wav",
+          "processed": "lilin-ch60-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Api itu bergoyang hebat sekarang, miring sampai hampir menyentuh air. Aturannya jelas: padamkan, dan Bambang pulang selamat. Sari mengangkat tangannya ke atas api, persis seperti enam malam sebelumnya, persis seperti yang selalu dia lakukan.",
+          "words": 34,
+          "gain": 1.506,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 898.47,
+          "t_end": 922.5,
+          "segments": [
+            [
+              898.77,
+              901.61
+            ],
+            [
+              902.4,
+              905.58
+            ],
+            [
+              906.06,
+              907.22
+            ],
+            [
+              907.9,
+              908.66
+            ],
+            [
+              909.34,
+              911.34
+            ],
+            [
+              912.39,
+              915.76
+            ],
+            [
+              916.16,
+              922.49
+            ]
+          ]
+        }
+      ]
+    },
+    "C61": {
+      "t_start": 923.3,
+      "t_end": 934.83,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch61-sari-sad-slow.wav",
+          "processed": "lilin-ch61-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Tanganku gemetar di atas api itu, Laras. Satu gerakan saja, Bapakmu pulang. Satu gerakan saja... dan kamu yang diambil sebelum fajar.",
+          "words": 21,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 923.3,
+          "t_end": 934.83,
+          "segments": [
+            [
+              923.38,
+              926.44
+            ],
+            [
+              927.07,
+              928.48
+            ],
+            [
+              928.84,
+              931.7
+            ],
+            [
+              932.5,
+              934.83
+            ]
+          ]
+        }
+      ]
+    },
+    "C62": {
+      "t_start": 937.63,
+      "t_end": 956.64,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch62-nora-dramatic-slow.wav",
+          "processed": "lilin-ch62-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Tangan itu berhenti. Lalu ditarik kembali, pelan-pelan, ke pangkuannya. Sari menatap api itu, dan untuk pertama kalinya dalam tujuh malam, dia tidak menjaganya.",
+          "words": 23,
+          "gain": 1.437,
+          "pitch_factor": 1.0,
+          "extended_gaps": [
+            0.23,
+            0.46,
+            0.68,
+            0.02,
+            0.41,
+            0.26
+          ],
+          "t_start": 937.63,
+          "t_end": 956.64,
+          "segments": [
+            [
+              937.93,
+              939.77
+            ],
+            [
+              940.97,
+              942.54
+            ],
+            [
+              943.74,
+              944.65
+            ],
+            [
+              945.85,
+              946.85
+            ],
+            [
+              948.05,
+              949.8
+            ],
+            [
+              951.0,
+              954.01
+            ],
+            [
+              955.21,
+              956.64
+            ]
+          ]
+        }
+      ]
+    },
+    "C63": {
+      "t_start": 957.84,
+      "t_end": 970.25,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch63-nora-dramatic-slow.wav",
+          "processed": "lilin-ch63-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Hening. Kentongan berhenti. Lalu api lilin itu padam sendiri, di tengah baskom air, tanpa ditiup siapa pun. Rumah itu gelap total.",
+          "words": 21,
+          "gain": 1.603,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 957.84,
+          "t_end": 970.25,
+          "segments": [
+            [
+              957.88,
+              967.4
+            ],
+            [
+              968.2,
+              970.25
+            ]
+          ]
+        }
+      ]
+    },
+    "C64": {
+      "t_start": 971.45,
+      "t_end": 991.24,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch64-sari-sad-slow.wav",
+          "processed": "lilin-ch64-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Malam itu aku memilihmu, Laras. Bukan karena aku tidak sayang Bapakmu. Tapi karena tidak ada ibu yang boleh menjaga lilin untuk kematian anaknya sendiri. Maafkan Ibu, Laras. Malam itu Ibu memilih, dan Ibu akan menanggungnya seumur hidup.",
+          "words": 37,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 971.45,
+          "t_end": 991.24,
+          "segments": [
+            [
+              971.51,
+              974.06
+            ],
+            [
+              974.67,
+              976.8
+            ],
+            [
+              977.47,
+              982.49
+            ],
+            [
+              983.13,
+              985.19
+            ],
+            [
+              986.05,
+              988.03
+            ],
+            [
+              988.42,
+              991.25
+            ]
+          ]
+        }
+      ]
+    },
+    "C65": {
+      "t_start": 992.04,
+      "t_end": 1011.45,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch65-nora-dramatic-slow.wav",
+          "processed": "lilin-ch65-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Fajar datang. Pintu belakang tidak terbuka. Bambang tidak pulang malam itu, dan tidak pulang malam-malam berikutnya. Warga hanya menemukan kain hitam di selokan ujung kampung, tersangkut di lumpur, seperti ditinggalkan pemiliknya yang berlari.",
+          "words": 33,
+          "gain": 1.544,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 992.04,
+          "t_end": 1011.45,
+          "segments": [
+            [
+              992.1,
+              993.15
+            ],
+            [
+              993.88,
+              995.67
+            ],
+            [
+              996.3,
+              1001.16
+            ],
+            [
+              1002.19,
+              1008.35
+            ],
+            [
+              1008.8,
+              1011.45
+            ]
+          ]
+        }
+      ]
+    },
+    "C66": {
+      "t_start": 1012.25,
+      "t_end": 1031.14,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch66-nora-dramatic-slow.wav",
+          "processed": "lilin-ch66-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Di dalam kain hitam itu masih ada uang, basah, berlumpur. Tidak ada yang berani menyentuhnya. Warga menguburnya di tanah kosong, jauh dari rumah-rumah mereka, dan malam itu tidak ada satu pun warga yang berani berjaga sendirian.",
+          "words": 36,
+          "gain": 1.476,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1012.25,
+          "t_end": 1031.14,
+          "segments": [
+            [
+              1012.3,
+              1015.7
+            ],
+            [
+              1016.08,
+              1018.1
+            ],
+            [
+              1018.48,
+              1020.54
+            ],
+            [
+              1021.28,
+              1023.32
+            ],
+            [
+              1023.77,
+              1031.14
+            ]
+          ]
+        }
+      ]
+    },
+    "C67": {
+      "t_start": 1031.94,
+      "t_end": 1050.19,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch67-sari-sad-slow.wav",
+          "processed": "lilin-ch67-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Sebelum kain itu dikubur warga, kuambil selembar dari lipatannya, Laras. Bukan untuk dipakai. Untuk bukti, kalau suatu hari kamu bertanya kenapa Bapakmu tidak pernah pulang, dan kenapa Ibu tidak pernah berani menjawabnya dengan jujur.",
+          "words": 34,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 1031.94,
+          "t_end": 1050.19,
+          "segments": [
+            [
+              1032.01,
+              1034.24
+            ],
+            [
+              1034.7,
+              1036.85
+            ],
+            [
+              1037.27,
+              1037.83
+            ],
+            [
+              1038.48,
+              1039.77
+            ],
+            [
+              1040.62,
+              1050.19
+            ]
+          ]
+        }
+      ]
+    },
+    "C68": {
+      "t_start": 1050.99,
+      "t_end": 1070.66,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch68-sari-sad-slow.wav",
+          "processed": "lilin-ch68-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Uang yang tersisa di rumah, kukembalikan diam-diam ke rumah-rumah yang kehilangan. Tidak semua kembali, Laras. Tapi aku tidak mau menyimpan satu rupiah pun lagi. Uang itu bukan rezeki, Laras. Uang itu utang yang ditagih dari rumah kita.",
+          "words": 37,
+          "gain": 1.8,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 1050.99,
+          "t_end": 1070.66,
+          "segments": [
+            [
+              1051.05,
+              1052.64
+            ],
+            [
+              1053.18,
+              1056.27
+            ],
+            [
+              1057.0,
+              1059.14
+            ],
+            [
+              1059.61,
+              1062.81
+            ],
+            [
+              1063.39,
+              1066.18
+            ],
+            [
+              1067.33,
+              1070.66
+            ]
+          ]
+        }
+      ]
+    },
+    "C69": {
+      "t_start": 1071.46,
+      "t_end": 1090.71,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch69-nora-dramatic-slow.wav",
+          "processed": "lilin-ch69-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Seminggu kemudian, Sari pergi dari kampung itu membawa Laras. Rumah kecil itu ditinggalkan kosong, perabotnya dibiarkan, baskomnya tetap di lantai ruang tengah, seperti menunggu seseorang duduk lagi di depannya, menjaga api yang sudah tidak ada.",
+          "words": 35,
+          "gain": 1.516,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1071.46,
+          "t_end": 1090.71,
+          "segments": [
+            [
+              1071.52,
+              1072.77
+            ],
+            [
+              1073.22,
+              1076.51
+            ],
+            [
+              1077.5,
+              1079.81
+            ],
+            [
+              1080.36,
+              1090.71
+            ]
+          ]
+        }
+      ]
+    },
+    "C70": {
+      "t_start": 1091.51,
+      "t_end": 1110.67,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch70-nora-dramatic-slow.wav",
+          "processed": "lilin-ch70-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Bertahun-tahun surat itu tidak pernah dikirim. Sari menyimpannya di dalam amplop cokelat, bersama kain hitam yang dilipat rapi, sampai Laras dewasa dan membukanya sendiri, bertahun-tahun kemudian, jauh dari kampung itu, jauh dari Gunung Kawi.",
+          "words": 34,
+          "gain": 1.487,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1091.51,
+          "t_end": 1110.67,
+          "segments": [
+            [
+              1091.55,
+              1094.85
+            ],
+            [
+              1095.71,
+              1104.74
+            ],
+            [
+              1105.26,
+              1108.69
+            ],
+            [
+              1109.11,
+              1110.67
+            ]
+          ]
+        }
+      ]
+    },
+    "C71": {
+      "t_start": 1111.47,
+      "t_end": 1131.15,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch71-nora-dramatic-slow.wav",
+          "processed": "lilin-ch71-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Laras dewasa kembali ke kampung itu, dan masuk ke rumah kosong peninggalan orang tuanya. Perabotnya masih sama. Dan di lantai ruang tengah, baskom itu masih ada, berdebu, kering, persis di tempat ibunya dulu duduk tujuh malam berturut-turut.",
+          "words": 37,
+          "gain": 1.597,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1111.47,
+          "t_end": 1131.15,
+          "segments": [
+            [
+              1111.52,
+              1114.02
+            ],
+            [
+              1114.64,
+              1117.81
+            ],
+            [
+              1118.54,
+              1120.1
+            ],
+            [
+              1120.9,
+              1124.42
+            ],
+            [
+              1124.92,
+              1126.32
+            ],
+            [
+              1126.69,
+              1131.16
+            ]
+          ]
+        }
+      ]
+    },
+    "C72": {
+      "t_start": 1131.95,
+      "t_end": 1151.25,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch72-laras-calm-slow.wav",
+          "processed": "lilin-ch72-laras-calm-slow-pd088-treated.wav",
+          "speaker": "Laras dewasa",
+          "voice": "maya",
+          "style": "calm",
+          "text": "Ibu... jadi ini baskomnya. Tujuh malam Ibu duduk di sini, menjaga api ini, supaya aku tetap hidup. Ibu duduk di sini sendirian, tujuh malam, dan tidak ada yang menjaga Ibu.",
+          "words": 30,
+          "gain": 1.334,
+          "pitch_factor": 0.88,
+          "extended_gaps": [],
+          "t_start": 1131.95,
+          "t_end": 1151.25,
+          "segments": [
+            [
+              1131.99,
+              1132.67
+            ],
+            [
+              1133.52,
+              1135.17
+            ],
+            [
+              1136.01,
+              1137.09
+            ],
+            [
+              1137.63,
+              1139.25
+            ],
+            [
+              1139.85,
+              1141.21
+            ],
+            [
+              1141.75,
+              1143.83
+            ],
+            [
+              1144.56,
+              1146.67
+            ],
+            [
+              1147.28,
+              1148.35
+            ],
+            [
+              1148.89,
+              1151.24
+            ]
+          ]
+        }
+      ]
+    },
+    "C73": {
+      "t_start": 1152.05,
+      "t_end": 1170.68,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch73-nora-dramatic-slow.wav",
+          "processed": "lilin-ch73-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Malam itu Laras menginap di rumah kosong itu. Dia tidak menyalakan lilin apa pun. Dia tidur di kamar belakang, dan membiarkan ruang tengah gelap seperti adanya, hanya baskom kering itu yang tertinggal di lantai, diam, tidak menyala.",
+          "words": 37,
+          "gain": 1.42,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1152.05,
+          "t_end": 1170.68,
+          "segments": [
+            [
+              1152.09,
+              1155.39
+            ],
+            [
+              1156.05,
+              1158.51
+            ],
+            [
+              1159.53,
+              1161.27
+            ],
+            [
+              1161.75,
+              1168.26
+            ],
+            [
+              1168.65,
+              1169.19
+            ],
+            [
+              1169.75,
+              1170.69
+            ]
+          ]
+        }
+      ]
+    },
+    "C74": {
+      "t_start": 1172.98,
+      "t_end": 1191.46,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch74-nora-dramatic-slow.wav",
+          "processed": "lilin-ch74-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Tengah malam, Laras terbangun. Bukan karena suara. Karena sunyi. Serangga di luar berhenti, dan dari ruang tengah ada cahaya kecil yang tidak seharusnya ada, berdenyut pelan di celah pintu, seperti napas seseorang yang menunggu.",
+          "words": 34,
+          "gain": 1.568,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1172.98,
+          "t_end": 1191.46,
+          "segments": [
+            [
+              1173.06,
+              1177.72
+            ],
+            [
+              1178.35,
+              1179.27
+            ],
+            [
+              1179.82,
+              1191.46
+            ]
+          ]
+        }
+      ]
+    },
+    "C75": {
+      "t_start": 1192.86,
+      "t_end": 1208.95,
+      "subs": [
+        {
+          "part": "p1",
+          "file": "lilin-ch75-nora-dramatic-slow-p1.wav",
+          "processed": "lilin-ch75-nora-dramatic-slow-p1-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Di lantai ruang tengah, di dalam baskom air itu, sebatang lilin menyala tegak. Tanpa siapa-siapa.",
+          "words": 15,
+          "gain": 1.417,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1192.86,
+          "t_end": 1201.79,
+          "segments": [
+            [
+              1192.9,
+              1194.52
+            ],
+            [
+              1195.01,
+              1199.39
+            ],
+            [
+              1200.29,
+              1201.79
+            ]
+          ]
+        },
+        {
+          "part": "p2",
+          "file": "lilin-ch75-nora-whispering-slow-p2.wav",
+          "processed": "lilin-ch75-nora-whispering-slow-p2-treated.wav",
+          "speaker": "Nora [bisik]",
+          "voice": "nina",
+          "style": "whispering",
+          "text": "Apinya tenang, seperti sedang dijaga seseorang yang tidak terlihat.",
+          "words": 9,
+          "gain": 1.43,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1202.79,
+          "t_end": 1208.95,
+          "segments": [
+            [
+              1203.09,
+              1204.28
+            ],
+            [
+              1204.9,
+              1208.95
+            ]
+          ]
+        }
+      ]
+    },
+    "C76": {
+      "t_start": 1209.75,
+      "t_end": 1218.33,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch76-sari-sad-slow.wav",
+          "processed": "lilin-ch76-sari-sad-slow-pd110-treated.wav",
+          "speaker": "Sari (kutipan surat)",
+          "voice": "sofia",
+          "style": "sad",
+          "text": "Uang yang diambil dari dinding tetangga selalu ditagih dari dalam rumah sendiri.",
+          "words": 12,
+          "gain": 1.624,
+          "pitch_factor": 1.1,
+          "extended_gaps": [],
+          "t_start": 1209.75,
+          "t_end": 1218.33,
+          "segments": [
+            [
+              1210.02,
+              1210.56
+            ],
+            [
+              1211.14,
+              1212.17
+            ],
+            [
+              1212.67,
+              1214.24
+            ],
+            [
+              1214.83,
+              1216.33
+            ],
+            [
+              1216.79,
+              1218.34
+            ]
+          ]
+        }
+      ]
+    },
+    "C77": {
+      "t_start": 1219.13,
+      "t_end": 1233.19,
+      "subs": [
+        {
+          "part": null,
+          "file": "lilin-ch77-nora-dramatic-slow.wav",
+          "processed": "lilin-ch77-nora-dramatic-slow-treated.wav",
+          "speaker": "Nora",
+          "voice": "nina",
+          "style": "dramatic",
+          "text": "Kalau di kampungmu ada cerita seperti ini, tulis di komentar. Ceritamu bisa menjadi kisah kita berikutnya. Dan malam ini, sebelum tidur, periksa dulu... siapa yang menjaga apimu?",
+          "words": 27,
+          "gain": 1.404,
+          "pitch_factor": 1.0,
+          "extended_gaps": [],
+          "t_start": 1219.13,
+          "t_end": 1233.19,
+          "segments": [
+            [
+              1219.17,
+              1221.93
+            ],
+            [
+              1222.39,
+              1223.54
+            ],
+            [
+              1224.19,
+              1226.72
+            ],
+            [
+              1227.19,
+              1228.13
+            ],
+            [
+              1228.52,
+              1230.56
+            ],
+            [
+              1231.55,
+              1233.19
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "sfx": [
+    {
+      "chunk": "C2",
+      "file": "22-kertas-dibalik",
+      "t": 24.42,
+      "gain": 0.5,
+      "dur": 1.0,
+      "anchor": null
+    },
+    {
+      "chunk": "C2",
+      "file": "58-kain-berdesir",
+      "t": 34.36,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "kain"
+    },
+    {
+      "chunk": "C4",
+      "file": "36-tetesan-air",
+      "t": 65.62,
+      "gain": 3.5,
+      "dur": 3.0,
+      "anchor": "Dulu"
+    },
+    {
+      "chunk": "C5",
+      "file": "24-derit-pintu",
+      "t": 92.37,
+      "gain": 0.55,
+      "dur": 1.4,
+      "anchor": "pulang"
+    },
+    {
+      "chunk": "C8",
+      "file": "39-langkah-pelan",
+      "t": 127.56,
+      "gain": 1.6,
+      "dur": 3.5,
+      "anchor": "pergi"
+    },
+    {
+      "chunk": "C10",
+      "file": "53-air-bergerak",
+      "t": 164.72,
+      "gain": 0.7,
+      "dur": 2.5,
+      "anchor": "baskom"
+    },
+    {
+      "chunk": "C12",
+      "file": "64-kentongan",
+      "t": 197.55,
+      "gain": 0.55,
+      "dur": 2.2,
+      "anchor": "kentongan"
+    },
+    {
+      "chunk": "C13",
+      "file": "65-gesekan-dinding",
+      "t": 203.42,
+      "gain": 0.9,
+      "dur": 2.4,
+      "anchor": "gesekan"
+    },
+    {
+      "chunk": "C14",
+      "file": "13-detak-jantung",
+      "t": 211.34,
+      "gain": 0.1,
+      "dur": 3.6,
+      "anchor": "suara"
+    },
+    {
+      "chunk": "C15",
+      "file": "24-derit-pintu",
+      "t": 224.46,
+      "gain": 0.55,
+      "dur": 1.4,
+      "anchor": "berderit"
+    },
+    {
+      "chunk": "C15",
+      "file": "58-kain-berdesir",
+      "t": 230.47,
+      "gain": 0.14,
+      "dur": 1.2,
+      "anchor": "kain"
+    },
+    {
+      "chunk": "C16",
+      "file": "58-kain-berdesir",
+      "t": 235.95,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": null
+    },
+    {
+      "chunk": "C17",
+      "file": "58-kain-berdesir",
+      "t": 249.9,
+      "gain": 0.1,
+      "dur": 1.0,
+      "anchor": "menghitung"
+    },
+    {
+      "chunk": "C21",
+      "file": "13-detak-jantung",
+      "t": 306.32,
+      "gain": 0.09,
+      "dur": 3.6,
+      "anchor": "bergoyang"
+    },
+    {
+      "chunk": "C22",
+      "file": "24-derit-pintu",
+      "t": 324.24,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "pulang"
+    },
+    {
+      "chunk": "C22",
+      "file": "35-napas-berat",
+      "t": 328.75,
+      "gain": 0.5,
+      "dur": 2.0,
+      "anchor": "napasnya"
+    },
+    {
+      "chunk": "C23",
+      "file": "64-kentongan",
+      "t": 340.3,
+      "gain": 0.8,
+      "dur": 3.0,
+      "anchor": "kentongan"
+    },
+    {
+      "chunk": "C25",
+      "file": "65-gesekan-dinding",
+      "t": 370.77,
+      "gain": 0.75,
+      "dur": 2.4,
+      "anchor": "menggesek"
+    },
+    {
+      "chunk": "C26",
+      "file": "57-sakelar-lampu",
+      "t": 382.06,
+      "gain": 0.18,
+      "dur": 0.5,
+      "anchor": "padam"
+    },
+    {
+      "chunk": "C26",
+      "file": "13-detak-jantung",
+      "t": 389.62,
+      "gain": 0.09,
+      "dur": 3.6,
+      "anchor": "menahan"
+    },
+    {
+      "chunk": "C27",
+      "file": "24-derit-pintu",
+      "t": 406.7,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "pulang"
+    },
+    {
+      "chunk": "C30",
+      "file": "58-kain-berdesir",
+      "t": 452.28,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "melipat"
+    },
+    {
+      "chunk": "C35",
+      "file": "53-air-bergerak",
+      "t": 516.04,
+      "gain": 0.6,
+      "dur": 2.0,
+      "anchor": "memadamkannya"
+    },
+    {
+      "chunk": "C36",
+      "file": "24-derit-pintu",
+      "t": 528.98,
+      "gain": 0.55,
+      "dur": 1.4,
+      "anchor": "terbuka"
+    },
+    {
+      "chunk": "C36",
+      "file": "35-napas-berat",
+      "t": 533.32,
+      "gain": 0.5,
+      "dur": 2.0,
+      "anchor": "napasnya"
+    },
+    {
+      "chunk": "C38",
+      "file": "53-air-bergerak",
+      "t": 555.89,
+      "gain": 0.5,
+      "dur": 2.0,
+      "anchor": null
+    },
+    {
+      "chunk": "C39",
+      "file": "64-kentongan",
+      "t": 573.26,
+      "gain": 0.85,
+      "dur": 3.2,
+      "anchor": "Kentongan"
+    },
+    {
+      "chunk": "C40",
+      "file": "13-detak-jantung",
+      "t": 587.9,
+      "gain": 0.11,
+      "dur": 3.6,
+      "anchor": "bergoyang"
+    },
+    {
+      "chunk": "C41",
+      "file": "13-detak-jantung",
+      "t": 600.42,
+      "gain": 0.11,
+      "dur": 3.6,
+      "anchor": "bahaya"
+    },
+    {
+      "chunk": "C42",
+      "file": "64-kentongan",
+      "t": 611.4,
+      "gain": 1.0,
+      "dur": 3.6,
+      "anchor": "kentongan"
+    },
+    {
+      "chunk": "C42",
+      "file": "40-langkah-lari",
+      "t": 617.82,
+      "gain": 0.55,
+      "dur": 3.0,
+      "anchor": "berlari"
+    },
+    {
+      "chunk": "C43",
+      "file": "64-kentongan",
+      "t": 625.29,
+      "gain": 1.0,
+      "dur": 2.5,
+      "anchor": null
+    },
+    {
+      "chunk": "C43",
+      "file": "66-babi-mendengus",
+      "t": 634.01,
+      "gain": 0.45,
+      "dur": 1.1,
+      "anchor": "berhenti"
+    },
+    {
+      "chunk": "C44",
+      "file": "24-derit-pintu",
+      "t": 650.35,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "pintu"
+    },
+    {
+      "chunk": "C46",
+      "file": "48-pintu-ditutup",
+      "t": 678.01,
+      "gain": 0.35,
+      "dur": 1.2,
+      "anchor": "pulang"
+    },
+    {
+      "chunk": "C49",
+      "file": "13-detak-jantung",
+      "t": 722.35,
+      "gain": 0.08,
+      "dur": 3.6,
+      "anchor": "Jangan"
+    },
+    {
+      "chunk": "C54",
+      "file": "58-kain-berdesir",
+      "t": 813.62,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "kain"
+    },
+    {
+      "chunk": "C57",
+      "file": "64-kentongan",
+      "t": 855.54,
+      "gain": 0.7,
+      "dur": 3.4,
+      "anchor": "kentongan"
+    },
+    {
+      "chunk": "C57",
+      "file": "13-detak-jantung",
+      "t": 862.05,
+      "gain": 0.09,
+      "dur": 3.6,
+      "anchor": "Api"
+    },
+    {
+      "chunk": "C58",
+      "file": "66-babi-mendengus",
+      "t": 877.44,
+      "gain": 0.6,
+      "dur": 1.1,
+      "anchor": "berhenti"
+    },
+    {
+      "chunk": "C59",
+      "file": "13-detak-jantung",
+      "t": 887.98,
+      "gain": 0.11,
+      "dur": 3.6,
+      "anchor": "melihatku"
+    },
+    {
+      "chunk": "C60",
+      "file": "13-detak-jantung",
+      "t": 900.21,
+      "gain": 0.12,
+      "dur": 3.6,
+      "anchor": "bergoyang"
+    },
+    {
+      "chunk": "C63",
+      "file": "15-dentum-rendah",
+      "t": 962.96,
+      "gain": 1.5,
+      "dur": 0.55,
+      "anchor": "sendiri"
+    },
+    {
+      "chunk": "C65",
+      "file": "53-air-bergerak",
+      "t": 1005.75,
+      "gain": 0.55,
+      "dur": 2.5,
+      "anchor": "selokan"
+    },
+    {
+      "chunk": "C66",
+      "file": "41-langkah-tanah",
+      "t": 1021.54,
+      "gain": 0.25,
+      "dur": 3.0,
+      "anchor": "menguburnya"
+    },
+    {
+      "chunk": "C67",
+      "file": "58-kain-berdesir",
+      "t": 1035.49,
+      "gain": 0.1,
+      "dur": 1.2,
+      "anchor": "selembar"
+    },
+    {
+      "chunk": "C68",
+      "file": "39-langkah-pelan",
+      "t": 1055.3,
+      "gain": 2.0,
+      "dur": 3.0,
+      "anchor": "rumah-rumah"
+    },
+    {
+      "chunk": "C70",
+      "file": "22-kertas-dibalik",
+      "t": 1097.76,
+      "gain": 0.5,
+      "dur": 1.0,
+      "anchor": "amplop"
+    },
+    {
+      "chunk": "C70",
+      "file": "58-kain-berdesir",
+      "t": 1101.89,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "kain"
+    },
+    {
+      "chunk": "C71",
+      "file": "24-derit-pintu",
+      "t": 1115.51,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "masuk"
+    },
+    {
+      "chunk": "C71",
+      "file": "39-langkah-pelan",
+      "t": 1122.93,
+      "gain": 1.8,
+      "dur": 3.0,
+      "anchor": "lantai"
+    },
+    {
+      "chunk": "C72",
+      "file": "22-kertas-dibalik",
+      "t": 1132.25,
+      "gain": 0.35,
+      "dur": 1.0,
+      "anchor": null
+    }
+  ],
+  "sfx_spacing_min_s": 4.13,
+  "jumpscare_hits": [
+    {
+      "n": 1,
+      "chunk": "C43",
+      "visual": "babi luka melintas halaman (partial)",
+      "hit_t": 625.29,
+      "hit_sound": "64-kentongan (BUKAN dentum)",
+      "buildup": "pre-gap 1.6 dtk, serangga 0, bed x0.45, angin x0.35"
+    },
+    {
+      "n": 2,
+      "chunk": "C58",
+      "visual": "bayangan babi berhenti menatap rumah (awal klimaks)",
+      "hit_t": 877.44,
+      "hit_sound": "66-babi-mendengus di kata berhenti ke-2",
+      "buildup": "pre-gap 1.6 dtk, serangga 0, bed x0.35, angin x0.25"
+    }
+  ]
+}
