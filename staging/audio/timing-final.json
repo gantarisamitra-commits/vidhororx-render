@@ -1,0 +1,510 @@
+{
+ "cold_open": {
+  "start": 0.0,
+  "end": 5.0,
+  "sfx_t": 2.2,
+  "catatan": "visual tanpa narasi, piring turun satu momen gong, tanpa jumpscare"
+ },
+ "total_durasi": 1089.86,
+ "total_mmss": "18:09.86",
+ "jumpscare1": {
+  "t": 541.36,
+  "chunk": "C34",
+  "anchor": "jari-jari dingin menarik ujung kemeja",
+  "catatan": "flash+scale-jump visual di t ini; audio desir+detak+logam, tanpa dentum"
+ },
+ "jumpscare2": {
+  "t": 855.9,
+  "chunk": "C51",
+  "anchor": "jarum berhenti tepat di angka nol",
+  "catatan": "flash+scale-jump visual di t ini"
+ },
+ "dentum": {
+  "t": 855.9,
+  "file": "15-dentum-rendah.mp3",
+  "catatan": "satu-satunya dentum episode"
+ },
+ "penampakan": {
+  "kilasan_C25": 379.74,
+  "parsial_C34": 541.36,
+  "penuh_C46": 758.4,
+  "twist_C61": 1022.56
+ },
+ "hold_after": {
+  "C17": 2.0,
+  "C19": 3.0,
+  "C25": 2.5,
+  "C31": 2.0,
+  "C34": 7.0,
+  "C42": 2.5,
+  "C43": 2.0,
+  "C46": 8.0,
+  "C51": 5.0,
+  "C52": 2.5,
+  "C61": 3.0,
+  "C62": 2.0
+ },
+ "ekor_black_fade": {
+  "start": 1081.86,
+  "durasi": 8.0
+ },
+ "bab": [
+  {
+   "t": 0.0,
+   "mmss": "0:00",
+   "judul": "Timbangan yang Lebih Berat Sebelah"
+  },
+  {
+   "t": 106.38,
+   "mmss": "1:46",
+   "judul": "Pedagang Biji Kopi Tua",
+   "chunk": "C8"
+  },
+  {
+   "t": 187.18,
+   "mmss": "3:07",
+   "judul": "Malam Pertama Ramai",
+   "chunk": "C13"
+  },
+  {
+   "t": 276.26,
+   "mmss": "4:36",
+   "judul": "Syarat yang Tertulis di Buku",
+   "chunk": "C19"
+  },
+  {
+   "t": 363.58,
+   "mmss": "6:03",
+   "judul": "Receh di Laci Terkunci",
+   "chunk": "C24"
+  },
+  {
+   "t": 450.04,
+   "mmss": "7:30",
+   "judul": "Tawaran yang Ditolak",
+   "chunk": "C29"
+  },
+  {
+   "t": 538.26,
+   "mmss": "8:58",
+   "judul": "Jari Dingin di Bawah Meja",
+   "chunk": "C34"
+  },
+  {
+   "t": 612.06,
+   "mmss": "10:12",
+   "judul": "Jalan Keluar dari Wiryo",
+   "chunk": "C38"
+  },
+  {
+   "t": 719.64,
+   "mmss": "11:59",
+   "judul": "Malam Ketujuh",
+   "chunk": "C44"
+  },
+  {
+   "t": 758.4,
+   "mmss": "12:38",
+   "judul": "Sosok di Atas Piring Timbangan",
+   "chunk": "C46"
+  },
+  {
+   "t": 847.34,
+   "mmss": "14:07",
+   "judul": "Jarum Berhenti di Angka Nol",
+   "chunk": "C51"
+  },
+  {
+   "t": 1004.44,
+   "mmss": "16:44",
+   "judul": "Timbangan yang Sama",
+   "chunk": "C60"
+  },
+  {
+   "t": 1062.82,
+   "mmss": "17:42",
+   "judul": "Peringatan Terakhir",
+   "chunk": "C63"
+  }
+ ],
+ "chunk": [
+  {
+   "label": "C2",
+   "episode_start": 5.0,
+   "episode_end": 21.58,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C3",
+   "episode_start": 22.78,
+   "episode_end": 40.36,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C4",
+   "episode_start": 41.24,
+   "episode_end": 59.4,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C5",
+   "episode_start": 60.16,
+   "episode_end": 76.18,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C6",
+   "episode_start": 77.3,
+   "episode_end": 90.82,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C7",
+   "episode_start": 91.42,
+   "episode_end": 105.4,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C8",
+   "episode_start": 106.38,
+   "episode_end": 121.3,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C9",
+   "episode_start": 122.1,
+   "episode_end": 136.34,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C10",
+   "episode_start": 137.08,
+   "episode_end": 156.36,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C11",
+   "episode_start": 157.12,
+   "episode_end": 170.92,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C12",
+   "episode_start": 171.76,
+   "episode_end": 186.14,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C13",
+   "episode_start": 187.18,
+   "episode_end": 201.26,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C14",
+   "episode_start": 202.01,
+   "episode_end": 215.8,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C15",
+   "episode_start": 217.4,
+   "episode_end": 230.6,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C16",
+   "episode_start": 231.7,
+   "episode_end": 246.14,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C17",
+   "episode_start": 247.0,
+   "episode_end": 259.0,
+   "hold_after": 2.0
+  },
+  {
+   "label": "C18",
+   "episode_start": 261.72,
+   "episode_end": 274.66,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C19",
+   "episode_start": 276.26,
+   "episode_end": 290.38,
+   "hold_after": 3.0
+  },
+  {
+   "label": "C20",
+   "episode_start": 294.06,
+   "episode_end": 314.34,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C21",
+   "episode_start": 314.86,
+   "episode_end": 330.7,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C22",
+   "episode_start": 331.32,
+   "episode_end": 345.76,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C23",
+   "episode_start": 346.64,
+   "episode_end": 361.98,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C24",
+   "episode_start": 363.58,
+   "episode_end": 378.14,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C25",
+   "episode_start": 379.74,
+   "episode_end": 394.94,
+   "hold_after": 2.5
+  },
+  {
+   "label": "C26",
+   "episode_start": 398.28,
+   "episode_end": 413.78,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C27",
+   "episode_start": 415.38,
+   "episode_end": 430.54,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C28",
+   "episode_start": 431.24,
+   "episode_end": 448.38,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C29",
+   "episode_start": 450.04,
+   "episode_end": 464.68,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C30",
+   "episode_start": 465.58,
+   "episode_end": 479.8,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C31",
+   "episode_start": 481.4,
+   "episode_end": 499.44,
+   "hold_after": 2.0
+  },
+  {
+   "label": "C32",
+   "episode_start": 502.32,
+   "episode_end": 520.22,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C33",
+   "episode_start": 521.4,
+   "episode_end": 536.06,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C34",
+   "episode_start": 538.26,
+   "episode_end": 554.3,
+   "hold_after": 7.0
+  },
+  {
+   "label": "C35",
+   "episode_start": 561.3,
+   "episode_end": 579.02,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C36",
+   "episode_start": 580.02,
+   "episode_end": 594.72,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C37",
+   "episode_start": 595.74,
+   "episode_end": 611.32,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C38",
+   "episode_start": 612.06,
+   "episode_end": 627.86,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C39",
+   "episode_start": 628.86,
+   "episode_end": 645.02,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C40",
+   "episode_start": 645.46,
+   "episode_end": 660.36,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C41",
+   "episode_start": 661.24,
+   "episode_end": 674.82,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C42",
+   "episode_start": 676.42,
+   "episode_end": 693.62,
+   "hold_after": 2.5
+  },
+  {
+   "label": "C43",
+   "episode_start": 697.08,
+   "episode_end": 716.16,
+   "hold_after": 2.0
+  },
+  {
+   "label": "C44",
+   "episode_start": 719.64,
+   "episode_end": 736.02,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C45",
+   "episode_start": 737.62,
+   "episode_end": 756.2,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C46",
+   "episode_start": 758.4,
+   "episode_end": 778.06,
+   "hold_after": 8.0
+  },
+  {
+   "label": "C47",
+   "episode_start": 787.28,
+   "episode_end": 801.4,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C48",
+   "episode_start": 802.54,
+   "episode_end": 816.96,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C49",
+   "episode_start": 817.82,
+   "episode_end": 829.68,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C50",
+   "episode_start": 831.28,
+   "episode_end": 845.14,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C51",
+   "episode_start": 847.34,
+   "episode_end": 864.72,
+   "hold_after": 5.0
+  },
+  {
+   "label": "C52",
+   "episode_start": 870.66,
+   "episode_end": 887.8,
+   "hold_after": 2.5
+  },
+  {
+   "label": "C53",
+   "episode_start": 891.38,
+   "episode_end": 905.96,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C54",
+   "episode_start": 907.0,
+   "episode_end": 923.42,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C55",
+   "episode_start": 924.42,
+   "episode_end": 940.12,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C56",
+   "episode_start": 940.86,
+   "episode_end": 954.08,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C57",
+   "episode_start": 955.04,
+   "episode_end": 969.84,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C58",
+   "episode_start": 970.8,
+   "episode_end": 987.0,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C59",
+   "episode_start": 987.9,
+   "episode_end": 1002.84,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C60",
+   "episode_start": 1004.44,
+   "episode_end": 1020.96,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C61",
+   "episode_start": 1022.56,
+   "episode_end": 1041.18,
+   "hold_after": 3.0
+  },
+  {
+   "label": "C62",
+   "episode_start": 1045.18,
+   "episode_end": 1060.08,
+   "hold_after": 2.0
+  },
+  {
+   "label": "C63",
+   "episode_start": 1062.82,
+   "episode_end": 1067.64,
+   "hold_after": 0.0
+  },
+  {
+   "label": "C64",
+   "episode_start": 1068.48,
+   "episode_end": 1081.86,
+   "hold_after": 0.0
+  }
+ ]
+}
