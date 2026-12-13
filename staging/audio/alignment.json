@@ -1,0 +1,3605 @@
+{
+ "episode": "Day 07 — Kunci Kamar Belakang Itu Warisan dari ART Sebelumku — Yogyakarta 2016",
+ "metode": "faster-whisper base (utama) + small (cek), CPU int8, language=id, word_timestamps, beam 5, cpu_threads=2; alignment DP Levenshtein per kata; angka ASR diekspansi ke kata Indonesia",
+ "sumber": {
+  "bagian1": {
+   "file": "audio-source/bagian1.wav",
+   "durasi_s": 576.11,
+   "kata_asr": 1121
+  },
+  "bagian2": {
+   "file": "audio-source/bagian2.wav",
+   "durasi_s": 571.21,
+   "kata_asr": 1098
+  }
+ },
+ "cakupan": {
+  "bagian1_base": {
+   "model": "base",
+   "bagian": 1,
+   "kata_teks": 1125,
+   "kata_asr": 1121,
+   "exact": 941,
+   "mirip": 155,
+   "beda": 9,
+   "hilang": 20,
+   "sisipan": 16,
+   "terdeteksi_pct": 97.42,
+   "exact_pct": 83.64,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 575.86,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  },
+  "bagian1_small": {
+   "model": "small",
+   "bagian": 1,
+   "kata_teks": 1125,
+   "kata_asr": 1122,
+   "exact": 1019,
+   "mirip": 86,
+   "beda": 3,
+   "hilang": 17,
+   "sisipan": 14,
+   "terdeteksi_pct": 98.22,
+   "exact_pct": 90.58,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 575.94,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  },
+  "bagian2_base": {
+   "model": "base",
+   "bagian": 2,
+   "kata_teks": 1097,
+   "kata_asr": 1098,
+   "exact": 966,
+   "mirip": 114,
+   "beda": 6,
+   "hilang": 11,
+   "sisipan": 12,
+   "terdeteksi_pct": 98.45,
+   "exact_pct": 88.06,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 571.06,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  },
+  "bagian2_small": {
+   "model": "small",
+   "bagian": 2,
+   "kata_teks": 1097,
+   "kata_asr": 1096,
+   "exact": 1032,
+   "mirip": 54,
+   "beda": 1,
+   "hilang": 10,
+   "sisipan": 9,
+   "terdeteksi_pct": 99.0,
+   "exact_pct": 94.07,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 571.04,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  }
+ },
+ "anomali": {
+  "bagian1": [
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "yogyakarta",
+    "asr": "jokjakarta",
+    "t": 0.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "denah",
+    "asr": "denar",
+    "t": 9.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "majikannya",
+    "asr": "macikannya",
+    "t": 10.62
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 14.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "dikunci",
+    "asr": "kunci",
+    "t": 15.04
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "jangan",
+    "asr": "cangan",
+    "t": 16.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C3",
+    "teks": "kisah",
+    "asr": "kisa",
+    "t": 33.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 39.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 42.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 46.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "retno",
+    "asr": "no",
+    "t": 47.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "yogyakarta",
+    "asr": "jokjakarta",
+    "t": 47.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C5",
+    "teks": "teduh",
+    "asr": "taduh",
+    "t": 52.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C5",
+    "teks": "hujan",
+    "asr": "ujan",
+    "t": 55.8
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C5",
+    "teks": "painem",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C5",
+    "teks": "tiba",
+    "asr": "payneptiba",
+    "t": 64.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C6",
+    "teks": "pada",
+    "asr": "padahari",
+    "t": 65.64
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C6",
+    "teks": "hari",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "pelan",
+    "asr": "telan",
+    "t": 83.12
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C7",
+    "teks": "tidurmu",
+    "asr": "di",
+    "t": 87.56
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "rumah",
+    "t": 87.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "kalau",
+    "asr": "kalo",
+    "t": 88.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "malam",
+    "asr": "alampin",
+    "t": 89.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "pintu",
+    "asr": "tu",
+    "t": 89.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 92.84
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C7",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "painem",
+    "asr": "payne",
+    "t": 95.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "mbok",
+    "asr": "moh",
+    "t": 97.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 104.88
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C8",
+    "teks": "tas",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "kain",
+    "asr": "taskain",
+    "t": 105.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 108.12
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C8",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 110.04
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C9",
+    "teks": "retno",
+    "asr": "noter",
+    "t": 110.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "terkejut",
+    "asr": "kejut",
+    "t": 110.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "sebelas",
+    "asr": "sebelastahun",
+    "t": 113.1
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C9",
+    "teks": "tahun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C9",
+    "teks": "painem",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "memahami",
+    "asr": "paynememahami",
+    "t": 116.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "motifnya",
+    "asr": "motivnya",
+    "t": 118.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "sebelas",
+    "asr": "sebelastahun",
+    "t": 122.24
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C9",
+    "teks": "tahun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "terlelap",
+    "asr": "terlalap",
+    "t": 125.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "membersihkan",
+    "asr": "memersikan",
+    "t": 129.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "painem",
+    "asr": "payne",
+    "t": 131.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "cokelat",
+    "asr": "chocolate",
+    "t": 133.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "gemetar",
+    "asr": "kemetar",
+    "t": 138.32
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "seolah",
+    "asr": "soalnya",
+    "t": 139.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "maafkan",
+    "asr": "memawakan",
+    "t": 146.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 148.96
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C11",
+    "teks": "di",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "tanganmu",
+    "asr": "ditanganmu",
+    "t": 157.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "dipindahkan",
+    "asr": "dipindakan",
+    "t": 160.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 162.9
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C11",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "memuat",
+    "asr": "membuat",
+    "t": 167.3
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "digarisbawahi",
+    "asr": "digaris",
+    "t": 169.12
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "bawahir",
+    "t": 169.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "tumbalnya",
+    "asr": "tungbalnya",
+    "t": 172.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "nyenyak",
+    "asr": "nyanyak",
+    "t": 174.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 175.06
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C12",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "dicoret",
+    "asr": "dicorit",
+    "t": 186.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C13",
+    "teks": "makhluk",
+    "asr": "mahluk",
+    "t": 194.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C13",
+    "teks": "kamar",
+    "asr": "kamer",
+    "t": 195.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C13",
+    "teks": "terlelap",
+    "asr": "terlalap",
+    "t": 196.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C14",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 207.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C14",
+    "teks": "memasukkan",
+    "asr": "memasukan",
+    "t": 212.74
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C14",
+    "teks": "ke",
+    "asr": "kelajhi",
+    "t": 214.36
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C14",
+    "teks": "laci",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 224.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "genggamannya",
+    "asr": "gengamannya",
+    "t": 230.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "laci",
+    "asr": "aci",
+    "t": 232.48
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 235.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "dibongkar",
+    "asr": "bongkar",
+    "t": 235.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 236.7
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C15",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 241.78
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "diputar",
+    "asr": "putar",
+    "t": 241.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "kamar",
+    "asr": "kamer",
+    "t": 243.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "napas",
+    "asr": "napa",
+    "t": 245.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "berat",
+    "asr": "seberat",
+    "t": 245.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "terlelap",
+    "asr": "terlalu",
+    "t": 249.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 254.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "bu",
+    "asr": "buret",
+    "t": 256.02
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C17",
+    "teks": "retno",
+    "asr": "nos",
+    "t": 256.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "soal",
+    "asr": "selal",
+    "t": 256.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "kamar",
+    "asr": "kamer",
+    "t": 256.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "bu",
+    "asr": "buret",
+    "t": 258.24
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C17",
+    "teks": "retno",
+    "asr": "nos",
+    "t": 258.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "denah",
+    "asr": "dina",
+    "t": 259.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "denah",
+    "asr": "dina",
+    "t": 263.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 266.92
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C17",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "bu",
+    "asr": "buret",
+    "t": 268.48
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C18",
+    "teks": "retno",
+    "asr": "nos",
+    "t": 268.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 272.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "gudang",
+    "asr": "guna",
+    "t": 274.96
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C18",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "sana",
+    "asr": "kesana",
+    "t": 277.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "kunci",
+    "asr": "gunci",
+    "t": 279.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C19",
+    "teks": "kamar",
+    "asr": "kamer",
+    "t": 292.44
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 295.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C19",
+    "teks": "dewasa",
+    "asr": "masa",
+    "t": 296.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 298.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "terlelap",
+    "asr": "terlalu",
+    "t": 299.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "memejamkan",
+    "asr": "memajamkan",
+    "t": 301.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "perasaan",
+    "asr": "prasan",
+    "t": 307.88
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 308.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "diawasi",
+    "asr": "awas",
+    "t": 308.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "walau",
+    "asr": "walaupun",
+    "t": 310.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "pintu",
+    "asr": "itu",
+    "t": 311.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "terkunci",
+    "asr": "terguncirapat",
+    "t": 312.06
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C20",
+    "teks": "rapat",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "menyetrika",
+    "asr": "menyerika",
+    "t": 315.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 316.96
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ter",
+    "t": 317.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "tertidur",
+    "asr": "tidur",
+    "t": 317.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "setrika",
+    "asr": "seterika",
+    "t": 320.58
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C21",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "kakinya",
+    "asr": "kekakinya",
+    "t": 321.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "pucat",
+    "asr": "pujat",
+    "t": 325.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C22",
+    "teks": "painem",
+    "asr": "paynemem",
+    "t": 337.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C22",
+    "teks": "mengaku",
+    "asr": "mengaguh",
+    "t": 341.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "painem",
+    "asr": "payne",
+    "t": 346.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "mendekat",
+    "asr": "mendekatan",
+    "t": 346.9
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C23",
+    "teks": "tanpa",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "mengetuk",
+    "asr": "pemerintuk",
+    "t": 347.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "bawah",
+    "asr": "bawa",
+    "t": 351.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "bayangan",
+    "asr": "payangan",
+    "t": 352.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "bayangan",
+    "asr": "payangan",
+    "t": 356.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "seolah",
+    "asr": "soalah",
+    "t": 358.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 363.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "gemetar",
+    "asr": "kemetar",
+    "t": 364.46
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C24",
+    "teks": "mbok",
+    "asr": "buat",
+    "t": 366.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 370.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "tahu",
+    "asr": "tau",
+    "t": 370.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "napas",
+    "asr": "napa",
+    "t": 384.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "besar",
+    "asr": "sebesar",
+    "t": 385.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C26",
+    "teks": "nama",
+    "asr": "namah",
+    "t": 391.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C26",
+    "teks": "puluhan",
+    "asr": "sepuluh",
+    "t": 393.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C26",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 402.62
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C26",
+    "teks": "retno",
+    "asr": "ngomong",
+    "t": 402.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C26",
+    "teks": "membeli",
+    "asr": "beli",
+    "t": 403.18
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 405.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C27",
+    "teks": "keempat",
+    "asr": "empat",
+    "t": 405.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C27",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 406.14
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C27",
+    "teks": "tergeletak",
+    "asr": "terkeletak",
+    "t": 411.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "saudaranya",
+    "asr": "sodaranya",
+    "t": 419.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "terlelap",
+    "asr": "terlalap",
+    "t": 420.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "kamar",
+    "asr": "kamer",
+    "t": 422.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 425.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 429.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 432.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "retno",
+    "asr": "no",
+    "t": 432.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "lubangnya",
+    "asr": "rubangnya",
+    "t": 438.64
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 442.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "ditahan",
+    "asr": "tahan",
+    "t": 442.86
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C30",
+    "teks": "pucat",
+    "asr": "pujat",
+    "t": 451.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C30",
+    "teks": "ada",
+    "asr": "adai",
+    "t": 455.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C30",
+    "teks": "napasnya",
+    "asr": "napaasnya",
+    "t": 456.96
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 462.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "kelima",
+    "asr": "lima",
+    "t": 462.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 463.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "bermimpi",
+    "asr": "bermimpima",
+    "t": 464.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "masuk",
+    "asr": "suka",
+    "t": 465.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "ke",
+    "asr": "kamer",
+    "t": 465.42
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C31",
+    "teks": "kamar",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "daripada",
+    "asr": "dari",
+    "t": 469.4
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "pada",
+    "t": 469.62
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "telapak",
+    "asr": "telah",
+    "t": 486.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "kaki",
+    "asr": "pakak",
+    "t": 487.0
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 487.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "basah",
+    "asr": "basa",
+    "t": 488.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "napas",
+    "asr": "napaas",
+    "t": 494.06
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 498.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "keenam",
+    "asr": "enam",
+    "t": 498.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 502.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 507.62
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 511.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "saat",
+    "asr": "seat",
+    "t": 512.32
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 513.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "makhluk",
+    "asr": "mahluk",
+    "t": 517.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 520.28
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 522.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 524.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "meniru",
+    "asr": "menirus",
+    "t": 524.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 527.04
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "menjerit",
+    "asr": "mencerit",
+    "t": 530.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "sunyi",
+    "asr": "suini",
+    "t": 531.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "painem",
+    "asr": "paynem",
+    "t": 534.72
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 542.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "dilarang",
+    "asr": "larang",
+    "t": 542.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "perlahan",
+    "asr": "berlahan",
+    "t": 557.64
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C37",
+    "teks": "celah",
+    "asr": "jala",
+    "t": 563.86
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "mencengkeram",
+    "asr": "mencengkeramkusen",
+    "t": 567.02
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C37",
+    "teks": "kusen",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 571.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "kegelapan",
+    "asr": "gelapan",
+    "t": 571.56
+   }
+  ],
+  "bagian2": [
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "pintu",
+    "asr": "bintu",
+    "t": 0.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "memejamkan",
+    "asr": "memajamkan",
+    "t": 13.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "matahari",
+    "asr": "mata",
+    "t": 15.58
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "hari",
+    "t": 15.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "bu",
+    "asr": "burut",
+    "t": 18.44
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C39",
+    "teks": "retno",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "menemukan",
+    "asr": "nomenemukan",
+    "t": 18.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "bu",
+    "asr": "burut",
+    "t": 26.72
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C39",
+    "teks": "retno",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "berkata",
+    "asr": "noberkata",
+    "t": 27.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "bu",
+    "asr": "burut",
+    "t": 43.96
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C40",
+    "teks": "retno",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "pergi",
+    "asr": "nobergi",
+    "t": 44.28
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C40",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "sana",
+    "asr": "kesana",
+    "t": 44.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C41",
+    "teks": "terlelap",
+    "asr": "terlalu",
+    "t": 54.32
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "lap",
+    "t": 54.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C41",
+    "teks": "sengaja",
+    "asr": "seengaja",
+    "t": 62.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C41",
+    "teks": "maafkan",
+    "asr": "meawakan",
+    "t": 64.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "menjelaskan",
+    "asr": "mencelaskan",
+    "t": 67.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "genderuwo",
+    "asr": "genderuah",
+    "t": 70.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "pemegang",
+    "asr": "pemagang",
+    "t": 74.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "penjaga",
+    "asr": "pemjaga",
+    "t": 79.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C44",
+    "teks": "sore",
+    "asr": "sori",
+    "t": 103.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C44",
+    "teks": "bu",
+    "asr": "burut",
+    "t": 106.88
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C44",
+    "teks": "retno",
+    "asr": "nos",
+    "t": 107.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C44",
+    "teks": "tersenyum",
+    "asr": "tersenium",
+    "t": 114.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "menyerahkannya",
+    "asr": "menyerahkan",
+    "t": 123.18
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "yang",
+    "t": 123.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "terlelap",
+    "asr": "terlelapnya",
+    "t": 125.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "nyenyak",
+    "asr": "nyak",
+    "t": 125.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "bu",
+    "asr": "burut",
+    "t": 131.66
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C45",
+    "teks": "retno",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "menunda",
+    "asr": "nomenun",
+    "t": 132.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "penerimaan",
+    "asr": "dapenerimaan",
+    "t": 132.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "makhluk",
+    "asr": "mahluk",
+    "t": 137.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "kamar",
+    "asr": "kamer",
+    "t": 137.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "diam",
+    "asr": "diyam",
+    "t": 138.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "memejamkan",
+    "asr": "mejamkan",
+    "t": 141.9
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C46",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "dapur",
+    "asr": "kedapur",
+    "t": 146.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C47",
+    "teks": "jejak",
+    "asr": "jajak",
+    "t": 157.42
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C47",
+    "teks": "oleh",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C47",
+    "teks": "tanah",
+    "asr": "oletana",
+    "t": 160.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C48",
+    "teks": "berikutnya",
+    "asr": "rikotnya",
+    "t": 166.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C48",
+    "teks": "napas",
+    "asr": "nappas",
+    "t": 171.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C48",
+    "teks": "wajahnya",
+    "asr": "ujahnya",
+    "t": 174.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C48",
+    "teks": "genderuwo",
+    "asr": "generou",
+    "t": 178.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C48",
+    "teks": "berdiri",
+    "asr": "berdirip",
+    "t": 178.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "bu",
+    "asr": "buret",
+    "t": 185.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "retno",
+    "asr": "no",
+    "t": 186.3
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "jejak",
+    "asr": "jajak",
+    "t": 189.14
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "sama",
+    "asr": "sangat",
+    "t": 190.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "sore",
+    "asr": "sory",
+    "t": 198.1
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 198.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "keenam",
+    "asr": "enam",
+    "t": 198.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "tas",
+    "asr": "atas",
+    "t": 201.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "terlelap",
+    "asr": "terlaluap",
+    "t": 204.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "bersamamu",
+    "asr": "bersama",
+    "t": 209.2
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "mau",
+    "t": 209.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "painem",
+    "asr": "painam",
+    "t": 214.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "painem",
+    "asr": "painam",
+    "t": 215.72
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C51",
+    "teks": "mbok",
+    "asr": "bawa",
+    "t": 218.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C52",
+    "teks": "genderuwo",
+    "asr": "kenderuwa",
+    "t": 228.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C52",
+    "teks": "painem",
+    "asr": "painam",
+    "t": 234.32
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C52",
+    "teks": "meletakkan",
+    "asr": "meletakan",
+    "t": 235.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C53",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 239.78
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C53",
+    "teks": "retno",
+    "asr": "no",
+    "t": 240.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C53",
+    "teks": "painem",
+    "asr": "painam",
+    "t": 244.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C54",
+    "teks": "painem",
+    "asr": "painam",
+    "t": 251.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C54",
+    "teks": "mewariskan",
+    "asr": "mengwariskan",
+    "t": 257.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C54",
+    "teks": "padaku",
+    "asr": "pada",
+    "t": 262.24
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "aku",
+    "t": 262.46
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 268.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C55",
+    "teks": "diputar",
+    "asr": "putar",
+    "t": 268.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C55",
+    "teks": "menyentuhnya",
+    "asr": "menyentunya",
+    "t": 274.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C56",
+    "teks": "napas",
+    "asr": "ngapas",
+    "t": 278.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "genderuwo",
+    "asr": "generu",
+    "t": 290.32
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 290.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "keluar",
+    "asr": "luar",
+    "t": 291.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 310.86
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 314.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "kepala",
+    "asr": "kepada",
+    "t": 320.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 320.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 322.3
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "menahan",
+    "asr": "menahanapas",
+    "t": 322.8
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C58",
+    "teks": "napas",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C59",
+    "teks": "makhluk",
+    "asr": "mahluk",
+    "t": 329.8
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C59",
+    "teks": "keluar",
+    "asr": "ke",
+    "t": 341.7
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C59",
+    "teks": "bau",
+    "asr": "luar",
+    "t": 342.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C59",
+    "teks": "tanah",
+    "asr": "bautana",
+    "t": 342.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C59",
+    "teks": "dingin",
+    "asr": "tingin",
+    "t": 345.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 348.04
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 357.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "tidur",
+    "asr": "durak",
+    "t": 357.78
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "raksasa",
+    "asr": "sasa",
+    "t": 358.1
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 365.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "tidur",
+    "asr": "dur",
+    "t": 365.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "empuk",
+    "asr": "ampuk",
+    "t": 366.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "malam",
+    "asr": "alam",
+    "t": 368.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 369.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "berbaring",
+    "asr": "berbarang",
+    "t": 376.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 381.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "meletakkan",
+    "asr": "meletakan",
+    "t": 385.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "menoleh",
+    "asr": "menolek",
+    "t": 394.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C63",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 401.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C63",
+    "teks": "genderuwo",
+    "asr": "gendurwo",
+    "t": 403.46
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 408.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C63",
+    "teks": "diputar",
+    "asr": "putar",
+    "t": 408.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C63",
+    "teks": "bergetar",
+    "asr": "berketar",
+    "t": 410.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 421.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "terlelap",
+    "asr": "terlelamnya",
+    "t": 422.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "nyenyak",
+    "asr": "nyak",
+    "t": 422.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "matahari",
+    "asr": "mata",
+    "t": 423.84
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "hari",
+    "t": 424.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 426.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "retno",
+    "asr": "no",
+    "t": 427.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C65",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 435.32
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C65",
+    "teks": "ia",
+    "asr": "ya",
+    "t": 440.12
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C65",
+    "teks": "terlelap",
+    "asr": "terlelam",
+    "t": 440.74
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C65",
+    "teks": "ia",
+    "asr": "ya",
+    "t": 445.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C65",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 446.84
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C65",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C66",
+    "teks": "bu",
+    "asr": "burat",
+    "t": 449.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C66",
+    "teks": "retno",
+    "asr": "no",
+    "t": 450.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C66",
+    "teks": "terlelap",
+    "asr": "terlelam",
+    "t": 459.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C66",
+    "teks": "walau",
+    "asr": "walaupun",
+    "t": 460.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C67",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 470.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C67",
+    "teks": "terlelap",
+    "asr": "terlelam",
+    "t": 480.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C68",
+    "teks": "lemari",
+    "asr": "lemaris",
+    "t": 489.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C69",
+    "teks": "memasukkan",
+    "asr": "memasukan",
+    "t": 498.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C70",
+    "teks": "painem",
+    "asr": "pandem",
+    "t": 515.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C70",
+    "teks": "lemari",
+    "asr": "lemaris",
+    "t": 517.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C71",
+    "teks": "berpindah",
+    "asr": "berpinatangan",
+    "t": 536.9
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C71",
+    "teks": "tangan",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C71",
+    "teks": "makhluk",
+    "asr": "mahluk",
+    "t": 538.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C72",
+    "teks": "siapa",
+    "asr": "siap",
+    "t": 547.32
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C72",
+    "teks": "pun",
+    "asr": "apun",
+    "t": 547.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C72",
+    "teks": "beristirahat",
+    "asr": "berisirahat",
+    "t": 548.62
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C72",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 553.76
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C72",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C73",
+    "teks": "bacakan",
+    "asr": "bacaikan",
+    "t": 569.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C73",
+    "teks": "episode",
+    "asr": "episod",
+    "t": 570.14
+   }
+  ]
+ },
+ "chunk": [
+  {
+   "label": "C2",
+   "bagian": 1,
+   "teks": "Di Yogyakarta, tahun dua ribu enam belas, seorang asisten rumah tangga menerima kunci kamar belakang yang tidak ada di denah rumah majikannya. Aturannya satu, kamar yang dikunci dari dalam jangan pernah diketuk, apalagi selama tujuh malam pertama.",
+   "kata": 37,
+   "src_start": 0.0,
+   "src_end": 20.42,
+   "slice_start": 0.0,
+   "episode_start": 5.0,
+   "episode_end": 25.42,
+   "insert_before": 0.0,
+   "gap_before": 5.0,
+   "hold_after": 0.0,
+   "beat": "HOOK selesai"
+  },
+  {
+   "label": "C3",
+   "bagian": 1,
+   "teks": "Cerita ini datang sebagai surat dari perempuan itu, bersama kunci kuningan tua dan buku harian milik asisten rumah tangga sebelum dia. Nama dan tempat disamarkan, dan kisah ini tidak diklaim sebagai peristiwa yang terverifikasi.",
+   "kata": 34,
+   "src_start": 21.42,
+   "src_end": 37.1,
+   "slice_start": 20.42,
+   "episode_start": 26.42,
+   "episode_end": 42.1,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Framing C"
+  },
+  {
+   "label": "C4",
+   "bagian": 1,
+   "teks": "Perempuan itu bernama Painem, umurnya tiga puluh satu tahun. Ia merantau dari Klaten untuk bekerja dan tinggal di rumah besar Bu Retno di Yogyakarta, demi membantu ibunya di kampung.",
+   "kata": 29,
+   "src_start": 37.92,
+   "src_end": 50.5,
+   "slice_start": 37.1,
+   "episode_start": 42.92,
+   "episode_end": 55.5,
+   "insert_before": 0.0,
+   "gap_before": 0.82,
+   "hold_after": 0.0,
+   "beat": "Tokoh"
+  },
+  {
+   "label": "C5",
+   "bagian": 1,
+   "teks": "Rumah itu luas, teduh, dan selalu berbau kayu basah sesudah hujan. Di ujung lorong belakang, sesudah dapur dan gudang, ada pintu kayu gelap yang tidak pernah dibuka sejak Painem tiba.",
+   "kata": 30,
+   "src_start": 50.94,
+   "src_end": 64.94,
+   "slice_start": 50.5,
+   "episode_start": 55.94,
+   "episode_end": 69.94,
+   "insert_before": 0.0,
+   "gap_before": 0.44,
+   "hold_after": 0.0,
+   "beat": "Rumah dan pintu"
+  },
+  {
+   "label": "C6",
+   "bagian": 1,
+   "teks": "Pada hari pertama, asisten lama bernama Darmi menyerahkan kunci dapur, kunci gudang, dan satu kunci kuningan yang terpisah dari ikatan. Kunci yang terpisah itu terasa hangat, padahal pagi itu udara sangat dingin.",
+   "kata": 32,
+   "src_start": 65.64,
+   "src_end": 81.08,
+   "slice_start": 64.94,
+   "episode_start": 70.64,
+   "episode_end": 86.08,
+   "insert_before": 0.0,
+   "gap_before": 0.7,
+   "hold_after": 0.0,
+   "beat": "Serah kunci"
+  },
+  {
+   "label": "C7",
+   "bagian": 1,
+   "teks": "Darmi berkata sangat pelan, \"Yang ini jangan dicampur. Simpan di dekat tempat tidurmu. Kalau malam-malam pintu belakang terkunci dari dalam, jangan diketuk. Apa pun yang kamu dengar dari sana.\"",
+   "kata": 30,
+   "src_start": 81.9,
+   "src_end": 94.74,
+   "slice_start": 81.08,
+   "episode_start": 86.9,
+   "episode_end": 99.74,
+   "insert_before": 0.0,
+   "gap_before": 0.82,
+   "hold_after": 0.0,
+   "beat": "Aturan"
+  },
+  {
+   "label": "C8",
+   "bagian": 1,
+   "teks": "Painem bertanya, \"Itu kamar apa, Mbok? Kenapa kuncinya harus dekat saya?\" Darmi hanya menggeleng. Sebelum subuh keesokan harinya, ia sudah pergi membawa tas kain, tanpa pamit kepada siapa pun di rumah itu.",
+   "kata": 32,
+   "src_start": 95.58,
+   "src_end": 109.44,
+   "slice_start": 94.74,
+   "episode_start": 100.58,
+   "episode_end": 114.44,
+   "insert_before": 0.0,
+   "gap_before": 0.84,
+   "hold_after": 0.0,
+   "beat": "Darmi pergi"
+  },
+  {
+   "label": "C9",
+   "bagian": 1,
+   "teks": "Bu Retno terkejut, sebab Darmi sudah bekerja di sana sebelas tahun. Belakangan Painem memahami alasannya. Motifnya dua kata, ingin tidur. Sebelas tahun memegang kunci itu membuat Darmi tidak pernah lagi terlelap sampai pagi.",
+   "kata": 33,
+   "src_start": 110.04,
+   "src_end": 127.1,
+   "slice_start": 109.44,
+   "episode_start": 115.04,
+   "episode_end": 132.1,
+   "insert_before": 0.0,
+   "gap_before": 0.6,
+   "hold_after": 0.0,
+   "beat": "MOTIF 1x"
+  },
+  {
+   "label": "C10",
+   "bagian": 1,
+   "teks": "Siang itu, saat membersihkan kamar asisten, Painem menemukan buku harian bersampul cokelat di bawah kasur Darmi. Di halaman terakhir, tulisan Darmi miring dan gemetar, seolah ditulis sambil menahan kantuk yang sangat berat.",
+   "kata": 32,
+   "src_start": 127.1,
+   "src_end": 142.28,
+   "slice_start": 127.1,
+   "episode_start": 132.1,
+   "episode_end": 147.28,
+   "insert_before": 0.0,
+   "gap_before": 0.0,
+   "hold_after": 0.0,
+   "beat": "Buku harian"
+  },
+  {
+   "label": "C11",
+   "bagian": 1,
+   "teks": "Dalam buku hariannya, Darmi menulis, \"Maafkan aku, Painem. Kunci itu sekarang milikmu. Kalau tujuh malam pertama lewat dan kunci masih di tanganmu, tagihannya tidak bisa dipindahkan lagi kepada siapa pun.\"",
+   "kata": 30,
+   "src_start": 143.1,
+   "src_end": 163.86,
+   "slice_start": 142.28,
+   "episode_start": 148.1,
+   "episode_end": 168.86,
+   "insert_before": 0.0,
+   "gap_before": 0.82,
+   "hold_after": 0.0,
+   "beat": "TENGGAT disebut"
+  },
+  {
+   "label": "C12",
+   "bagian": 1,
+   "teks": "Halaman berikutnya hanya memuat satu kalimat yang digarisbawahi dua kali. Tumbalnya kemampuan tidur nyenyak siapa pun pemegang kunci. Di bawah kalimat itu, Darmi menulis nama-nama pemegang kunci sebelumnya, dan semuanya sudah dicoret.",
+   "kata": 33,
+   "src_start": 165.06,
+   "src_end": 187.06,
+   "slice_start": 163.86,
+   "episode_start": 170.06,
+   "episode_end": 192.06,
+   "insert_before": 0.0,
+   "gap_before": 1.2,
+   "hold_after": 0.0,
+   "beat": "Kalimat TUMBAL 1x"
+  },
+  {
+   "label": "C13",
+   "bagian": 1,
+   "teks": "Maksudnya sederhana dan kejam. Selama kunci itu berpindah ke tangan baru, makhluk di kamar belakang bisa terlelap. Sedangkan pemegang kunci hanya tidur sebentar-sebentar, terbangun tanpa sebab, dan makin kelelahan.",
+   "kata": 30,
+   "src_start": 188.34,
+   "src_end": 206.68,
+   "slice_start": 187.06,
+   "episode_start": 193.66,
+   "episode_end": 212.0,
+   "insert_before": 0.32,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Penjelasan sederhana"
+  },
+  {
+   "label": "C14",
+   "bagian": 1,
+   "teks": "Painem mengira Darmi sakit dan menulis dalam keadaan bingung. Ia memasukkan kunci kuningan itu ke laci dapur, menguncinya rapat-rapat, lalu bekerja seperti biasa sampai rumah terasa sunyi pada malam hari.",
+   "kata": 31,
+   "src_start": 207.38,
+   "src_end": 222.08,
+   "slice_start": 206.68,
+   "episode_start": 212.7,
+   "episode_end": 227.4,
+   "insert_before": 0.0,
+   "gap_before": 0.7,
+   "hold_after": 0.0,
+   "beat": "Skeptis"
+  },
+  {
+   "label": "C15",
+   "bagian": 1,
+   "teks": "Malam pertama, Painem terbangun tepat ketika jam dinding berdentang dua kali. Kunci kuningan itu ada di genggamannya, padahal laci dapur masih terkunci dan tidak ada tanda-tanda dibongkar paksa oleh siapa pun.",
+   "kata": 32,
+   "src_start": 223.08,
+   "src_end": 237.44,
+   "slice_start": 222.08,
+   "episode_start": 228.4,
+   "episode_end": 242.76,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Malam pertama"
+  },
+  {
+   "label": "C16",
+   "bagian": 1,
+   "teks": "Dari ujung lorong, ia mendengar bunyi kunci diputar dari sisi dalam kamar belakang. Lalu napas berat yang panjang, seperti orang yang sangat besar sedang terlelap tepat di balik pintu kayu itu.",
+   "kata": 31,
+   "src_start": 238.28,
+   "src_end": 252.62,
+   "slice_start": 237.44,
+   "episode_start": 244.36,
+   "episode_end": 258.7,
+   "insert_before": 0.76,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Indra dengar"
+  },
+  {
+   "label": "C17",
+   "bagian": 1,
+   "teks": "Pagi harinya, Painem bertanya kepada Bu Retno soal kamar belakang. Bu Retno mengeluarkan denah renovasi rumah, dan di tempat pintu itu berada, denah hanya menunjukkan dinding penuh tanpa ruangan apa pun.",
+   "kata": 31,
+   "src_start": 253.32,
+   "src_end": 267.54,
+   "slice_start": 252.62,
+   "episode_start": 259.4,
+   "episode_end": 273.62,
+   "insert_before": 0.0,
+   "gap_before": 0.7,
+   "hold_after": 0.0,
+   "beat": "Denah"
+  },
+  {
+   "label": "C18",
+   "bagian": 1,
+   "teks": "Bu Retno berkata bingung, \"Saya membeli rumah ini sudah dengan pintu itu, Painem. Darmi selalu bilang itu gudang lama. Saya tidak pernah masuk ke sana, dan kunci itu bukan kunci saya.\"",
+   "kata": 31,
+   "src_start": 268.48,
+   "src_end": 280.58,
+   "slice_start": 267.54,
+   "episode_start": 274.56,
+   "episode_end": 286.66,
+   "insert_before": 0.0,
+   "gap_before": 0.94,
+   "hold_after": 0.0,
+   "beat": "Majikan bukan pelaku"
+  },
+  {
+   "label": "C19",
+   "bagian": 1,
+   "teks": "Mereka mengukur lorong itu bersama-sama. Di balik pintu seharusnya hanya ada tanah sempit dan akar pohon beringin di halaman belakang. Tidak ada ruang cukup untuk kamar, apalagi untuk tempat tidur orang dewasa.",
+   "kata": 33,
+   "src_start": 281.72,
+   "src_end": 296.4,
+   "slice_start": 280.58,
+   "episode_start": 287.8,
+   "episode_end": 302.48,
+   "insert_before": 0.0,
+   "gap_before": 1.14,
+   "hold_after": 0.0,
+   "beat": "Ukuran mustahil"
+  },
+  {
+   "label": "C20",
+   "bagian": 1,
+   "teks": "Malam kedua, Painem hanya terlelap beberapa menit setiap kali memejamkan mata. Setiap kali hampir masuk tidur yang dalam, ia terbangun oleh perasaan diawasi dari arah lorong, walau pintu kamarnya terkunci rapat.",
+   "kata": 31,
+   "src_start": 297.4,
+   "src_end": 313.16,
+   "slice_start": 296.4,
+   "episode_start": 303.48,
+   "episode_end": 319.24,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Malam kedua"
+  },
+  {
+   "label": "C21",
+   "bagian": 1,
+   "teks": "Siang harinya, saat menyetrika, Painem tertidur sambil berdiri dan nyaris menjatuhkan setrika panas ke kakinya. Di cermin kamar mandi, wajahnya pucat, matanya merah, dan bayangannya terlihat terlambat mengikuti gerakan kepalanya.",
+   "kata": 30,
+   "src_start": 313.78,
+   "src_end": 331.06,
+   "slice_start": 313.16,
+   "episode_start": 319.86,
+   "episode_end": 337.14,
+   "insert_before": 0.0,
+   "gap_before": 0.62,
+   "hold_after": 0.0,
+   "beat": "Kelelahan siang"
+  },
+  {
+   "label": "C22",
+   "bagian": 1,
+   "teks": "Malam ketiga, dari balik pintu belakang terdengar suara Darmi memanggil nama Painem dengan lemah. Suara itu meminta dibukakan, mengaku tertinggal di dalam kamar dan tidak bisa keluar sejak pagi tadi.",
+   "kata": 30,
+   "src_start": 331.06,
+   "src_end": 345.82,
+   "slice_start": 331.06,
+   "episode_start": 337.14,
+   "episode_end": 351.9,
+   "insert_before": 0.0,
+   "gap_before": 0.0,
+   "hold_after": 0.0,
+   "beat": "Suara Darmi"
+  },
+  {
+   "label": "C23",
+   "bagian": 1,
+   "teks": "Painem mendekat tanpa mengetuk, lalu berhenti ketika cahaya di celah bawah pintu tertutup bayangan dua kaki yang sangat besar dan berbulu. Bayangan itu diam di sana, seolah pemiliknya sedang mendengarkan dari dalam.",
+   "kata": 32,
+   "src_start": 346.46,
+   "src_end": 361.42,
+   "slice_start": 345.82,
+   "episode_start": 354.1,
+   "episode_end": 369.06,
+   "insert_before": 1.56,
+   "gap_before": 2.2,
+   "hold_after": 2.5,
+   "beat": "PENAMPAKAN 1 kilasan/bukti"
+  },
+  {
+   "label": "C24",
+   "bagian": 1,
+   "teks": "Dalam hati, Painem bertanya gemetar, \"Kalau itu Mbok Darmi, kenapa kakinya sebesar itu? Dan kenapa ia tahu aku berdiri di sini, padahal aku tidak bersuara sama sekali sejak tadi?\"",
+   "kata": 29,
+   "src_start": 362.1,
+   "src_end": 375.32,
+   "slice_start": 361.42,
+   "episode_start": 372.24,
+   "episode_end": 385.46,
+   "insert_before": 0.0,
+   "gap_before": 0.68,
+   "hold_after": 0.0,
+   "beat": "Mundur"
+  },
+  {
+   "label": "C25",
+   "bagian": 1,
+   "teks": "Ia membaca buku harian Darmi dari awal. Setiap pemegang kunci menulis keluhan yang sama, terbangun jam dua pagi, mendengar napas besar, lalu bermimpi berdiri di depan pintu belakang sambil memegang kunci itu.",
+   "kata": 32,
+   "src_start": 376.12,
+   "src_end": 390.58,
+   "slice_start": 375.32,
+   "episode_start": 386.26,
+   "episode_end": 400.72,
+   "insert_before": 0.0,
+   "gap_before": 0.8,
+   "hold_after": 0.0,
+   "beat": "Catatan pemegang lama"
+  },
+  {
+   "label": "C26",
+   "bagian": 1,
+   "teks": "Nama paling tua di buku itu ditulis puluhan tahun sebelum Darmi bekerja di sana. Artinya, kunci itu sudah berpindah dari satu asisten ke asisten lain, jauh sebelum Bu Retno membeli rumah tersebut.",
+   "kata": 32,
+   "src_start": 391.24,
+   "src_end": 404.12,
+   "slice_start": 390.58,
+   "episode_start": 401.38,
+   "episode_end": 414.26,
+   "insert_before": 0.0,
+   "gap_before": 0.66,
+   "hold_after": 0.0,
+   "beat": "Rantai warisan"
+  },
+  {
+   "label": "C27",
+   "bagian": 1,
+   "teks": "Malam keempat, Painem membuang kunci itu ke tempat sampah di ujung jalan. Pagi harinya, kunci kuningan itu tergeletak di bawah bantalnya, masih hangat, dan berbau tanah basah.",
+   "kata": 27,
+   "src_start": 404.84,
+   "src_end": 416.98,
+   "slice_start": 404.12,
+   "episode_start": 414.98,
+   "episode_end": 427.12,
+   "insert_before": 0.0,
+   "gap_before": 0.72,
+   "hold_after": 0.0,
+   "beat": "Membuang kunci"
+  },
+  {
+   "label": "C28",
+   "bagian": 1,
+   "teks": "Ia mencoba menginap di rumah saudaranya, berharap bisa terlelap jauh dari kamar belakang. Jam dua pagi ia tetap terbangun, dan kunci itu ada di dalam tasnya, padahal ia yakin tidak membawanya.",
+   "kata": 31,
+   "src_start": 417.56,
+   "src_end": 431.36,
+   "slice_start": 416.98,
+   "episode_start": 427.7,
+   "episode_end": 441.5,
+   "insert_before": 0.0,
+   "gap_before": 0.58,
+   "hold_after": 0.0,
+   "beat": "Tidur di luar rumah"
+  },
+  {
+   "label": "C29",
+   "bagian": 1,
+   "teks": "Bu Retno memanggil tukang kunci untuk membuka pintu belakang pada siang hari. Kunci kuningan itu bisa berputar di lubangnya, tetapi pintu tetap tidak mau terbuka, seperti ditahan beban sangat besar dari dalam.",
+   "kata": 32,
+   "src_start": 432.16,
+   "src_end": 445.34,
+   "slice_start": 431.36,
+   "episode_start": 442.3,
+   "episode_end": 455.48,
+   "insert_before": 0.0,
+   "gap_before": 0.8,
+   "hold_after": 0.0,
+   "beat": "Tukang kunci"
+  },
+  {
+   "label": "C30",
+   "bagian": 1,
+   "teks": "Tukang kunci itu menempelkan telinga ke pintu, lalu wajahnya berubah pucat. Ia berkata pelan, \"Di dalam ada yang tidur, Bu. Napasnya besar sekali. Saya tidak berani membuka pintu ini.\"",
+   "kata": 29,
+   "src_start": 445.8,
+   "src_end": 461.02,
+   "slice_start": 445.34,
+   "episode_start": 455.94,
+   "episode_end": 471.16,
+   "insert_before": 0.0,
+   "gap_before": 0.46,
+   "hold_after": 0.0,
+   "beat": "Tukang kunci pergi"
+  },
+  {
+   "label": "C31",
+   "bagian": 1,
+   "teks": "Malam kelima, Painem bermimpi masuk ke kamar belakang. Ruangan itu jauh lebih luas daripada rumahnya sendiri, dan di tengahnya ada tempat tidur raksasa dengan sosok berbulu gelap terlelap membelakanginya, tanpa wajah terlihat.",
+   "kata": 32,
+   "src_start": 462.1,
+   "src_end": 480.46,
+   "slice_start": 461.02,
+   "episode_start": 472.24,
+   "episode_end": 490.6,
+   "insert_before": 0.0,
+   "gap_before": 1.08,
+   "hold_after": 0.0,
+   "beat": "Mimpi kamar"
+  },
+  {
+   "label": "C32",
+   "bagian": 1,
+   "teks": "Ia terbangun berdiri di lorong, memegang kunci kuningan, dengan telapak kaki kotor oleh tanah basah. Pintu belakang tertutup rapat di depannya, dan dari dalam terdengar napas besar yang mulai tidak teratur.",
+   "kata": 31,
+   "src_start": 481.8,
+   "src_end": 496.5,
+   "slice_start": 480.46,
+   "episode_start": 491.94,
+   "episode_end": 506.64,
+   "insert_before": 0.0,
+   "gap_before": 1.34,
+   "hold_after": 0.0,
+   "beat": "Terbangun di lorong"
+  },
+  {
+   "label": "C33",
+   "bagian": 1,
+   "teks": "Malam keenam, suara dari balik pintu berubah menjadi suara ibu Painem yang menangis meminta tolong. Suara itu menyebut nama kecil Painem dan penyakit ibunya, yang hanya ada dalam mimpi Painem.",
+   "kata": 30,
+   "src_start": 497.78,
+   "src_end": 511.68,
+   "slice_start": 496.5,
+   "episode_start": 507.92,
+   "episode_end": 521.82,
+   "insert_before": 0.0,
+   "gap_before": 1.28,
+   "hold_after": 0.0,
+   "beat": "Suara ibu"
+  },
+  {
+   "label": "C34",
+   "bagian": 1,
+   "teks": "Saat itu Painem paham hal yang paling menakutkan. Makhluk itu terlelap memakai tidurnya, jadi ia ikut melihat mimpi dan ingatan Painem. Karena itu ia bisa meniru suara orang-orang yang paling Painem sayangi.",
+   "kata": 33,
+   "src_start": 512.32,
+   "src_end": 528.02,
+   "slice_start": 511.68,
+   "episode_start": 522.46,
+   "episode_end": 538.16,
+   "insert_before": 0.0,
+   "gap_before": 0.64,
+   "hold_after": 0.0,
+   "beat": "Makhluk membaca mimpi"
+  },
+  {
+   "label": "C35",
+   "bagian": 1,
+   "teks": "Suara ibunya menjerit sekali, lalu sunyi. Karena panik dan kelelahan, Painem mengetuk pintu belakang itu tiga kali sambil memanggil ibunya. Ketukan itu adalah hal pertama yang sejak awal dilarang oleh Darmi.",
+   "kata": 31,
+   "src_start": 529.14,
+   "src_end": 543.9,
+   "slice_start": 528.02,
+   "episode_start": 539.76,
+   "episode_end": 554.52,
+   "insert_before": 0.48,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Melanggar aturan"
+  },
+  {
+   "label": "C36",
+   "bagian": 1,
+   "teks": "Tidak ada jawaban. Lalu, dari sisi dalam, terdengar ketukan balasan yang jauh lebih tinggi di daun pintu, seolah diketuk oleh tangan yang sangat besar. Gagang pintu bergerak perlahan, dan kunci berputar dari dalam.",
+   "kata": 33,
+   "src_start": 544.62,
+   "src_end": 561.02,
+   "slice_start": 543.9,
+   "episode_start": 556.12,
+   "episode_end": 572.52,
+   "insert_before": 0.88,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Ketukan balasan"
+  },
+  {
+   "label": "C37",
+   "bagian": 1,
+   "teks": "Pintu terbuka hanya selebar celah. Sebuah tangan besar berbulu gelap mencengkeram kusen atas pintu, dan bau tanah basah keluar dari kegelapan. Wajah pemilik tangan itu tidak terlihat sama sekali.",
+   "kata": 29,
+   "src_start": 562.28,
+   "src_end": 575.86,
+   "slice_start": 561.02,
+   "episode_start": 574.72,
+   "episode_end": 588.3,
+   "insert_before": 0.94,
+   "gap_before": 2.2,
+   "hold_after": 6.0,
+   "beat": "PENAMPAKAN 2 parsial + jumpscare 1"
+  },
+  {
+   "label": "C38",
+   "bagian": 2,
+   "teks": "Pintu itu menutup lagi dan terkunci dari dalam. Painem jatuh terduduk di lorong, kunci kuningan terlepas dari tangannya, lalu ia tidak berani memejamkan mata sampai matahari terbit.",
+   "kata": 27,
+   "src_start": 0.0,
+   "src_end": 16.76,
+   "slice_start": 0.0,
+   "episode_start": 594.3,
+   "episode_end": 611.06,
+   "insert_before": 0.0,
+   "gap_before": 6.0,
+   "hold_after": 0.0,
+   "beat": "Sesudah parsial"
+  },
+  {
+   "label": "C39",
+   "bagian": 2,
+   "teks": "Pagi harinya Bu Retno menemukan Painem gemetar di dapur dan membaca buku harian Darmi sampai selesai. Bu Retno berkata, \"Kita cari Darmi hari ini juga. Kamu tidak menghadapi ini sendirian, Painem.\"",
+   "kata": 31,
+   "src_start": 17.5,
+   "src_end": 34.24,
+   "slice_start": 16.76,
+   "episode_start": 611.8,
+   "episode_end": 628.54,
+   "insert_before": 0.0,
+   "gap_before": 0.74,
+   "hold_after": 0.0,
+   "beat": "Retno membantu"
+  },
+  {
+   "label": "C40",
+   "bagian": 2,
+   "teks": "Di halaman belakang buku harian ada alamat rumah anak Darmi, bertinta pudar. Siang itu Painem dan Bu Retno pergi ke sana membawa kunci dan buku harian itu.",
+   "kata": 27,
+   "src_start": 35.24,
+   "src_end": 48.18,
+   "slice_start": 34.24,
+   "episode_start": 629.54,
+   "episode_end": 642.48,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Alamat Darmi"
+  },
+  {
+   "label": "C41",
+   "bagian": 2,
+   "teks": "Darmi membuka pintu dengan wajah jauh lebih segar, karena akhirnya bisa terlelap semalaman. Melihat kunci itu, ia menangis dan berkata, \"Aku tahu, Painem. Aku sengaja memberikannya kepadamu. Maafkan aku.\"",
+   "kata": 29,
+   "src_start": 49.28,
+   "src_end": 65.84,
+   "slice_start": 48.18,
+   "episode_start": 644.68,
+   "episode_end": 661.24,
+   "insert_before": 1.1,
+   "gap_before": 2.2,
+   "hold_after": 2.0,
+   "beat": "PENGAKUAN Darmi"
+  },
+  {
+   "label": "C42",
+   "bagian": 2,
+   "teks": "Darmi menjelaskan, kamar belakang itu tempat tidur genderuwo yang sudah ada sebelum rumah dibangun. Pemegang kunci adalah penjaga tidurnya. Mengetuk berarti penjaga mengaku terjaga, dan mengundangnya keluar mengikuti pemegang kunci.",
+   "kata": 30,
+   "src_start": 66.72,
+   "src_end": 84.86,
+   "slice_start": 65.84,
+   "episode_start": 664.12,
+   "episode_end": 682.26,
+   "insert_before": 0.0,
+   "gap_before": 0.88,
+   "hold_after": 0.0,
+   "beat": "Penjelasan Darmi"
+  },
+  {
+   "label": "C43",
+   "bagian": 2,
+   "teks": "Darmi berkata lagi, \"Jangan berikan kunci itu kepada orang yang tidak tahu apa-apa. Malam ketujuh, tunggu pintu terbuka sendiri. Saat ia keluar, masuklah, letakkan kunci di dalam, lalu keluar tanpa mengetuk.\"",
+   "kata": 32,
+   "src_start": 85.68,
+   "src_end": 102.9,
+   "slice_start": 84.86,
+   "episode_start": 683.08,
+   "episode_end": 700.3,
+   "insert_before": 0.0,
+   "gap_before": 0.82,
+   "hold_after": 0.0,
+   "beat": "Cara lepas"
+  },
+  {
+   "label": "C44",
+   "bagian": 2,
+   "teks": "Sore itu, karena Painem terlihat sakit, Bu Retno sudah terlanjur memanggil calon asisten baru untuk wawancara. Perempuan muda itu datang membawa tas, tersenyum, dan berkata ia sangat membutuhkan pekerjaan tersebut.",
+   "kata": 30,
+   "src_start": 103.68,
+   "src_end": 118.24,
+   "slice_start": 102.9,
+   "episode_start": 701.08,
+   "episode_end": 715.64,
+   "insert_before": 0.0,
+   "gap_before": 0.78,
+   "hold_after": 0.0,
+   "beat": "Godaan memindahkan"
+  },
+  {
+   "label": "C45",
+   "bagian": 2,
+   "teks": "Painem sadar, ia bisa menyerahkan kunci itu seperti Darmi menyerahkannya kepadanya, lalu terlelap nyenyak malam itu juga. Tetapi ia menyembunyikan kunci itu di sakunya dan meminta Bu Retno menunda penerimaan pekerja baru.",
+   "kata": 32,
+   "src_start": 119.02,
+   "src_end": 134.22,
+   "slice_start": 118.24,
+   "episode_start": 716.42,
+   "episode_end": 731.62,
+   "insert_before": 0.0,
+   "gap_before": 0.78,
+   "hold_after": 2.0,
+   "beat": "PILIHAN MORAL Painem"
+  },
+  {
+   "label": "C46",
+   "bagian": 2,
+   "teks": "Sejak ketukan itu, makhluk di kamar belakang tidak lagi diam di dalam. Setiap kali Painem memejamkan mata, terdengar langkah berat berjalan dari lorong ke dapur, berhenti, lalu kembali lagi perlahan.",
+   "kata": 30,
+   "src_start": 135.06,
+   "src_end": 151.26,
+   "slice_start": 134.22,
+   "episode_start": 734.46,
+   "episode_end": 750.66,
+   "insert_before": 0.0,
+   "gap_before": 0.84,
+   "hold_after": 0.0,
+   "beat": "Malam sesudah ketukan"
+  },
+  {
+   "label": "C47",
+   "bagian": 2,
+   "teks": "Ketika ia membuka mata, dapur kosong. Tetapi di lantai ada jejak kaki sangat besar yang basah oleh tanah, dari pintu belakang sampai berhenti di depan pintu kamar Painem.",
+   "kata": 28,
+   "src_start": 152.02,
+   "src_end": 165.4,
+   "slice_start": 151.26,
+   "episode_start": 751.42,
+   "episode_end": 764.8,
+   "insert_before": 0.0,
+   "gap_before": 0.76,
+   "hold_after": 0.0,
+   "beat": "Jejak kaki basah"
+  },
+  {
+   "label": "C48",
+   "bagian": 2,
+   "teks": "Malam berikutnya, Painem tertidur sebentar di kursi ruang tengah. Ia terbangun karena napas hangat menyentuh wajahnya dari atas. Di sudut ruangan yang gelap, genderuwo itu berdiri penuh, sangat tinggi dan berbulu gelap, kepalanya menunduk dalam bayangan.",
+   "kata": 36,
+   "src_start": 165.82,
+   "src_end": 184.94,
+   "slice_start": 165.4,
+   "episode_start": 767.0,
+   "episode_end": 786.12,
+   "insert_before": 1.78,
+   "gap_before": 2.2,
+   "hold_after": 6.0,
+   "beat": "PENAMPAKAN 3 penuh"
+  },
+  {
+   "label": "C49",
+   "bagian": 2,
+   "teks": "Bu Retno yang terbangun mendengar langkah itu dan melihat jejak basah yang sama. Ia berkata, \"Besok malam ketujuh. Aku menunggu di rumah tetangga, kamu jangan sendirian.\"",
+   "kata": 26,
+   "src_start": 185.66,
+   "src_end": 197.32,
+   "slice_start": 184.94,
+   "episode_start": 792.84,
+   "episode_end": 804.5,
+   "insert_before": 0.0,
+   "gap_before": 0.72,
+   "hold_after": 0.0,
+   "beat": "Retno melihat bukti"
+  },
+  {
+   "label": "C50",
+   "bagian": 2,
+   "teks": "Sore hari keenam, Darmi datang sendiri ke rumah itu membawa tas kecil. Ia berkata, \"Aku bisa terlelap, tapi rasa bersalah membuatku terbangun juga. Biar aku yang menunggu bersamamu besok malam.\"",
+   "kata": 30,
+   "src_start": 198.1,
+   "src_end": 210.28,
+   "slice_start": 197.32,
+   "episode_start": 805.28,
+   "episode_end": 817.46,
+   "insert_before": 0.0,
+   "gap_before": 0.78,
+   "hold_after": 0.0,
+   "beat": "Darmi kembali"
+  },
+  {
+   "label": "C51",
+   "bagian": 2,
+   "teks": "Darmi bahkan menawarkan memegang kunci itu lagi, menggantikan Painem. Painem menggeleng dan menjawab, \"Tidak, Mbok. Kunci ini berhenti berpindah di tangan saya. Besok malam saya yang mengembalikannya ke kamar itu.\"",
+   "kata": 30,
+   "src_start": 211.06,
+   "src_end": 224.16,
+   "slice_start": 210.28,
+   "episode_start": 818.24,
+   "episode_end": 831.34,
+   "insert_before": 0.0,
+   "gap_before": 0.78,
+   "hold_after": 0.0,
+   "beat": "Tawaran Darmi ditolak"
+  },
+  {
+   "label": "C52",
+   "bagian": 2,
+   "teks": "Darmi memberi tahu hal terakhir. Jam dua pagi, genderuwo itu keluar ke pohon beringin dan kembali sebelum subuh. Selama ia di luar, Painem harus masuk, meletakkan kunci, dan keluar tanpa bersuara.",
+   "kata": 31,
+   "src_start": 225.02,
+   "src_end": 237.96,
+   "slice_start": 224.16,
+   "episode_start": 832.2,
+   "episode_end": 845.14,
+   "insert_before": 0.0,
+   "gap_before": 0.86,
+   "hold_after": 0.0,
+   "beat": "Detail malam ketujuh"
+  },
+  {
+   "label": "C53",
+   "bagian": 2,
+   "teks": "Malam ketujuh, Bu Retno menunggu di rumah tetangga, Darmi berjaga di teras depan. Painem duduk sendirian di lorong belakang, memegang kunci, menahan kantuk enam malam.",
+   "kata": 25,
+   "src_start": 238.78,
+   "src_end": 249.66,
+   "slice_start": 237.96,
+   "episode_start": 845.96,
+   "episode_end": 856.84,
+   "insert_before": 0.0,
+   "gap_before": 0.82,
+   "hold_after": 0.0,
+   "beat": "Persiapan"
+  },
+  {
+   "label": "C54",
+   "bagian": 2,
+   "teks": "Dalam suratnya, Painem menulis, \"Malam itu aku takut sekali, tapi aku lebih takut menjadi orang yang mewariskan kunci ini kepada perempuan lain yang tidak tahu apa-apa, seperti yang terjadi padaku.\"",
+   "kata": 31,
+   "src_start": 250.26,
+   "src_end": 262.46,
+   "slice_start": 249.66,
+   "episode_start": 857.44,
+   "episode_end": 869.64,
+   "insert_before": 0.0,
+   "gap_before": 0.6,
+   "hold_after": 0.0,
+   "beat": "Surat Painem"
+  },
+  {
+   "label": "C55",
+   "bagian": 2,
+   "teks": "Jam dinding berdentang dua kali. Dari kamar belakang terdengar kunci diputar dari dalam, lalu pintu kayu gelap itu terbuka perlahan dengan sendirinya, tanpa ada tangan manusia yang menyentuhnya sama sekali.",
+   "kata": 30,
+   "src_start": 263.44,
+   "src_end": 275.88,
+   "slice_start": 262.46,
+   "episode_start": 871.24,
+   "episode_end": 883.68,
+   "insert_before": 0.62,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "TENGGAT tiba malam ketujuh"
+  },
+  {
+   "label": "C56",
+   "bagian": 2,
+   "teks": "Semua suara serangga malam berhenti. Napas besar terdengar dari kegelapan kamar itu, lalu langkah berat pertama menginjak lantai lorong, membuat papan kayu di bawahnya berderak menahan beban yang sangat besar.",
+   "kata": 30,
+   "src_start": 276.56,
+   "src_end": 289.64,
+   "slice_start": 275.88,
+   "episode_start": 885.88,
+   "episode_end": 898.96,
+   "insert_before": 1.52,
+   "gap_before": 2.2,
+   "hold_after": 0.0,
+   "beat": "Hening sebelum penuh"
+  },
+  {
+   "label": "C57",
+   "bagian": 2,
+   "teks": "Genderuwo itu keluar membungkuk melewati pintu. Tubuhnya sangat tinggi dan berbulu gelap, kepalanya hampir menyentuh langit-langit lorong, tetapi wajahnya tetap menunduk dalam bayangan dan tidak pernah terlihat jelas.",
+   "kata": 29,
+   "src_start": 290.32,
+   "src_end": 307.06,
+   "slice_start": 289.64,
+   "episode_start": 901.16,
+   "episode_end": 917.9,
+   "insert_before": 1.52,
+   "gap_before": 2.2,
+   "hold_after": 5.0,
+   "beat": "PENAMPAKAN 4 penuh klimaks + jumpscare 2"
+  },
+  {
+   "label": "C58",
+   "bagian": 2,
+   "teks": "Ia berhenti tepat di depan Painem, mencium udara, lalu memanggil nama Painem dengan suara ibunya. Tangannya yang besar menyentuh dinding di atas kepala Painem, dan Painem menahan napas tanpa berani menjawab.",
+   "kata": 31,
+   "src_start": 309.24,
+   "src_end": 325.44,
+   "slice_start": 307.06,
+   "episode_start": 925.08,
+   "episode_end": 941.28,
+   "insert_before": 0.0,
+   "gap_before": 2.18,
+   "hold_after": 0.0,
+   "beat": "Dipanggil dan disentuh"
+  },
+  {
+   "label": "C59",
+   "bagian": 2,
+   "teks": "Setelah lama sekali, makhluk itu berbalik dan berjalan ke halaman belakang, menuju pohon beringin besar. Pintu kamar belakang tetap terbuka, dan dari dalamnya keluar bau tanah basah dan udara yang sangat dingin.",
+   "kata": 32,
+   "src_start": 327.18,
+   "src_end": 346.1,
+   "slice_start": 325.44,
+   "episode_start": 943.02,
+   "episode_end": 961.94,
+   "insert_before": 0.0,
+   "gap_before": 1.74,
+   "hold_after": 0.0,
+   "beat": "Keluar ke beringin"
+  },
+  {
+   "label": "C60",
+   "bagian": 2,
+   "teks": "Painem masuk ke kamar itu dengan kaki gemetar. Ruangan di dalam jauh lebih luas daripada yang mungkin ada di rumah itu, dengan tempat tidur raksasa dan nama-nama pemegang kunci tertulis memenuhi dindingnya.",
+   "kata": 33,
+   "src_start": 348.04,
+   "src_end": 362.62,
+   "slice_start": 346.1,
+   "episode_start": 963.88,
+   "episode_end": 978.46,
+   "insert_before": 0.0,
+   "gap_before": 1.94,
+   "hold_after": 0.0,
+   "beat": "Masuk kamar mustahil"
+  },
+  {
+   "label": "C61",
+   "bagian": 2,
+   "teks": "Tempat tidur itu terlihat sangat empuk, dan kantuk enam malam menekan mata Painem sampai hampir tertutup. Dari arah halaman, suara ibunya berbisik menyuruhnya berbaring sebentar saja, hanya sebentar, sebelum pergi.",
+   "kata": 30,
+   "src_start": 364.22,
+   "src_end": 380.32,
+   "slice_start": 362.62,
+   "episode_start": 980.06,
+   "episode_end": 996.16,
+   "insert_before": 0.0,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Godaan berbaring"
+  },
+  {
+   "label": "C62",
+   "bagian": 2,
+   "teks": "Painem menggigit bibirnya sendiri sampai terasa sakit, lalu meletakkan kunci kuningan itu di atas bantal raksasa. Ia mundur keluar kamar tanpa mengetuk, tanpa memanggil, dan tanpa menoleh ke belakang sama sekali.",
+   "kata": 31,
+   "src_start": 381.84,
+   "src_end": 396.16,
+   "slice_start": 380.32,
+   "episode_start": 997.68,
+   "episode_end": 1012.0,
+   "insert_before": 0.0,
+   "gap_before": 1.52,
+   "hold_after": 0.0,
+   "beat": "Meletakkan kunci"
+  },
+  {
+   "label": "C63",
+   "bagian": 2,
+   "teks": "Langkah berat kembali dari halaman. Painem bersembunyi di dapur ketika genderuwo itu masuk lagi ke kamarnya. Pintu menutup, kunci diputar dari dalam, dan seluruh rumah bergetar sekali, lalu menjadi sangat sunyi.",
+   "kata": 31,
+   "src_start": 398.18,
+   "src_end": 414.3,
+   "slice_start": 396.16,
+   "episode_start": 1014.02,
+   "episode_end": 1030.14,
+   "insert_before": 0.0,
+   "gap_before": 2.02,
+   "hold_after": 3.0,
+   "beat": "Kembali dan terkunci + DENTUM"
+  },
+  {
+   "label": "C64",
+   "bagian": 2,
+   "teks": "Malam itu juga, untuk pertama kalinya sejak menerima kunci warisan tersebut, Painem terlelap nyenyak sampai matahari tinggi. Bu Retno dan Darmi menemukannya masih tertidur pulas, dengan wajah yang akhirnya tenang.",
+   "kata": 30,
+   "src_start": 416.34,
+   "src_end": 431.94,
+   "slice_start": 414.3,
+   "episode_start": 1035.18,
+   "episode_end": 1050.78,
+   "insert_before": 0.0,
+   "gap_before": 2.04,
+   "hold_after": 0.0,
+   "beat": "Tidur nyenyak pertama"
+  },
+  {
+   "label": "C65",
+   "bagian": 2,
+   "teks": "Sesudah itu Painem berhenti bekerja dengan baik-baik dan pulang membantu ibunya. Ia bisa terlelap lagi setiap malam, tetapi sejak malam ketujuh itu, ia tidak pernah bermimpi apa pun lagi sampai sekarang.",
+   "kata": 32,
+   "src_start": 433.66,
+   "src_end": 448.3,
+   "slice_start": 431.94,
+   "episode_start": 1052.5,
+   "episode_end": 1067.14,
+   "insert_before": 0.0,
+   "gap_before": 1.72,
+   "hold_after": 0.0,
+   "beat": "Harga sisa"
+  },
+  {
+   "label": "C66",
+   "bagian": 2,
+   "teks": "Bu Retno berjanji tidak akan membongkar kamar belakang itu dan tidak akan menerima asisten baru tanpa bercerita jujur. Darmi pun akhirnya bisa terlelap, walau ia tetap terbangun sebentar setiap jam dua pagi.",
+   "kata": 32,
+   "src_start": 449.94,
+   "src_end": 464.72,
+   "slice_start": 448.3,
+   "episode_start": 1068.78,
+   "episode_end": 1083.56,
+   "insert_before": 0.0,
+   "gap_before": 1.64,
+   "hold_after": 0.0,
+   "beat": "Kamar tidak dibongkar"
+  },
+  {
+   "label": "C67",
+   "bagian": 2,
+   "teks": "Beberapa minggu kemudian, karena mengira tagihan itu sudah selesai, Painem mengirim surat, buku harian Darmi, dan kunci kuningan itu sebagai bukti. Di akhir suratnya ia menulis bahwa ia akhirnya bisa terlelap dengan tenang.",
+   "kata": 33,
+   "src_start": 465.68,
+   "src_end": 481.98,
+   "slice_start": 464.72,
+   "episode_start": 1084.52,
+   "episode_end": 1100.82,
+   "insert_before": 0.0,
+   "gap_before": 0.96,
+   "hold_after": 0.0,
+   "beat": "Surat dan bukti dikirim"
+  },
+  {
+   "label": "C68",
+   "bagian": 2,
+   "teks": "Tetapi saat surat itu selesai kubaca, kunci kuningan di meja terasa hangat lagi. Dari lemari studio yang terkunci rapat, terdengar ketukan pelan dari sisi dalam, tepat ketika jam menunjukkan jam dua pagi.",
+   "kata": 32,
+   "src_start": 482.72,
+   "src_end": 498.0,
+   "slice_start": 481.98,
+   "episode_start": 1103.02,
+   "episode_end": 1118.3,
+   "insert_before": 1.46,
+   "gap_before": 2.2,
+   "hold_after": 2.5,
+   "beat": "TWIST bukti"
+  },
+  {
+   "label": "C69",
+   "bagian": 2,
+   "teks": "Aku memasukkan kunci itu ke kotak besi, menguncinya, dan menulis peringatan besar di tutupnya agar tidak ada yang membukanya. Malam berikutnya, jam dua pagi, ketukan itu terdengar dari dalam kotak tersebut.",
+   "kata": 31,
+   "src_start": 498.6,
+   "src_end": 512.92,
+   "slice_start": 498.0,
+   "episode_start": 1121.4,
+   "episode_end": 1135.72,
+   "insert_before": 0.0,
+   "gap_before": 0.6,
+   "hold_after": 0.0,
+   "beat": "Kotak besi"
+  },
+  {
+   "label": "C70",
+   "bagian": 2,
+   "teks": "Aku menulis surat balasan kepada Painem dan menceritakan ketukan dari lemari studio itu. Beberapa hari kemudian ia membalas, sejak kunci itu pergi dari rumah majikannya, ia kembali terbangun setiap jam dua pagi.",
+   "kata": 32,
+   "src_start": 513.58,
+   "src_end": 527.96,
+   "slice_start": 512.92,
+   "episode_start": 1136.38,
+   "episode_end": 1150.76,
+   "insert_before": 0.0,
+   "gap_before": 0.66,
+   "hold_after": 0.0,
+   "beat": "Surat balasan Painem"
+  },
+  {
+   "label": "C71",
+   "bagian": 2,
+   "teks": "Artinya, mengembalikan kunci ke kamar itu hanya menghentikan tagihan selama kunci tetap berada di tempatnya. Begitu kunci berpindah tangan lagi, makhluk itu mulai mencari pemegang berikutnya untuk menjaga tidurnya yang panjang.",
+   "kata": 31,
+   "src_start": 528.48,
+   "src_end": 543.28,
+   "slice_start": 527.96,
+   "episode_start": 1151.28,
+   "episode_end": 1166.08,
+   "insert_before": 0.0,
+   "gap_before": 0.52,
+   "hold_after": 0.0,
+   "beat": "Tagihan mencari pemegang"
+  },
+  {
+   "label": "C72",
+   "bagian": 2,
+   "teks": "Tidur yang diambil dari orang lain tidak pernah membuat siapa pun benar-benar beristirahat. Dan malam ini, Nora tidak akan mengetuk lemari itu, apa pun suara yang memanggil dari dalam sana.",
+   "kata": 31,
+   "src_start": 544.04,
+   "src_end": 556.26,
+   "slice_start": 543.28,
+   "episode_start": 1166.84,
+   "episode_end": 1179.06,
+   "insert_before": 0.0,
+   "gap_before": 0.76,
+   "hold_after": 0.0,
+   "beat": "MORAL 1x"
+  },
+  {
+   "label": "C73",
+   "bagian": 2,
+   "teks": "Kalau kalian pernah menerima kunci, kamar, atau pekerjaan warisan dari orang sebelum kalian, dan ada aturan aneh yang menyertainya, tuliskan ceritanya di komentar. Cerita terpilih akan Nora bacakan pada episode berikutnya.",
+   "kata": 31,
+   "src_start": 556.96,
+   "src_end": 571.06,
+   "slice_start": 556.26,
+   "episode_start": 1179.76,
+   "episode_end": 1193.86,
+   "insert_before": 0.0,
+   "gap_before": 0.7,
+   "hold_after": 0.0,
+   "beat": "CTA"
+  }
+ ],
+ "timing": {
+  "cold_open": 5.0,
+  "tail": 6.0,
+  "total_durasi": 1199.86,
+  "target_gap": {
+   "C13": 1.6,
+   "C16": 1.6,
+   "C23": 2.2,
+   "C35": 1.6,
+   "C36": 1.6,
+   "C37": 2.2,
+   "C41": 2.2,
+   "C48": 2.2,
+   "C55": 1.6,
+   "C56": 2.2,
+   "C57": 2.2,
+   "C63": 1.6,
+   "C68": 2.2
+  },
+  "hold_after": {
+   "C23": 2.5,
+   "C37": 6.0,
+   "C41": 2.0,
+   "C45": 2.0,
+   "C48": 6.0,
+   "C57": 5.0,
+   "C63": 3.0,
+   "C68": 2.5
+  }
+ }
+}
