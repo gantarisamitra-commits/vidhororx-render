@@ -1,0 +1,6390 @@
+{
+ "proyek": "Day 04 Horor ID Tumbal — Helm Penumpang Itu Masih Hangat — Depok 2023",
+ "tahap": "AUDIO v2 regang durasi (hold/hening terdesain) — mix-final-v2; kalimat C52 hilang lanjut apa adanya",
+ "metode": {
+  "asr_utama": "faster-whisper base, CPU int8, language=id, word_timestamps=True, beam=5, vad_filter=False, cpu_threads=2; input numpy float32 hasil decode ffmpeg 16kHz mono (bukan path file, hindari bug PyAV)",
+  "asr_cek": "faster-whisper small (transkrip-bagian*-small-cek.json) untuk membedakan kata hilang vs salah dengar ASR",
+  "normalisasi": "lowercase, token [a-z0-9]+(-[a-z0-9]+)?; angka ASR diekspansi ke kata Indonesia",
+  "alignment": "DP Levenshtein per kata; mirip=ratio>=0.55 (salah dengar ASR), beda=ratio<0.55, hilang=tanpa pasangan, sisipan=kata ASR ekstra",
+  "pemetaan": "Narasi aktual 1.031+1.069 kata = chunk skenario C2-C79 persis (C1 skenario tidak punya teks; C0 cold open visual). Paragraf tergabung lihat peta_paragraf.",
+  "timing_episode": "cold open visual 5.0 dtk, lalu audio sumber kontinu tanpa memotong kata; hening terdesain disisipkan SEBELUM chunk {'C25': 2.0, 'C39': 2.0, 'C44': 1.6, 'C57': 2.0, 'C61': 2.0, 'C75': 2.0, 'C40': 1.6} (total jeda target); ekor black fade 2.5 dtk sesudah C79."
+ },
+ "peta_paragraf": [
+  {
+   "paragraf": "B1P01",
+   "bagian": 1,
+   "chunk": "C2",
+   "kata": 33
+  },
+  {
+   "paragraf": "B1P02",
+   "bagian": 1,
+   "chunk": "C3",
+   "kata": 30
+  },
+  {
+   "paragraf": "B1P03",
+   "bagian": 1,
+   "chunk": "C4",
+   "kata": 32
+  },
+  {
+   "paragraf": "B1P04",
+   "bagian": 1,
+   "chunk": "C5",
+   "kata": 26
+  },
+  {
+   "paragraf": "B1P05",
+   "bagian": 1,
+   "chunk": "C6",
+   "kata": 31
+  },
+  {
+   "paragraf": "B1P06",
+   "bagian": 1,
+   "chunk": "C7",
+   "kata": 28
+  },
+  {
+   "paragraf": "B1P07",
+   "bagian": 1,
+   "chunk": "C8",
+   "kata": 33
+  },
+  {
+   "paragraf": "B1P08",
+   "bagian": 1,
+   "chunk": "C9",
+   "kata": 29
+  },
+  {
+   "paragraf": "B1P09",
+   "bagian": 1,
+   "chunk": "C10",
+   "kata": 27
+  },
+  {
+   "paragraf": "B1P10",
+   "bagian": 1,
+   "chunk": "C11",
+   "kata": 22
+  },
+  {
+   "paragraf": "B1P11",
+   "bagian": 1,
+   "chunk": "C12",
+   "kata": 7
+  },
+  {
+   "paragraf": "B1P12",
+   "bagian": 1,
+   "chunk": "C13",
+   "kata": 26
+  },
+  {
+   "paragraf": "B1P13",
+   "bagian": 1,
+   "chunk": "C14",
+   "kata": 29
+  },
+  {
+   "paragraf": "B1P14",
+   "bagian": 1,
+   "chunk": "C15",
+   "kata": 25
+  },
+  {
+   "paragraf": "B1P15",
+   "bagian": 1,
+   "chunk": "C16",
+   "kata": 25
+  },
+  {
+   "paragraf": "B1P16",
+   "bagian": 1,
+   "chunk": "C17",
+   "kata": 26
+  },
+  {
+   "paragraf": "B1P17",
+   "bagian": 1,
+   "chunk": "C18",
+   "kata": 23
+  },
+  {
+   "paragraf": "B1P18",
+   "bagian": 1,
+   "chunk": "C19",
+   "kata": 31
+  },
+  {
+   "paragraf": "B1P19",
+   "bagian": 1,
+   "chunk": "C20",
+   "kata": 27
+  },
+  {
+   "paragraf": "B1P20",
+   "bagian": 1,
+   "chunk": "C21",
+   "kata": 31
+  },
+  {
+   "paragraf": "B1P21",
+   "bagian": 1,
+   "chunk": "C22",
+   "kata": 23
+  },
+  {
+   "paragraf": "B1P22",
+   "bagian": 1,
+   "chunk": "C23",
+   "kata": 26
+  },
+  {
+   "paragraf": "B1P23",
+   "bagian": 1,
+   "chunk": "C24",
+   "kata": 31
+  },
+  {
+   "paragraf": "B1P24",
+   "bagian": 1,
+   "chunk": "C25",
+   "kata": 27
+  },
+  {
+   "paragraf": "B1P25",
+   "bagian": 1,
+   "chunk": "C26",
+   "kata": 27
+  },
+  {
+   "paragraf": "B1P26",
+   "bagian": 1,
+   "chunk": "C27",
+   "kata": 30
+  },
+  {
+   "paragraf": "B1P27",
+   "bagian": 1,
+   "chunk": "C28",
+   "kata": 29
+  },
+  {
+   "paragraf": "B1P28",
+   "bagian": 1,
+   "chunk": "C29",
+   "kata": 28
+  },
+  {
+   "paragraf": "B1P29",
+   "bagian": 1,
+   "chunk": "C30",
+   "kata": 25
+  },
+  {
+   "paragraf": "B1P30",
+   "bagian": 1,
+   "chunk": "C31",
+   "kata": 28
+  },
+  {
+   "paragraf": "B1P31",
+   "bagian": 1,
+   "chunk": "C32+C33",
+   "kata": 46
+  },
+  {
+   "paragraf": "B1P32",
+   "bagian": 1,
+   "chunk": "C34",
+   "kata": 17
+  },
+  {
+   "paragraf": "B1P33",
+   "bagian": 1,
+   "chunk": "C35",
+   "kata": 31
+  },
+  {
+   "paragraf": "B1P34",
+   "bagian": 1,
+   "chunk": "C36+C37",
+   "kata": 63
+  },
+  {
+   "paragraf": "B1P35",
+   "bagian": 1,
+   "chunk": "C38",
+   "kata": 27
+  },
+  {
+   "paragraf": "B1P36",
+   "bagian": 1,
+   "chunk": "C39",
+   "kata": 32
+  },
+  {
+   "paragraf": "B2P01",
+   "bagian": 2,
+   "chunk": "C40",
+   "kata": 28
+  },
+  {
+   "paragraf": "B2P02",
+   "bagian": 2,
+   "chunk": "C41",
+   "kata": 29
+  },
+  {
+   "paragraf": "B2P03",
+   "bagian": 2,
+   "chunk": "C42",
+   "kata": 18
+  },
+  {
+   "paragraf": "B2P04",
+   "bagian": 2,
+   "chunk": "C43",
+   "kata": 30
+  },
+  {
+   "paragraf": "B2P05",
+   "bagian": 2,
+   "chunk": "C44",
+   "kata": 28
+  },
+  {
+   "paragraf": "B2P06",
+   "bagian": 2,
+   "chunk": "C45",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P07",
+   "bagian": 2,
+   "chunk": "C46",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P08",
+   "bagian": 2,
+   "chunk": "C47",
+   "kata": 26
+  },
+  {
+   "paragraf": "B2P09",
+   "bagian": 2,
+   "chunk": "C48",
+   "kata": 30
+  },
+  {
+   "paragraf": "B2P10",
+   "bagian": 2,
+   "chunk": "C49",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P11",
+   "bagian": 2,
+   "chunk": "C50",
+   "kata": 26
+  },
+  {
+   "paragraf": "B2P12",
+   "bagian": 2,
+   "chunk": "C51",
+   "kata": 29
+  },
+  {
+   "paragraf": "B2P13",
+   "bagian": 2,
+   "chunk": "C52",
+   "kata": 30
+  },
+  {
+   "paragraf": "B2P14",
+   "bagian": 2,
+   "chunk": "C53",
+   "kata": 28
+  },
+  {
+   "paragraf": "B2P15",
+   "bagian": 2,
+   "chunk": "C54",
+   "kata": 26
+  },
+  {
+   "paragraf": "B2P16",
+   "bagian": 2,
+   "chunk": "C55",
+   "kata": 28
+  },
+  {
+   "paragraf": "B2P17",
+   "bagian": 2,
+   "chunk": "C56",
+   "kata": 24
+  },
+  {
+   "paragraf": "B2P18",
+   "bagian": 2,
+   "chunk": "C57",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P19",
+   "bagian": 2,
+   "chunk": "C58",
+   "kata": 32
+  },
+  {
+   "paragraf": "B2P20",
+   "bagian": 2,
+   "chunk": "C59",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P21",
+   "bagian": 2,
+   "chunk": "C60",
+   "kata": 24
+  },
+  {
+   "paragraf": "B2P22",
+   "bagian": 2,
+   "chunk": "C61",
+   "kata": 30
+  },
+  {
+   "paragraf": "B2P23",
+   "bagian": 2,
+   "chunk": "C62",
+   "kata": 23
+  },
+  {
+   "paragraf": "B2P24",
+   "bagian": 2,
+   "chunk": "C63",
+   "kata": 25
+  },
+  {
+   "paragraf": "B2P25",
+   "bagian": 2,
+   "chunk": "C64",
+   "kata": 31
+  },
+  {
+   "paragraf": "B2P26",
+   "bagian": 2,
+   "chunk": "C65",
+   "kata": 31
+  },
+  {
+   "paragraf": "B2P27",
+   "bagian": 2,
+   "chunk": "C66",
+   "kata": 24
+  },
+  {
+   "paragraf": "B2P28",
+   "bagian": 2,
+   "chunk": "C67",
+   "kata": 24
+  },
+  {
+   "paragraf": "B2P29",
+   "bagian": 2,
+   "chunk": "C68",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P30",
+   "bagian": 2,
+   "chunk": "C69",
+   "kata": 28
+  },
+  {
+   "paragraf": "B2P31",
+   "bagian": 2,
+   "chunk": "C70+C71",
+   "kata": 61
+  },
+  {
+   "paragraf": "B2P32",
+   "bagian": 2,
+   "chunk": "C72",
+   "kata": 30
+  },
+  {
+   "paragraf": "B2P33",
+   "bagian": 2,
+   "chunk": "C73",
+   "kata": 32
+  },
+  {
+   "paragraf": "B2P34",
+   "bagian": 2,
+   "chunk": "C74",
+   "kata": 24
+  },
+  {
+   "paragraf": "B2P35",
+   "bagian": 2,
+   "chunk": "C75",
+   "kata": 7
+  },
+  {
+   "paragraf": "B2P36",
+   "bagian": 2,
+   "chunk": "C76",
+   "kata": 27
+  },
+  {
+   "paragraf": "B2P37",
+   "bagian": 2,
+   "chunk": "C77",
+   "kata": 33
+  },
+  {
+   "paragraf": "B2P38",
+   "bagian": 2,
+   "chunk": "C78",
+   "kata": 12
+  },
+  {
+   "paragraf": "B2P39",
+   "bagian": 2,
+   "chunk": "C79",
+   "kata": 29
+  }
+ ],
+ "cakupan": {
+  "1": {
+   "exact": 888,
+   "mirip": 125,
+   "beda": 5,
+   "hilang": 13,
+   "sisipan": 24,
+   "kata_teks": 1031,
+   "exact_pct": 86.13,
+   "terdeteksi_pct": 98.25
+  },
+  "2": {
+   "exact": 939,
+   "mirip": 102,
+   "beda": 5,
+   "hilang": 23,
+   "sisipan": 11,
+   "kata_teks": 1069,
+   "exact_pct": 87.84,
+   "terdeteksi_pct": 97.38
+  }
+ },
+ "anomali_bagian1": [
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ke",
+   "t_sumber": 9.76,
+   "t_end": 9.92,
+   "prob_asr": 0.3908
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C2",
+   "teks": "ketujuh",
+   "asr": "tujuh",
+   "t_sumber": 9.92,
+   "t_end": 10.36,
+   "prob_asr": 0.9036
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "di",
+   "t_sumber": 10.36,
+   "t_end": 10.52,
+   "prob_asr": 0.6558
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C2",
+   "teks": "dilarang",
+   "asr": "larang",
+   "t_sumber": 10.52,
+   "t_end": 10.82,
+   "prob_asr": 0.7674
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C2",
+   "teks": "bicara",
+   "asr": "bicarah",
+   "t_sumber": 10.82,
+   "t_end": 11.32,
+   "prob_asr": 0.5979
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C3",
+   "teks": "cerita",
+   "asr": "ceredita",
+   "t_sumber": 16.82,
+   "t_end": 17.36,
+   "prob_asr": 0.4787
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C3",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 21.02,
+   "t_end": 21.44,
+   "prob_asr": 0.5703
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C3",
+   "teks": "ia"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C3",
+   "teks": "kirim",
+   "asr": "iakirim",
+   "t_sumber": 22.08,
+   "t_end": 22.8,
+   "prob_asr": 0.6425
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C3",
+   "teks": "nama",
+   "asr": "namah",
+   "t_sumber": 24.64,
+   "t_end": 25.26,
+   "prob_asr": 0.5548
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.96,
+   "chunk": "C3",
+   "teks": "terverifikasi",
+   "asr": "terversifikasi",
+   "t_sumber": 29.62,
+   "t_end": 30.5,
+   "prob_asr": 0.7773
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C4",
+   "teks": "penyiar",
+   "asr": "penyiara",
+   "t_sumber": 36.08,
+   "t_end": 36.6,
+   "prob_asr": 0.6155
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C4",
+   "teks": "radio",
+   "asr": "di",
+   "t_sumber": 36.6,
+   "t_end": 36.82,
+   "prob_asr": 0.8405
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C4",
+   "teks": "malam",
+   "asr": "omalam",
+   "t_sumber": 36.82,
+   "t_end": 37.22,
+   "prob_asr": 0.43
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C4",
+   "teks": "selesai",
+   "asr": "sele",
+   "t_sumber": 41.76,
+   "t_end": 42.04,
+   "prob_asr": 0.591
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "say",
+   "t_sumber": 42.04,
+   "t_end": 42.18,
+   "prob_asr": 0.107
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.94,
+   "chunk": "C5",
+   "teks": "siarannya",
+   "asr": "siaranya",
+   "t_sumber": 49.46,
+   "t_end": 49.94,
+   "prob_asr": 0.7153
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.33,
+   "chunk": "C5",
+   "teks": "bila",
+   "asr": "di",
+   "t_sumber": 58.42,
+   "t_end": 58.58,
+   "prob_asr": 0.4171
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C5",
+   "teks": "jalanan",
+   "asr": "lajalanan",
+   "t_sumber": 58.58,
+   "t_end": 59.02,
+   "prob_asr": 0.8784
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.95,
+   "chunk": "C6",
+   "teks": "teleponnya",
+   "asr": "telponnya",
+   "t_sumber": 60.76,
+   "t_end": 61.44,
+   "prob_asr": 0.7252
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.96,
+   "chunk": "C6",
+   "teks": "menggerakkan",
+   "asr": "menggerakan",
+   "t_sumber": 64.98,
+   "t_end": 65.36,
+   "prob_asr": 0.7766
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C6",
+   "teks": "walau",
+   "asr": "walaul",
+   "t_sumber": 69.22,
+   "t_end": 69.58,
+   "prob_asr": 0.6465
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C6",
+   "teks": "menjelaskannya",
+   "asr": "menjalaskannya",
+   "t_sumber": 72.88,
+   "t_end": 73.56,
+   "prob_asr": 0.8286
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "pelan",
+   "t_sumber": 80.62,
+   "t_end": 80.98,
+   "prob_asr": 0.9482
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C7",
+   "teks": "pelan-pelan",
+   "asr": "pelan",
+   "t_sumber": 80.98,
+   "t_end": 81.4,
+   "prob_asr": 0.9522
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C7",
+   "teks": "mbak",
+   "asr": "bah",
+   "t_sumber": 82.08,
+   "t_end": 82.46,
+   "prob_asr": 0.4178
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C7",
+   "teks": "kalau",
+   "asr": "kalo",
+   "t_sumber": 85.84,
+   "t_end": 86.1,
+   "prob_asr": 0.5706
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C7",
+   "teks": "helmnya",
+   "asr": "hellemnya",
+   "t_sumber": 86.1,
+   "t_end": 86.62,
+   "prob_asr": 0.6201
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C8",
+   "teks": "menyusul",
+   "asr": "penyusul",
+   "t_sumber": 90.44,
+   "t_end": 91.0,
+   "prob_asr": 0.7419
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C8",
+   "teks": "kalau",
+   "asr": "kalo",
+   "t_sumber": 95.76,
+   "t_end": 96.12,
+   "prob_asr": 0.8089
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C8",
+   "teks": "mbak",
+   "asr": "membah",
+   "t_sumber": 100.22,
+   "t_end": 100.54,
+   "prob_asr": 0.583
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "per",
+   "t_sumber": 110.34,
+   "t_end": 110.5,
+   "prob_asr": 0.5514
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.84,
+   "chunk": "C9",
+   "teks": "persetujuan",
+   "asr": "setujuan",
+   "t_sumber": 110.5,
+   "t_end": 110.94,
+   "prob_asr": 0.5609
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C11",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 131.54,
+   "t_end": 131.8,
+   "prob_asr": 0.4909
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "laki",
+   "t_sumber": 134.48,
+   "t_end": 134.74,
+   "prob_asr": 0.5587
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C11",
+   "teks": "laki-laki",
+   "asr": "laki",
+   "t_sumber": 134.74,
+   "t_end": 134.94,
+   "prob_asr": 0.9749
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C11",
+   "teks": "serak",
+   "asr": "serahkah",
+   "t_sumber": 135.1,
+   "t_end": 135.68,
+   "prob_asr": 0.564
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C12",
+   "teks": "berpikir",
+   "asr": "berfikir",
+   "t_sumber": 138.38,
+   "t_end": 139.22,
+   "prob_asr": 0.8576
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C12",
+   "teks": "iya",
+   "asr": "ia",
+   "t_sumber": 141.68,
+   "t_end": 142.0,
+   "prob_asr": 0.4172
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "apa",
+   "t_sumber": 146.56,
+   "t_end": 146.82,
+   "prob_asr": 0.9193
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C13",
+   "teks": "apa-apa",
+   "asr": "apa",
+   "t_sumber": 146.82,
+   "t_end": 147.32,
+   "prob_asr": 0.9635
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C13",
+   "teks": "seolah",
+   "asr": "soalnya",
+   "t_sumber": 150.84,
+   "t_end": 151.32,
+   "prob_asr": 0.3384
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C14",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 156.68,
+   "t_end": 157.02,
+   "prob_asr": 0.4863
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C14",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 161.8,
+   "t_end": 162.3,
+   "prob_asr": 0.9791
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "sesu",
+   "t_sumber": 166.62,
+   "t_end": 166.86,
+   "prob_asr": 0.771
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.71,
+   "chunk": "C14",
+   "teks": "seseorang",
+   "asr": "orang",
+   "t_sumber": 166.86,
+   "t_end": 167.26,
+   "prob_asr": 0.3747
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C15",
+   "teks": "siapa",
+   "asr": "siapapun",
+   "t_sumber": 176.78,
+   "t_end": 177.48,
+   "prob_asr": 0.8703
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C15",
+   "teks": "pun"
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "di",
+   "t_sumber": 187.78,
+   "t_end": 187.88,
+   "prob_asr": 0.787
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C16",
+   "teks": "diam",
+   "asr": "yam",
+   "t_sumber": 187.88,
+   "t_end": 188.04,
+   "prob_asr": 0.4033
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "di",
+   "t_sumber": 188.26,
+   "t_end": 188.48,
+   "prob_asr": 0.4526
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C16",
+   "teks": "diminta",
+   "asr": "minta",
+   "t_sumber": 188.48,
+   "t_end": 188.82,
+   "prob_asr": 0.889
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C16",
+   "teks": "ludah",
+   "asr": "luda",
+   "t_sumber": 191.86,
+   "t_end": 192.16,
+   "prob_asr": 0.6847
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "lagi",
+   "t_sumber": 200.82,
+   "t_end": 201.1,
+   "prob_asr": 0.6367
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C17",
+   "teks": "laki-laki",
+   "asr": "laki",
+   "t_sumber": 201.1,
+   "t_end": 201.28,
+   "prob_asr": 0.8437
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C18",
+   "teks": "kaca",
+   "asr": "kacas",
+   "t_sumber": 214.74,
+   "t_end": 215.04,
+   "prob_asr": 0.5305
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C18",
+   "teks": "spion",
+   "asr": "pion",
+   "t_sumber": 215.04,
+   "t_end": 215.34,
+   "prob_asr": 0.6377
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C18",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C18",
+   "teks": "jalan",
+   "asr": "kejalan",
+   "t_sumber": 216.26,
+   "t_end": 216.58,
+   "prob_asr": 0.9468
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C19",
+   "teks": "teleponnya",
+   "asr": "telefonnya",
+   "t_sumber": 219.38,
+   "t_end": 220.04,
+   "prob_asr": 0.7843
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C19",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C19",
+   "teks": "jalan",
+   "asr": "kejalan",
+   "t_sumber": 224.92,
+   "t_end": 225.28,
+   "prob_asr": 0.9413
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C19",
+   "teks": "ia"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C19",
+   "teks": "lewati",
+   "asr": "ihalewati",
+   "t_sumber": 225.9,
+   "t_end": 226.6,
+   "prob_asr": 0.594
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C19",
+   "teks": "melewati",
+   "asr": "molewati",
+   "t_sumber": 227.1,
+   "t_end": 227.64,
+   "prob_asr": 0.5483
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.36,
+   "chunk": "C19",
+   "teks": "deretan",
+   "asr": "dari",
+   "t_sumber": 227.64,
+   "t_end": 227.8,
+   "prob_asr": 0.7917
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.44,
+   "chunk": "C19",
+   "teks": "ruko",
+   "asr": "tanru",
+   "t_sumber": 227.8,
+   "t_end": 228.16,
+   "prob_asr": 0.3143
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C19",
+   "teks": "tutup",
+   "asr": "kotup",
+   "t_sumber": 228.16,
+   "t_end": 228.52,
+   "prob_asr": 0.6364
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "mini",
+   "t_sumber": 229.08,
+   "t_end": 229.32,
+   "prob_asr": 0.3538
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C19",
+   "teks": "minimarket",
+   "asr": "market",
+   "t_sumber": 229.32,
+   "t_end": 229.6,
+   "prob_asr": 0.7694
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "mini",
+   "t_sumber": 233.68,
+   "t_end": 233.76,
+   "prob_asr": 0.9342
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C20",
+   "teks": "minimarket",
+   "asr": "market",
+   "t_sumber": 233.76,
+   "t_end": 234.04,
+   "prob_asr": 0.9927
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C20",
+   "teks": "papan",
+   "asr": "apa",
+   "t_sumber": 237.42,
+   "t_end": 237.52,
+   "prob_asr": 0.7073
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C20",
+   "teks": "teleponnya",
+   "asr": "telefonnya",
+   "t_sumber": 239.6,
+   "t_end": 240.12,
+   "prob_asr": 0.7804
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C21",
+   "teks": "terngiang",
+   "asr": "ternyian",
+   "t_sumber": 246.22,
+   "t_end": 246.66,
+   "prob_asr": 0.4969
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C21",
+   "teks": "apa"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C21",
+   "teks": "pun",
+   "asr": "apapun",
+   "t_sumber": 248.56,
+   "t_end": 249.12,
+   "prob_asr": 0.8943
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C21",
+   "teks": "jawaban",
+   "asr": "jawabannya",
+   "t_sumber": 256.74,
+   "t_end": 257.2,
+   "prob_asr": 0.7978
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C21",
+   "teks": "yang"
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "lagi",
+   "t_sumber": 263.02,
+   "t_end": 263.46,
+   "prob_asr": 0.5238
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C22",
+   "teks": "laki-laki",
+   "asr": "laki",
+   "t_sumber": 263.46,
+   "t_end": 263.62,
+   "prob_asr": 0.7951
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C22",
+   "teks": "yang",
+   "asr": "yangkah",
+   "t_sumber": 264.0,
+   "t_end": 264.24,
+   "prob_asr": 0.7486
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C22",
+   "teks": "kehabisan",
+   "asr": "bisa",
+   "t_sumber": 264.24,
+   "t_end": 264.48,
+   "prob_asr": 0.909
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C22",
+   "teks": "mbak",
+   "asr": "bak",
+   "t_sumber": 265.84,
+   "t_end": 266.2,
+   "prob_asr": 0.0425
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C22",
+   "teks": "mbak",
+   "asr": "bak",
+   "t_sumber": 268.76,
+   "t_end": 268.96,
+   "prob_asr": 0.875
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C23",
+   "teks": "menggenggam"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.63,
+   "chunk": "C23",
+   "teks": "tasnya",
+   "asr": "menggantasnya",
+   "t_sumber": 271.42,
+   "t_end": 272.32,
+   "prob_asr": 0.6548
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C23",
+   "teks": "erat",
+   "asr": "rat",
+   "t_sumber": 272.5,
+   "t_end": 272.74,
+   "prob_asr": 0.1835
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C23",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 273.94,
+   "t_end": 274.62,
+   "prob_asr": 0.6009
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C23",
+   "teks": "napas",
+   "asr": "nappas",
+   "t_sumber": 278.4,
+   "t_end": 279.12,
+   "prob_asr": 0.48
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.94,
+   "chunk": "C23",
+   "teks": "napasnya",
+   "asr": "nappasnya",
+   "t_sumber": 279.72,
+   "t_end": 280.4,
+   "prob_asr": 0.8788
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C24",
+   "teks": "kaca",
+   "asr": "kacah",
+   "t_sumber": 287.94,
+   "t_end": 288.44,
+   "prob_asr": 0.6813
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C24",
+   "teks": "helmnya",
+   "asr": "hellemnya",
+   "t_sumber": 288.44,
+   "t_end": 288.86,
+   "prob_asr": 0.9578
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C24",
+   "teks": "menebal",
+   "asr": "menembal",
+   "t_sumber": 296.14,
+   "t_end": 296.74,
+   "prob_asr": 0.6747
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.94,
+   "chunk": "C24",
+   "teks": "bernapas",
+   "asr": "bernappas",
+   "t_sumber": 302.78,
+   "t_end": 303.46,
+   "prob_asr": 0.5936
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C24",
+   "teks": "bersamanya",
+   "asr": "persamanya",
+   "t_sumber": 303.46,
+   "t_end": 304.14,
+   "prob_asr": 0.8728
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C25",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 308.16,
+   "t_end": 308.52,
+   "prob_asr": 0.3134
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "apa",
+   "t_sumber": 318.22,
+   "t_end": 318.54,
+   "prob_asr": 0.992
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C25",
+   "teks": "apa-apa",
+   "asr": "apa",
+   "t_sumber": 318.54,
+   "t_end": 318.88,
+   "prob_asr": 0.9146
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.74,
+   "chunk": "C26",
+   "teks": "berubah-ubah",
+   "asr": "berubah",
+   "t_sumber": 324.9,
+   "t_end": 325.28,
+   "prob_asr": 0.9739
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ubah",
+   "t_sumber": 325.28,
+   "t_end": 325.68,
+   "prob_asr": 0.9529
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C26",
+   "teks": "lelah",
+   "asr": "leh",
+   "t_sumber": 329.88,
+   "t_end": 330.12,
+   "prob_asr": 0.431
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C27",
+   "teks": "telepon",
+   "asr": "telfon",
+   "t_sumber": 338.04,
+   "t_end": 338.46,
+   "prob_asr": 0.5657
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.87,
+   "chunk": "C27",
+   "teks": "meninggalkan",
+   "asr": "meninkalkan",
+   "t_sumber": 344.58,
+   "t_end": 345.02,
+   "prob_asr": 0.6325
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "jalan",
+   "t_sumber": 346.7,
+   "t_end": 346.88,
+   "prob_asr": 0.8844
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C27",
+   "teks": "jalan-jalan",
+   "asr": "jalan",
+   "t_sumber": 346.88,
+   "t_end": 347.12,
+   "prob_asr": 0.9602
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C27",
+   "teks": "gelap",
+   "asr": "kelap",
+   "t_sumber": 347.7,
+   "t_end": 348.0,
+   "prob_asr": 0.4095
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C28",
+   "teks": "melewati",
+   "asr": "melewat",
+   "t_sumber": 349.7,
+   "t_end": 350.12,
+   "prob_asr": 0.5569
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "mini",
+   "t_sumber": 350.12,
+   "t_end": 350.44,
+   "prob_asr": 0.4898
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C28",
+   "teks": "minimarket",
+   "asr": "market",
+   "t_sumber": 350.44,
+   "t_end": 350.8,
+   "prob_asr": 0.8295
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "mini",
+   "t_sumber": 355.36,
+   "t_end": 355.6,
+   "prob_asr": 0.7505
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C28",
+   "teks": "minimarket",
+   "asr": "market",
+   "t_sumber": 355.6,
+   "t_end": 355.86,
+   "prob_asr": 0.9449
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C29",
+   "teks": "telepon",
+   "asr": "telfon",
+   "t_sumber": 362.74,
+   "t_end": 363.2,
+   "prob_asr": 0.4375
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C29",
+   "teks": "menelepon",
+   "asr": "menelfon",
+   "t_sumber": 363.64,
+   "t_end": 364.14,
+   "prob_asr": 0.9063
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.53,
+   "chunk": "C29",
+   "teks": "menjawab",
+   "asr": "mencoba",
+   "t_sumber": 365.86,
+   "t_end": 366.2,
+   "prob_asr": 0.7343
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C29",
+   "teks": "rudi",
+   "asr": "perudi",
+   "t_sumber": 366.2,
+   "t_end": 366.62,
+   "prob_asr": 0.7406
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C29",
+   "teks": "mengangkat",
+   "asr": "mengakat",
+   "t_sumber": 371.76,
+   "t_end": 372.12,
+   "prob_asr": 0.6192
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C29",
+   "teks": "telepon",
+   "asr": "telfon",
+   "t_sumber": 372.12,
+   "t_end": 372.56,
+   "prob_asr": 0.9661
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C29",
+   "teks": "bertanya",
+   "asr": "pertanya",
+   "t_sumber": 374.04,
+   "t_end": 374.44,
+   "prob_asr": 0.7548
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C29",
+   "teks": "menelepon",
+   "asr": "menelfon",
+   "t_sumber": 375.18,
+   "t_end": 375.56,
+   "prob_asr": 0.9666
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "malam",
+   "t_sumber": 375.56,
+   "t_end": 375.82,
+   "prob_asr": 0.9437
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C29",
+   "teks": "malam-malam",
+   "asr": "malam",
+   "t_sumber": 375.82,
+   "t_end": 376.16,
+   "prob_asr": 0.8563
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.53,
+   "chunk": "C30",
+   "teks": "menjawab",
+   "asr": "mencoba",
+   "t_sumber": 385.1,
+   "t_end": 385.38,
+   "prob_asr": 0.6708
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C30",
+   "teks": "ragu",
+   "asr": "peragu",
+   "t_sumber": 385.38,
+   "t_end": 385.9,
+   "prob_asr": 0.7218
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C30",
+   "teks": "telepon",
+   "asr": "telfon",
+   "t_sumber": 387.08,
+   "t_end": 387.42,
+   "prob_asr": 0.3742
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C31",
+   "teks": "telepon",
+   "asr": "telfon",
+   "t_sumber": 390.2,
+   "t_end": 390.64,
+   "prob_asr": 0.8324
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.71,
+   "chunk": "C31",
+   "teks": "gemetar",
+   "asr": "kebetar",
+   "t_sumber": 393.3,
+   "t_end": 393.8,
+   "prob_asr": 0.6262
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C31",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 400.92,
+   "t_end": 401.24,
+   "prob_asr": 0.601
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C32",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 402.96,
+   "t_end": 403.42,
+   "prob_asr": 0.9704
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C32",
+   "teks": "dagu"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.71,
+   "chunk": "C32",
+   "teks": "nadia",
+   "asr": "dagunadia",
+   "t_sumber": 403.54,
+   "t_end": 404.14,
+   "prob_asr": 0.4471
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C32",
+   "teks": "setiap",
+   "asr": "tetiap",
+   "t_sumber": 406.16,
+   "t_end": 406.48,
+   "prob_asr": 0.3938
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C32",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 413.44,
+   "t_end": 413.9,
+   "prob_asr": 0.4508
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C32",
+   "teks": "telinganya",
+   "asr": "telenganya",
+   "t_sumber": 416.14,
+   "t_end": 416.54,
+   "prob_asr": 0.3992
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "pelan",
+   "t_sumber": 419.9,
+   "t_end": 420.16,
+   "prob_asr": 0.9452
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C33",
+   "teks": "pelan-pelan",
+   "asr": "pelan",
+   "t_sumber": 420.16,
+   "t_end": 420.52,
+   "prob_asr": 0.9719
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C33",
+   "teks": "kata"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C33",
+   "teks": "pun",
+   "asr": "katapun",
+   "t_sumber": 422.24,
+   "t_end": 422.78,
+   "prob_asr": 0.8618
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C34",
+   "teks": "ibu",
+   "asr": "ibunya",
+   "t_sumber": 430.46,
+   "t_end": 430.84,
+   "prob_asr": 0.2745
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C34",
+   "teks": "nadia",
+   "asr": "dia",
+   "t_sumber": 430.84,
+   "t_end": 431.24,
+   "prob_asr": 0.8541
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C34",
+   "teks": "nak",
+   "asr": "mana",
+   "t_sumber": 435.08,
+   "t_end": 435.4,
+   "prob_asr": 0.6118
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C35",
+   "teks": "gang"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C35",
+   "teks": "perumahan",
+   "asr": "gangperumahan",
+   "t_sumber": 448.28,
+   "t_end": 448.96,
+   "prob_asr": 0.6331
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C36",
+   "teks": "catatan",
+   "asr": "cetatan",
+   "t_sumber": 452.84,
+   "t_end": 453.26,
+   "prob_asr": 0.7043
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "besar",
+   "t_sumber": 453.26,
+   "t_end": 453.74,
+   "prob_asr": 0.9933
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C36",
+   "teks": "besar-besar",
+   "asr": "besar",
+   "t_sumber": 453.74,
+   "t_end": 454.28,
+   "prob_asr": 0.8416
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C36",
+   "teks": "teleponnya",
+   "asr": "telefonnya",
+   "t_sumber": 454.86,
+   "t_end": 455.5,
+   "prob_asr": 0.6533
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C36",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 460.52,
+   "t_end": 460.96,
+   "prob_asr": 0.3522
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C36",
+   "teks": "catatan",
+   "asr": "cetatan",
+   "t_sumber": 465.18,
+   "t_end": 465.64,
+   "prob_asr": 0.3786
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C36",
+   "teks": "berulang-ulang",
+   "asr": "berulang",
+   "t_sumber": 465.94,
+   "t_end": 466.6,
+   "prob_asr": 0.9725
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ulang",
+   "t_sumber": 466.6,
+   "t_end": 467.0,
+   "prob_asr": 0.8766
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C36",
+   "teks": "naskah",
+   "asr": "naska",
+   "t_sumber": 469.92,
+   "t_end": 470.36,
+   "prob_asr": 0.3843
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C36",
+   "teks": "kata"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C36",
+   "teks": "pun",
+   "asr": "katapun",
+   "t_sumber": 472.22,
+   "t_end": 472.8,
+   "prob_asr": 0.8646
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "rumah",
+   "t_sumber": 476.08,
+   "t_end": 476.34,
+   "prob_asr": 0.8226
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C37",
+   "teks": "rumah-rumah",
+   "asr": "rumah",
+   "t_sumber": 476.34,
+   "t_end": 476.62,
+   "prob_asr": 0.3999
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C38",
+   "teks": "per"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C38",
+   "teks": "satu",
+   "asr": "persatu",
+   "t_sumber": 487.66,
+   "t_end": 488.26,
+   "prob_asr": 0.8593
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C38",
+   "teks": "kaca",
+   "asr": "kacas",
+   "t_sumber": 491.02,
+   "t_end": 491.44,
+   "prob_asr": 0.6277
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C38",
+   "teks": "spion",
+   "asr": "pion",
+   "t_sumber": 491.44,
+   "t_end": 491.7,
+   "prob_asr": 0.7846
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.94,
+   "chunk": "C38",
+   "teks": "napasnya",
+   "asr": "nappasnya",
+   "t_sumber": 494.72,
+   "t_end": 495.36,
+   "prob_asr": 0.6352
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C39",
+   "teks": "kaca",
+   "asr": "kacas",
+   "t_sumber": 498.08,
+   "t_end": 498.58,
+   "prob_asr": 0.5893
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C39",
+   "teks": "spion",
+   "asr": "pion",
+   "t_sumber": 498.58,
+   "t_end": 498.86,
+   "prob_asr": 0.805
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C39",
+   "teks": "perempuan",
+   "asr": "perumpuan",
+   "t_sumber": 505.58,
+   "t_end": 506.22,
+   "prob_asr": 0.6545
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C39",
+   "teks": "berhelm",
+   "asr": "berhelem",
+   "t_sumber": 506.22,
+   "t_end": 506.8,
+   "prob_asr": 0.6485
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C39",
+   "teks": "kaca",
+   "asr": "kacah",
+   "t_sumber": 509.72,
+   "t_end": 510.24,
+   "prob_asr": 0.8518
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C39",
+   "teks": "helm",
+   "asr": "hellem",
+   "t_sumber": 510.24,
+   "t_end": 510.56,
+   "prob_asr": 0.5248
+  }
+ ],
+ "anomali_bagian2": [
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C40",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C40",
+   "teks": "belakang",
+   "asr": "kebelakang",
+   "t_sumber": 1.1,
+   "t_end": 1.64,
+   "prob_asr": 0.8878
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C40",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 2.62,
+   "t_end": 2.86,
+   "prob_asr": 0.7052
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C40",
+   "teks": "pagar",
+   "asr": "paga",
+   "t_sumber": 8.74,
+   "t_end": 9.02,
+   "prob_asr": 0.7438
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C41",
+   "teks": "kaca",
+   "asr": "kacas",
+   "t_sumber": 14.4,
+   "t_end": 14.76,
+   "prob_asr": 0.5256
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C41",
+   "teks": "spion",
+   "asr": "pion",
+   "t_sumber": 14.76,
+   "t_end": 15.14,
+   "prob_asr": 0.7966
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C41",
+   "teks": "berhelm",
+   "asr": "berhelam",
+   "t_sumber": 16.4,
+   "t_end": 16.88,
+   "prob_asr": 0.9167
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C41",
+   "teks": "kaca",
+   "asr": "kacas",
+   "t_sumber": 20.86,
+   "t_end": 21.14,
+   "prob_asr": 0.9861
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C41",
+   "teks": "spion",
+   "asr": "pion",
+   "t_sumber": 21.14,
+   "t_end": 21.42,
+   "prob_asr": 0.9902
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C42",
+   "teks": "helm",
+   "asr": "hellam",
+   "t_sumber": 33.0,
+   "t_end": 33.56,
+   "prob_asr": 0.2185
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C42",
+   "teks": "penumpangmu",
+   "asr": "penumpang",
+   "t_sumber": 37.5,
+   "t_end": 37.88,
+   "prob_asr": 0.9508
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C43",
+   "teks": "bertahun-tahun",
+   "asr": "bertahun",
+   "t_sumber": 51.54,
+   "t_end": 52.1,
+   "prob_asr": 0.9289
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "tahun",
+   "t_sumber": 52.1,
+   "t_end": 52.44,
+   "prob_asr": 0.8698
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C43",
+   "teks": "tidur",
+   "asr": "tidurnya",
+   "t_sumber": 52.68,
+   "t_end": 53.18,
+   "prob_asr": 0.8722
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C43",
+   "teks": "nyenyak",
+   "asr": "nyak",
+   "t_sumber": 53.18,
+   "t_end": 53.52,
+   "prob_asr": 0.907
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C44",
+   "teks": "mbak",
+   "asr": "bah",
+   "t_sumber": 62.06,
+   "t_end": 62.2,
+   "prob_asr": 0.4083
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ke",
+   "t_sumber": 64.06,
+   "t_end": 64.18,
+   "prob_asr": 0.3657
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C44",
+   "teks": "ketujuh",
+   "asr": "tuju",
+   "t_sumber": 64.18,
+   "t_end": 64.48,
+   "prob_asr": 0.5976
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C45",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 69.36,
+   "t_end": 69.78,
+   "prob_asr": 0.4425
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C45",
+   "teks": "menahan",
+   "asr": "menakan",
+   "t_sumber": 73.36,
+   "t_end": 73.82,
+   "prob_asr": 0.7263
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C45",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 79.68,
+   "t_end": 79.84,
+   "prob_asr": 0.6523
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C46",
+   "teks": "helm",
+   "asr": "hellam",
+   "t_sumber": 84.42,
+   "t_end": 84.7,
+   "prob_asr": 0.0111
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C46",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 85.68,
+   "t_end": 85.86,
+   "prob_asr": 0.6466
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C46",
+   "teks": "tujuh",
+   "asr": "tuju",
+   "t_sumber": 87.9,
+   "t_end": 88.14,
+   "prob_asr": 0.2991
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "suara",
+   "t_sumber": 90.28,
+   "t_end": 90.56,
+   "prob_asr": 0.9911
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C46",
+   "teks": "suara-suara",
+   "asr": "suara",
+   "t_sumber": 90.56,
+   "t_end": 90.94,
+   "prob_asr": 0.7457
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C46",
+   "teks": "helm",
+   "asr": "hellam",
+   "t_sumber": 91.88,
+   "t_end": 92.26,
+   "prob_asr": 0.9903
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C47",
+   "teks": "perempuan",
+   "asr": "perampuan",
+   "t_sumber": 94.48,
+   "t_end": 95.12,
+   "prob_asr": 0.7731
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ke",
+   "t_sumber": 97.1,
+   "t_end": 97.26,
+   "prob_asr": 0.6717
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C47",
+   "teks": "ketujuh",
+   "asr": "tuju",
+   "t_sumber": 97.26,
+   "t_end": 97.56,
+   "prob_asr": 0.6024
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C47",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 99.12,
+   "t_end": 99.34,
+   "prob_asr": 0.9922
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C47",
+   "teks": "berpenghuni",
+   "asr": "berpengguni",
+   "t_sumber": 101.66,
+   "t_end": 102.22,
+   "prob_asr": 0.8149
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C47",
+   "teks": "sehingga",
+   "asr": "singga",
+   "t_sumber": 102.74,
+   "t_end": 102.98,
+   "prob_asr": 0.4934
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C48",
+   "teks": "lirih",
+   "asr": "liri",
+   "t_sumber": 108.16,
+   "t_end": 108.5,
+   "prob_asr": 0.4954
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C48",
+   "teks": "mbak",
+   "asr": "omba",
+   "t_sumber": 109.7,
+   "t_end": 110.02,
+   "prob_asr": 0.5695
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C48",
+   "teks": "mbak",
+   "asr": "omba",
+   "t_sumber": 113.42,
+   "t_end": 113.72,
+   "prob_asr": 0.7949
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C49",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 121.68,
+   "t_end": 121.94,
+   "prob_asr": 0.5776
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C49",
+   "teks": "helm",
+   "asr": "hellam",
+   "t_sumber": 122.88,
+   "t_end": 123.16,
+   "prob_asr": 0.072
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "apa",
+   "t_sumber": 125.38,
+   "t_end": 125.64,
+   "prob_asr": 0.9903
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C49",
+   "teks": "apa-apa",
+   "asr": "apa",
+   "t_sumber": 125.64,
+   "t_end": 125.98,
+   "prob_asr": 0.9501
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C50",
+   "teks": "teleponnya",
+   "asr": "telefonnya",
+   "t_sumber": 132.18,
+   "t_end": 132.86,
+   "prob_asr": 0.9003
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.4,
+   "chunk": "C50",
+   "teks": "ia",
+   "asr": "yak",
+   "t_sumber": 138.5,
+   "t_end": 138.8,
+   "prob_asr": 0.4475
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C50",
+   "teks": "peta",
+   "asr": "pertama",
+   "t_sumber": 139.6,
+   "t_end": 139.76,
+   "prob_asr": 0.2161
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C51",
+   "teks": "seng",
+   "asr": "sang",
+   "t_sumber": 150.14,
+   "t_end": 150.36,
+   "prob_asr": 0.3969
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C52",
+   "teks": "pos",
+   "asr": "posron",
+   "t_sumber": 162.06,
+   "t_end": 162.54,
+   "prob_asr": 0.607
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.5,
+   "chunk": "C52",
+   "teks": "ronda",
+   "asr": "dah",
+   "t_sumber": 162.54,
+   "t_end": 162.82,
+   "prob_asr": 0.6763
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C52",
+   "teks": "menyala",
+   "asr": "menyalah",
+   "t_sumber": 163.58,
+   "t_end": 164.2,
+   "prob_asr": 0.7469
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "nadia"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "melihat"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "lampu"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "pos"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "itu"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "dan"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "mengingatnya"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "baik-baik"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "seperti"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "mengingat"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "jalan"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "keluar"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C53",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 172.18,
+   "t_end": 172.5,
+   "prob_asr": 0.289
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C53",
+   "teks": "nadia",
+   "asr": "nadi",
+   "t_sumber": 173.86,
+   "t_end": 174.14,
+   "prob_asr": 0.6281
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C53",
+   "teks": "saja",
+   "asr": "sahjana",
+   "t_sumber": 178.2,
+   "t_end": 178.72,
+   "prob_asr": 0.6227
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C53",
+   "teks": "nak"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C54",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 183.44,
+   "t_end": 183.82,
+   "prob_asr": 0.8151
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C54",
+   "teks": "helm",
+   "asr": "helam",
+   "t_sumber": 188.2,
+   "t_end": 188.6,
+   "prob_asr": 0.4555
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C55",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 199.2,
+   "t_end": 199.5,
+   "prob_asr": 0.5237
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C55",
+   "teks": "sempat",
+   "asr": "sempak",
+   "t_sumber": 199.5,
+   "t_end": 199.82,
+   "prob_asr": 0.7705
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.71,
+   "chunk": "C55",
+   "teks": "jawaban",
+   "asr": "jahuban",
+   "t_sumber": 201.62,
+   "t_end": 201.98,
+   "prob_asr": 0.7003
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C55",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 206.34,
+   "t_end": 206.58,
+   "prob_asr": 0.8163
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C56",
+   "teks": "telepon",
+   "asr": "telpon",
+   "t_sumber": 210.48,
+   "t_end": 210.84,
+   "prob_asr": 0.8672
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C56",
+   "teks": "pukul",
+   "asr": "pokul",
+   "t_sumber": 214.0,
+   "t_end": 214.26,
+   "prob_asr": 0.6548
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C57",
+   "teks": "berhelm",
+   "asr": "berhelem",
+   "t_sumber": 223.66,
+   "t_end": 224.24,
+   "prob_asr": 0.8349
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C57",
+   "teks": "kaca",
+   "asr": "kacah",
+   "t_sumber": 230.5,
+   "t_end": 230.88,
+   "prob_asr": 0.8121
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C57",
+   "teks": "helmnya",
+   "asr": "helamnya",
+   "t_sumber": 230.88,
+   "t_end": 231.26,
+   "prob_asr": 0.3492
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C58",
+   "teks": "helmnya",
+   "asr": "helamnya",
+   "t_sumber": 239.3,
+   "t_end": 239.84,
+   "prob_asr": 0.8197
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C58",
+   "teks": "jernih",
+   "asr": "jerni",
+   "t_sumber": 242.18,
+   "t_end": 242.78,
+   "prob_asr": 0.7885
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C58",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 243.52,
+   "t_end": 243.84,
+   "prob_asr": 0.3957
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C59",
+   "teks": "dari"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C59",
+   "teks": "pijakan",
+   "asr": "daribijakan",
+   "t_sumber": 251.68,
+   "t_end": 252.24,
+   "prob_asr": 0.636
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C59",
+   "teks": "apa"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C59",
+   "teks": "pun",
+   "asr": "apapun",
+   "t_sumber": 259.92,
+   "t_end": 260.54,
+   "prob_asr": 0.9785
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C60",
+   "teks": "helmnya",
+   "asr": "helamnya",
+   "t_sumber": 263.42,
+   "t_end": 263.94,
+   "prob_asr": 0.6222
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C61",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 277.12,
+   "t_end": 277.32,
+   "prob_asr": 0.638
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C61",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 278.76,
+   "t_end": 279.08,
+   "prob_asr": 0.9832
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C61",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 281.62,
+   "t_end": 281.78,
+   "prob_asr": 0.736
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C61",
+   "teks": "pos"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C61",
+   "teks": "ronda",
+   "asr": "posronda",
+   "t_sumber": 282.74,
+   "t_end": 283.26,
+   "prob_asr": 0.3909
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C62",
+   "teks": "sisa",
+   "asr": "si",
+   "t_sumber": 287.64,
+   "t_end": 287.78,
+   "prob_asr": 0.1366
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "saat",
+   "t_sumber": 287.78,
+   "t_end": 287.92,
+   "prob_asr": 0.1132
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C63",
+   "teks": "senter",
+   "asr": "center",
+   "t_sumber": 301.5,
+   "t_end": 301.92,
+   "prob_asr": 0.611
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C63",
+   "teks": "pos"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C63",
+   "teks": "ronda",
+   "asr": "posronda",
+   "t_sumber": 308.78,
+   "t_end": 309.42,
+   "prob_asr": 0.3212
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C64",
+   "teks": "jam",
+   "asr": "jamding",
+   "t_sumber": 316.32,
+   "t_end": 316.78,
+   "prob_asr": 0.4851
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C64",
+   "teks": "dinding",
+   "asr": "ding",
+   "t_sumber": 316.78,
+   "t_end": 316.94,
+   "prob_asr": 0.626
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C64",
+   "teks": "gang",
+   "asr": "gan",
+   "t_sumber": 321.38,
+   "t_end": 321.64,
+   "prob_asr": 0.3063
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.95,
+   "chunk": "C65",
+   "teks": "menatapnya",
+   "asr": "menantapnya",
+   "t_sumber": 336.34,
+   "t_end": 336.96,
+   "prob_asr": 0.7736
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C66",
+   "teks": "pergi",
+   "asr": "bergitaan",
+   "t_sumber": 340.64,
+   "t_end": 341.3,
+   "prob_asr": 0.6639
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C66",
+   "teks": "tanpa"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C66",
+   "teks": "menoleh",
+   "asr": "pemenoleh",
+   "t_sumber": 341.3,
+   "t_end": 342.02,
+   "prob_asr": 0.6867
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C66",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C66",
+   "teks": "gelap",
+   "asr": "kegelap",
+   "t_sumber": 343.72,
+   "t_end": 344.28,
+   "prob_asr": 0.8177
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C66",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 348.44,
+   "t_end": 348.7,
+   "prob_asr": 0.5028
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "malam",
+   "t_sumber": 351.04,
+   "t_end": 351.44,
+   "prob_asr": 0.8617
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C67",
+   "teks": "malam-malam",
+   "asr": "malam",
+   "t_sumber": 351.44,
+   "t_end": 351.7,
+   "prob_asr": 0.8812
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C67",
+   "teks": "demi"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C67",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 355.38,
+   "t_end": 355.78,
+   "prob_asr": 0.6746
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C67",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 357.28,
+   "t_end": 357.48,
+   "prob_asr": 0.99
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C67",
+   "teks": "menelepon",
+   "asr": "menelfon",
+   "t_sumber": 357.68,
+   "t_end": 358.14,
+   "prob_asr": 0.8425
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "pada",
+   "t_sumber": 369.88,
+   "t_end": 370.04,
+   "prob_asr": 0.4128
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C68",
+   "teks": "padahal",
+   "asr": "hal",
+   "t_sumber": 370.04,
+   "t_end": 370.4,
+   "prob_asr": 0.9112
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C68",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 370.4,
+   "t_end": 370.9,
+   "prob_asr": 0.711
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C70",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 389.3,
+   "t_end": 389.56,
+   "prob_asr": 0.4773
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C71",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 404.24,
+   "t_end": 404.54,
+   "prob_asr": 0.5863
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C71",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 406.86,
+   "t_end": 407.12,
+   "prob_asr": 0.9405
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C71",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 410.8,
+   "t_end": 411.06,
+   "prob_asr": 0.6886
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C71",
+   "teks": "siapa",
+   "asr": "siapapun",
+   "t_sumber": 413.34,
+   "t_end": 414.02,
+   "prob_asr": 0.8837
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C71",
+   "teks": "pun"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C72",
+   "teks": "nama",
+   "asr": "namanya",
+   "t_sumber": 418.22,
+   "t_end": 418.48,
+   "prob_asr": 0.1608
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C72",
+   "teks": "tenggorokannya",
+   "asr": "tengkorokannya",
+   "t_sumber": 420.84,
+   "t_end": 421.5,
+   "prob_asr": 0.7227
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C72",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 422.9,
+   "t_end": 423.24,
+   "prob_asr": 0.9916
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C72",
+   "teks": "menjelaskan",
+   "asr": "menjalaskan",
+   "t_sumber": 424.34,
+   "t_end": 424.92,
+   "prob_asr": 0.8806
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C72",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 425.54,
+   "t_end": 425.72,
+   "prob_asr": 0.9473
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.94,
+   "chunk": "C73",
+   "teks": "setianya",
+   "asr": "setiapnya",
+   "t_sumber": 427.5,
+   "t_end": 428.34,
+   "prob_asr": 0.7546
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C73",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 442.26,
+   "t_end": 442.4,
+   "prob_asr": 0.3924
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C74",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 448.54,
+   "t_end": 448.88,
+   "prob_asr": 0.8334
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C74",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 452.22,
+   "t_end": 452.36,
+   "prob_asr": 0.9336
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C74",
+   "teks": "jernih",
+   "asr": "jerni",
+   "t_sumber": 458.94,
+   "t_end": 459.58,
+   "prob_asr": 0.6518
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.44,
+   "chunk": "C75",
+   "teks": "mbak",
+   "asr": "bahan",
+   "t_sumber": 461.54,
+   "t_end": 462.6,
+   "prob_asr": 0.4598
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C75",
+   "teks": "ya"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C76",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 465.8,
+   "t_end": 465.94,
+   "prob_asr": 0.5035
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C76",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 466.38,
+   "t_end": 466.64,
+   "prob_asr": 0.9653
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C76",
+   "teks": "menatap",
+   "asr": "menhatap",
+   "t_sumber": 467.64,
+   "t_end": 468.16,
+   "prob_asr": 0.7574
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C76",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 470.14,
+   "t_end": 470.38,
+   "prob_asr": 0.8628
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C76",
+   "teks": "kaca",
+   "asr": "kacah",
+   "t_sumber": 472.68,
+   "t_end": 473.12,
+   "prob_asr": 0.6896
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C77",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 483.9,
+   "t_end": 484.26,
+   "prob_asr": 0.7339
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "pada",
+   "t_sumber": 504.5,
+   "t_end": 504.76,
+   "prob_asr": 0.9271
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C79",
+   "teks": "padahal",
+   "asr": "hal",
+   "t_sumber": 504.76,
+   "t_end": 504.88,
+   "prob_asr": 0.6592
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "cari",
+   "t_sumber": 506.6,
+   "t_end": 506.82,
+   "prob_asr": 0.5284
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.5,
+   "chunk": "C79",
+   "teks": "ceritamu",
+   "asr": "kamu",
+   "t_sumber": 506.82,
+   "t_end": 507.04,
+   "prob_asr": 0.3033
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "cari",
+   "t_sumber": 508.2,
+   "t_end": 508.44,
+   "prob_asr": 0.8571
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.5,
+   "chunk": "C79",
+   "teks": "ceritamu",
+   "asr": "kamu",
+   "t_sumber": 508.44,
+   "t_end": 508.76,
+   "prob_asr": 0.9634
+  }
+ ],
+ "episode": {
+  "cold_open_s": 6.5,
+  "tail_black_fade_s": 4.5,
+  "total_s": 1087.53,
+  "chunk_count": 78
+ },
+ "chunk": [
+  {
+   "chunk": "C2",
+   "bagian": 1,
+   "teks": "Di Depok, tahun dua ribu dua puluh tiga, seorang driver ojek online hanya mengambil tujuh penumpang setiap malam. Penumpang ketujuh dilarang bicara sampai tiba, dan penumpang terakhir tidak boleh diturunkan di alamat kosong.",
+   "kata": 33,
+   "src_start": 0.0,
+   "src_end": 16.02,
+   "src_cut_start": 0.0,
+   "src_cut_end": 16.42,
+   "gap_before_s": 6.5,
+   "hening_terdesain_insert_s": 0.0,
+   "offset_episode": 6.5,
+   "episode_start": 6.5,
+   "episode_end": 22.52,
+   "beat": "HOOK kalimat pertama",
+   "gap_before_asli_s": 5.0,
+   "regang_add_s": 1.5
+  },
+  {
+   "chunk": "C3",
+   "bagian": 1,
+   "teks": "Cerita ini datang sebagai surat dari seorang penumpang, bersama helm penumpang yang ia kirim dalam sebuah kardus. Nama dan tempat disamarkan, dan kisah ini tidak diklaim sebagai peristiwa yang terverifikasi.",
+   "kata": 30,
+   "src_start": 16.82,
+   "src_end": 30.5,
+   "src_cut_start": 16.42,
+   "src_cut_end": 30.81,
+   "gap_before_s": 1.15,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 6.85,
+   "episode_start": 23.67,
+   "episode_end": 37.35,
+   "gap_before_asli_s": 0.8,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C4",
+   "bagian": 1,
+   "teks": "Penumpang itu bernama Nadia. Umurnya dua puluh sembilan tahun, penyiar radio malam di Depok, dan suaranya adalah pekerjaannya. Setiap selesai siaran, ia menelepon ibunya, supaya ibunya tahu ia sudah dalam perjalanan pulang.",
+   "kata": 32,
+   "src_start": 31.12,
+   "src_end": 47.52,
+   "src_cut_start": 30.81,
+   "src_cut_end": 47.87,
+   "gap_before_s": 1.02,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 7.25,
+   "episode_start": 38.37,
+   "episode_end": 54.77,
+   "gap_before_asli_s": 0.62,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C5",
+   "bagian": 1,
+   "teks": "Malam itu siarannya selesai lewat tengah malam. Nadia memesan ojek online dari depan studio menuju kosnya, perjalanan yang biasanya tidak sampai setengah jam bila jalanan kosong.",
+   "kata": 26,
+   "src_start": 48.22,
+   "src_end": 59.48,
+   "src_cut_start": 47.87,
+   "src_cut_end": 59.8,
+   "gap_before_s": 1.05,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 7.6,
+   "episode_start": 55.82,
+   "episode_end": 67.08,
+   "gap_before_asli_s": 0.7,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C6",
+   "bagian": 1,
+   "teks": "Di layar teleponnya, nama driver itu Rudi. Dua kata yang menggerakkan Rudi malam itu adalah takut bisu, walau Nadia belum tahu apa artinya, dan Rudi sendiri tidak pernah menjelaskannya di awal.",
+   "kata": 31,
+   "src_start": 60.12,
+   "src_end": 74.18,
+   "src_cut_start": 59.8,
+   "src_cut_end": 74.53,
+   "gap_before_s": 1.04,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 8.0,
+   "episode_start": 68.12,
+   "episode_end": 82.18,
+   "beat": "MOTIF takut bisu",
+   "gap_before_asli_s": 0.64,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C7",
+   "bagian": 1,
+   "teks": "Sebelum motor itu datang, sebuah pesan masuk dari Rudi. Nadia membaca pesan itu pelan-pelan. Mbak, nanti jangan bicara apa pun sampai tiba. Kalau helmnya terasa hangat, jangan dilepas.",
+   "kata": 28,
+   "src_start": 74.88,
+   "src_end": 88.36,
+   "src_cut_start": 74.53,
+   "src_cut_end": 88.84,
+   "gap_before_s": 1.75,
+   "hening_terdesain_insert_s": 1.05,
+   "offset_episode": 9.05,
+   "episode_start": 83.93,
+   "episode_end": 97.41,
+   "gap_before_asli_s": 0.7,
+   "regang_add_s": 1.05
+  },
+  {
+   "chunk": "C8",
+   "bagian": 1,
+   "teks": "Pesan kedua masuk menyusul, lebih pendek dari pesan pertama. Nadia membacanya dua kali. Kalau alamat di aplikasi berubah, jangan turun sebelum ada orang lain yang melihat Mbak. Kita harus tiba sebelum pukul tiga.",
+   "kata": 33,
+   "src_start": 89.32,
+   "src_end": 103.1,
+   "src_cut_start": 88.84,
+   "src_cut_end": 103.45,
+   "gap_before_s": 1.31,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 9.4,
+   "episode_start": 98.72,
+   "episode_end": 112.5,
+   "beat": "TENGGAT disebut pukul tiga",
+   "gap_before_asli_s": 0.96,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C9",
+   "bagian": 1,
+   "teks": "Nadia mengira itu aturan driver yang sedang lelah dan tidak ingin diajak mengobrol. Ia membalas dengan satu kata persetujuan lewat pesan, lalu menunggu di tepi jalan yang mulai sepi.",
+   "kata": 29,
+   "src_start": 103.8,
+   "src_end": 114.36,
+   "src_cut_start": 103.45,
+   "src_cut_end": 114.74,
+   "gap_before_s": 1.05,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 9.75,
+   "episode_start": 113.55,
+   "episode_end": 124.11,
+   "gap_before_asli_s": 0.7,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C10",
+   "bagian": 1,
+   "teks": "Di aplikasi, Nadia sempat melihat riwayat perjalanan Rudi malam itu. Enam perjalanan sudah selesai sebelum tengah malam, semuanya jarak pendek, dan perjalanan Nadia tercatat sebagai perjalanan ketujuh.",
+   "kata": 27,
+   "src_start": 115.12,
+   "src_end": 127.28,
+   "src_cut_start": 114.74,
+   "src_cut_end": 127.59,
+   "gap_before_s": 1.11,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 10.1,
+   "episode_start": 125.22,
+   "episode_end": 137.38,
+   "gap_before_asli_s": 0.76,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C11",
+   "bagian": 1,
+   "teks": "Motor itu berhenti tepat di depannya. Rudi menyerahkan helm penumpang tanpa menoleh, lalu bertanya dengan suara laki-laki yang serak. Mbak Nadia, ya.",
+   "kata": 22,
+   "src_start": 127.9,
+   "src_end": 137.3,
+   "src_cut_start": 127.59,
+   "src_cut_end": 137.62,
+   "gap_before_s": 1.02,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 10.5,
+   "episode_start": 138.4,
+   "episode_end": 147.8,
+   "gap_before_asli_s": 0.62,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C12",
+   "bagian": 1,
+   "teks": "Tanpa berpikir, Nadia menjawab pelan. Iya, Pak.",
+   "kata": 7,
+   "src_start": 137.94,
+   "src_end": 142.14,
+   "src_cut_start": 137.62,
+   "src_cut_end": 142.81,
+   "gap_before_s": 1.04,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 10.9,
+   "episode_start": 148.84,
+   "episode_end": 153.04,
+   "beat": "pelanggaran pertama (menjawab)",
+   "gap_before_asli_s": 0.64,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C13",
+   "bagian": 1,
+   "teks": "Jawaban sekecil itu seharusnya tidak berarti apa-apa. Tetapi tenggorokan Nadia langsung terasa kering, seolah kata yang baru keluar itu tersangkut dan tidak mau kembali ke mulutnya.",
+   "kata": 26,
+   "src_start": 143.48,
+   "src_end": 155.12,
+   "src_cut_start": 142.81,
+   "src_cut_end": 155.48,
+   "gap_before_s": 2.44,
+   "hening_terdesain_insert_s": 1.1,
+   "offset_episode": 12.0,
+   "episode_start": 155.48,
+   "episode_end": 167.12,
+   "gap_before_asli_s": 1.34,
+   "regang_add_s": 1.1
+  },
+  {
+   "chunk": "C14",
+   "bagian": 1,
+   "teks": "Ia memakai helm penumpang itu. Bagian dalamnya hangat, terlalu hangat untuk helm yang baru saja melewati jalan malam, seperti baru dilepas dari kepala seseorang yang masih bernapas di dalamnya.",
+   "kata": 29,
+   "src_start": 155.84,
+   "src_end": 169.44,
+   "src_cut_start": 155.48,
+   "src_cut_end": 169.94,
+   "gap_before_s": 1.07,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 12.35,
+   "episode_start": 168.19,
+   "episode_end": 181.79,
+   "gap_before_asli_s": 0.72,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C15",
+   "bagian": 1,
+   "teks": "Dalam suratnya, Nadia menulis, waktu itu aku baru sadar. Tumbalnya suara siapa pun yang menjawab driver itu. Dan aku sudah menjawabnya sebelum motor itu bergerak.",
+   "kata": 25,
+   "src_start": 170.44,
+   "src_end": 182.5,
+   "src_cut_start": 169.94,
+   "src_cut_end": 183.17,
+   "gap_before_s": 1.35,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 12.7,
+   "episode_start": 183.14,
+   "episode_end": 195.2,
+   "beat": "KALIMAT TUMBAL",
+   "gap_before_asli_s": 1.0,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C16",
+   "bagian": 1,
+   "teks": "Motor berjalan meninggalkan studio. Nadia duduk diam seperti diminta, memegang tasnya, dan mencoba menelan ludah yang terasa semakin sulit setiap kali motor melewati lampu jalan.",
+   "kata": 25,
+   "src_start": 183.84,
+   "src_end": 195.9,
+   "src_cut_start": 183.17,
+   "src_cut_end": 196.42,
+   "gap_before_s": 2.84,
+   "hening_terdesain_insert_s": 1.5,
+   "offset_episode": 14.2,
+   "episode_start": 198.04,
+   "episode_end": 210.1,
+   "gap_before_asli_s": 1.34,
+   "regang_add_s": 1.5
+  },
+  {
+   "chunk": "C17",
+   "bagian": 1,
+   "teks": "Rudi bertanya lagi tanpa menoleh. Suaranya kini bukan suara laki-laki serak, melainkan suara perempuan muda yang asing. Mbak pulang ke kos yang dekat gang itu, ya.",
+   "kata": 26,
+   "src_start": 196.94,
+   "src_end": 207.4,
+   "src_cut_start": 196.42,
+   "src_cut_end": 208.13,
+   "gap_before_s": 1.39,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 14.55,
+   "episode_start": 211.49,
+   "episode_end": 221.95,
+   "gap_before_asli_s": 1.04,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C18",
+   "bagian": 1,
+   "teks": "Nadia tidak menjawab. Ia mengangguk, lalu sadar Rudi tidak mungkin melihat anggukannya dari kaca spion yang menghadap ke jalan gelap di belakang mereka.",
+   "kata": 23,
+   "src_start": 208.86,
+   "src_end": 217.72,
+   "src_cut_start": 208.13,
+   "src_cut_end": 218.22,
+   "gap_before_s": 1.76,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 14.85,
+   "episode_start": 223.71,
+   "episode_end": 232.57,
+   "gap_before_asli_s": 1.46,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C19",
+   "bagian": 1,
+   "teks": "Di layar teleponnya, peta perjalanan masih menunjukkan tujuan kos Nadia. Tetapi motor itu berbelok ke jalan yang tidak pernah ia lewati, melewati deretan ruko tutup dan minimarket yang lampunya masih menyala.",
+   "kata": 31,
+   "src_start": 218.72,
+   "src_end": 230.82,
+   "src_cut_start": 218.22,
+   "src_cut_end": 231.37,
+   "gap_before_s": 1.35,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 15.2,
+   "episode_start": 233.92,
+   "episode_end": 246.02,
+   "gap_before_asli_s": 1.0,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C20",
+   "bagian": 1,
+   "teks": "Beberapa menit kemudian, minimarket yang sama muncul lagi di sisi kiri. Nadia menatap papan namanya, lalu menatap peta di teleponnya yang menunjukkan motor mereka bergerak lurus menjauh.",
+   "kata": 27,
+   "src_start": 231.92,
+   "src_end": 243.28,
+   "src_cut_start": 231.37,
+   "src_cut_end": 243.52,
+   "gap_before_s": 1.45,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 15.55,
+   "episode_start": 247.47,
+   "episode_end": 258.83,
+   "gap_before_asli_s": 1.1,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C21",
+   "bagian": 1,
+   "teks": "Ia ingin bertanya, tetapi pesan Rudi terngiang lagi. Jangan bicara apa pun sampai tiba. Nadia mengetik pesan di aplikasi, menanyakan kenapa jalan mereka berputar, lalu menunggu jawaban yang tidak kunjung datang.",
+   "kata": 31,
+   "src_start": 243.76,
+   "src_end": 258.12,
+   "src_cut_start": 243.52,
+   "src_cut_end": 258.62,
+   "gap_before_s": 0.88,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 15.95,
+   "episode_start": 259.71,
+   "episode_end": 274.07,
+   "gap_before_asli_s": 0.48,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C22",
+   "bagian": 1,
+   "teks": "Rudi bertanya untuk ketiga kalinya. Kali ini suaranya seperti laki-laki tua yang kehabisan napas. Mbak, kalau alamatnya kosong, Mbak mau turun di mana.",
+   "kata": 23,
+   "src_start": 259.12,
+   "src_end": 269.8,
+   "src_cut_start": 258.62,
+   "src_cut_end": 270.46,
+   "gap_before_s": 1.35,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 16.3,
+   "episode_start": 275.42,
+   "episode_end": 286.1,
+   "gap_before_asli_s": 1.0,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C23",
+   "bagian": 1,
+   "teks": "Nadia menggenggam tasnya lebih erat. Di dalam helm, dekat telinga kirinya, ada embusan napas yang bukan napasnya sendiri, pelan dan hangat, mengikuti irama motor yang melambat.",
+   "kata": 26,
+   "src_start": 271.12,
+   "src_end": 286.68,
+   "src_cut_start": 270.46,
+   "src_cut_end": 287.31,
+   "gap_before_s": 1.62,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 16.6,
+   "episode_start": 287.72,
+   "episode_end": 303.28,
+   "gap_before_asli_s": 1.32,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C24",
+   "bagian": 1,
+   "teks": "Kaca helmnya berembun dari dalam, padahal mulut Nadia tertutup rapat sejak tadi. Embun itu menebal di satu sisi saja, seperti ada wajah lain yang menempel di balik kaca dan bernapas bersamanya.",
+   "kata": 31,
+   "src_start": 287.94,
+   "src_end": 304.14,
+   "src_cut_start": 287.31,
+   "src_cut_end": 304.71,
+   "gap_before_s": 1.56,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 16.9,
+   "episode_start": 304.84,
+   "episode_end": 321.04,
+   "gap_before_asli_s": 1.26,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C25",
+   "bagian": 1,
+   "teks": "Lalu suara perempuan berbisik dari dalam helm itu, sangat dekat, seolah bibirnya berada tepat di telinga Nadia. Jangan jawab dia lagi. Bicara pada orang lain tidak apa-apa.",
+   "kata": 27,
+   "src_start": 305.28,
+   "src_end": 318.88,
+   "src_cut_start": 304.71,
+   "src_cut_end": 319.46,
+   "gap_before_s": 3.0,
+   "hening_terdesain_insert_s": 1.86,
+   "offset_episode": 18.76,
+   "episode_start": 324.04,
+   "episode_end": 337.64,
+   "beat": "PENAMPAKAN 1 bukti/bisikan helm",
+   "gap_before_asli_s": 2.0,
+   "regang_add_s": 1.0
+  },
+  {
+   "chunk": "C26",
+   "bagian": 1,
+   "teks": "Nadia membeku di jok belakang. Suara itu bukan suara Rudi yang berubah-ubah, dan bukan suaranya sendiri. Suara itu terdengar lelah, seperti sudah lama menunggu seseorang mau mendengarkannya.",
+   "kata": 27,
+   "src_start": 320.04,
+   "src_end": 334.04,
+   "src_cut_start": 319.46,
+   "src_cut_end": 334.62,
+   "gap_before_s": 2.66,
+   "hening_terdesain_insert_s": 1.5,
+   "offset_episode": 20.26,
+   "episode_start": 340.3,
+   "episode_end": 354.3,
+   "gap_before_asli_s": 1.16,
+   "regang_add_s": 1.5
+  },
+  {
+   "chunk": "C27",
+   "bagian": 1,
+   "teks": "Nadia mencoba membagikan lokasinya kepada ibunya lewat telepon. Titik lokasinya tidak bergerak dari depan studio, padahal motor itu sudah jauh meninggalkan jalan raya dan masuk ke jalan-jalan kecil yang gelap.",
+   "kata": 30,
+   "src_start": 335.2,
+   "src_end": 348.0,
+   "src_cut_start": 334.62,
+   "src_cut_end": 348.47,
+   "gap_before_s": 1.46,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 20.56,
+   "episode_start": 355.76,
+   "episode_end": 368.56,
+   "gap_before_asli_s": 1.16,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C28",
+   "bagian": 1,
+   "teks": "Motor melewati minimarket yang sama untuk ketiga kalinya. Kali ini Nadia melihat jam di dinding minimarket itu, dan jarumnya menunjukkan waktu yang sama seperti saat mereka pertama kali lewat.",
+   "kata": 29,
+   "src_start": 348.94,
+   "src_end": 361.12,
+   "src_cut_start": 348.47,
+   "src_cut_end": 361.57,
+   "gap_before_s": 1.29,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 20.91,
+   "episode_start": 369.85,
+   "episode_end": 382.03,
+   "gap_before_asli_s": 0.94,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C29",
+   "bagian": 1,
+   "teks": "Ia membuka telepon dan menelepon ibunya, bukan untuk menjawab Rudi, melainkan untuk memastikan suaranya masih miliknya. Ibunya mengangkat telepon dengan suara mengantuk dan bertanya siapa yang menelepon malam-malam.",
+   "kata": 28,
+   "src_start": 362.02,
+   "src_end": 376.16,
+   "src_cut_start": 361.57,
+   "src_cut_end": 376.16,
+   "gap_before_s": 1.25,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 21.26,
+   "episode_start": 383.28,
+   "episode_end": 397.42,
+   "gap_before_asli_s": 0.9,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C30",
+   "bagian": 1,
+   "teks": "Nadia berkata pelan, Bu, ini Nadia, sudah di jalan pulang. Tetapi ibunya terdiam lama, lalu menjawab ragu bahwa suara di telepon itu bukan suara anaknya.",
+   "kata": 25,
+   "src_start": 376.16,
+   "src_end": 389.26,
+   "src_cut_start": 376.16,
+   "src_cut_end": 389.73,
+   "gap_before_s": 0.4,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 21.66,
+   "episode_start": 397.82,
+   "episode_end": 410.92,
+   "gap_before_asli_s": 0.0,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C31",
+   "bagian": 1,
+   "teks": "Telepon itu terputus oleh Nadia sendiri. Tangannya gemetar, karena suara yang keluar dari mulutnya barusan memang terdengar lebih tua, seperti suara perempuan yang berbisik di dalam helm tadi.",
+   "kata": 28,
+   "src_start": 390.2,
+   "src_end": 401.54,
+   "src_cut_start": 389.73,
+   "src_cut_end": 402.05,
+   "gap_before_s": 1.29,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 22.01,
+   "episode_start": 412.21,
+   "episode_end": 423.55,
+   "gap_before_asli_s": 0.94,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C32",
+   "bagian": 1,
+   "teks": "Tali helm di dagu Nadia terasa mengencang sendiri setiap kali Rudi bertanya. Ia meraba pengaitnya, dan pengait itu dingin, berlawanan dengan bagian dalam helm yang semakin hangat menempel di telinganya.",
+   "kata": 30,
+   "src_start": 402.56,
+   "src_end": 416.54,
+   "src_cut_start": 402.05,
+   "src_cut_end": 417.05,
+   "gap_before_s": 1.37,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 22.36,
+   "episode_start": 424.92,
+   "episode_end": 438.9,
+   "gap_before_asli_s": 1.02,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C33",
+   "bagian": 1,
+   "teks": "Nadia menarik napas lewat hidung, pelan-pelan, supaya tidak ada satu kata pun yang lolos dari mulutnya.",
+   "kata": 16,
+   "src_start": 417.56,
+   "src_end": 424.12,
+   "src_cut_start": 417.05,
+   "src_cut_end": 424.47,
+   "gap_before_s": 1.37,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 22.71,
+   "episode_start": 440.27,
+   "episode_end": 446.83,
+   "gap_before_asli_s": 1.02,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C34",
+   "bagian": 1,
+   "teks": "Rudi bertanya lagi, dan kali ini suaranya persis suara ibu Nadia. Nadia, kamu sudah sampai mana, Nak.",
+   "kata": 17,
+   "src_start": 424.82,
+   "src_end": 435.4,
+   "src_cut_start": 424.47,
+   "src_cut_end": 436.23,
+   "gap_before_s": 1.05,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 23.06,
+   "episode_start": 447.88,
+   "episode_end": 458.46,
+   "gap_before_asli_s": 0.7,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C35",
+   "bagian": 1,
+   "teks": "Hampir saja Nadia menjawab seperti biasa. Ia menutup mulutnya dengan tangan, menahan kata yang sudah naik ke ujung lidah, sementara motor itu berbelok masuk ke gang perumahan yang tidak ia kenal.",
+   "kata": 31,
+   "src_start": 437.06,
+   "src_end": 450.36,
+   "src_cut_start": 436.23,
+   "src_cut_end": 451.02,
+   "gap_before_s": 1.96,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 23.36,
+   "episode_start": 460.42,
+   "episode_end": 473.72,
+   "gap_before_asli_s": 1.66,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C36",
+   "bagian": 1,
+   "teks": "Nadia menulis catatan besar-besar di layar teleponnya, untuk dirinya sendiri. Jangan jawab. Jangan lepas helm. Jangan turun di alamat kosong. Ia membaca catatan itu berulang-ulang setiap kali Rudi bertanya, seperti membaca naskah siaran yang tidak boleh salah satu kata pun.",
+   "kata": 40,
+   "src_start": 451.68,
+   "src_end": 472.8,
+   "src_cut_start": 451.02,
+   "src_cut_end": 473.41,
+   "gap_before_s": 1.62,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 23.66,
+   "episode_start": 475.34,
+   "episode_end": 496.46,
+   "gap_before_asli_s": 1.32,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C37",
+   "bagian": 1,
+   "teks": "Di sepanjang gang, jendela rumah-rumah itu gelap, dan tidak ada satu pun suara televisi atau orang mengobrol yang biasanya terdengar dari dalam rumah.",
+   "kata": 23,
+   "src_start": 474.02,
+   "src_end": 483.14,
+   "src_cut_start": 473.41,
+   "src_cut_end": 483.8,
+   "gap_before_s": 1.52,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 23.96,
+   "episode_start": 497.98,
+   "episode_end": 507.1,
+   "gap_before_asli_s": 1.22,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C38",
+   "bagian": 1,
+   "teks": "Di ujung gang, lampu jalan mati satu per satu di belakang mereka. Nadia menatap kaca spion untuk melihat jalan yang mereka tinggalkan, dan napasnya berhenti di tenggorokan.",
+   "kata": 27,
+   "src_start": 484.46,
+   "src_end": 496.8,
+   "src_cut_start": 483.8,
+   "src_cut_end": 497.32,
+   "gap_before_s": 1.62,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 24.26,
+   "episode_start": 508.72,
+   "episode_end": 521.06,
+   "gap_before_asli_s": 1.32,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C39",
+   "bagian": 1,
+   "teks": "Di kaca spion itu, ada tiga orang di atas motor. Rudi di depan, Nadia di tengah, dan seorang perempuan berhelm duduk di belakang Nadia, menunduk, dengan kaca helm gelap menutupi seluruh wajahnya.",
+   "kata": 32,
+   "src_start": 497.84,
+   "src_end": 512.64,
+   "src_cut_start": 497.32,
+   "src_cut_end": 512.77,
+   "gap_before_s": 3.0,
+   "hening_terdesain_insert_s": 1.96,
+   "offset_episode": 26.22,
+   "episode_start": 524.06,
+   "episode_end": 538.86,
+   "beat": "PENAMPAKAN 2 parsial spion + JUMPSCARE 1",
+   "gap_before_asli_s": 2.0,
+   "regang_add_s": 1.0
+  },
+  {
+   "chunk": "C40",
+   "bagian": 2,
+   "teks": "Nadia menoleh ke belakang secepat yang ia bisa. Jok di belakangnya kosong, dan gang itu sepi, hanya ada pagar rumah dan pohon yang bergoyang pelan tertiup angin malam.",
+   "kata": 28,
+   "src_start": 0.0,
+   "src_end": 12.5,
+   "src_cut_start": 0.0,
+   "src_cut_end": 13.13,
+   "gap_before_s": 3.1,
+   "hening_terdesain_insert_s": 3.1,
+   "offset_episode": 541.96,
+   "episode_start": 541.96,
+   "episode_end": 554.46,
+   "beat": "aftermath (awal Bagian 2)",
+   "gap_before_asli_s": 1.6,
+   "regang_add_s": 1.5
+  },
+  {
+   "chunk": "C41",
+   "bagian": 2,
+   "teks": "Tetapi di kaca spion, perempuan berhelm itu masih duduk di sana. Mulut Rudi di kaca spion tidak bergerak sama sekali, padahal suara perempuan itu kembali bertanya dari arah depan.",
+   "kata": 29,
+   "src_start": 13.76,
+   "src_end": 27.12,
+   "src_cut_start": 13.13,
+   "src_cut_end": 27.78,
+   "gap_before_s": 1.56,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 542.26,
+   "episode_start": 556.02,
+   "episode_end": 569.38,
+   "gap_before_asli_s": 1.26,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C42",
+   "bagian": 2,
+   "teks": "Perempuan itu berkata dengan suara yang sama seperti bisikan di helm. Rudi, berhenti memutar jalan. Penumpangmu sudah tahu.",
+   "kata": 18,
+   "src_start": 28.44,
+   "src_end": 38.58,
+   "src_cut_start": 27.78,
+   "src_cut_end": 39.19,
+   "gap_before_s": 1.62,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 542.56,
+   "episode_start": 571.0,
+   "episode_end": 581.14,
+   "gap_before_asli_s": 1.32,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C43",
+   "bagian": 2,
+   "teks": "Motor itu berhenti mendadak di tengah gang. Untuk pertama kalinya, Rudi menoleh, dan wajahnya terlihat jauh lebih tua dari foto di aplikasi, seperti orang yang sudah bertahun-tahun tidak tidur nyenyak.",
+   "kata": 30,
+   "src_start": 39.8,
+   "src_end": 53.52,
+   "src_cut_start": 39.19,
+   "src_cut_end": 54.02,
+   "gap_before_s": 1.52,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 542.86,
+   "episode_start": 582.66,
+   "episode_end": 596.38,
+   "gap_before_asli_s": 1.22,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C44",
+   "bagian": 2,
+   "teks": "Rudi berkata pelan, dan kali ini suaranya adalah suaranya sendiri, tipis dan hampir habis. Mbak, saya dulu juga penumpang ketujuh. Saya menjawab, lalu saya diturunkan di alamat kosong.",
+   "kata": 28,
+   "src_start": 54.52,
+   "src_end": 68.3,
+   "src_cut_start": 54.02,
+   "src_cut_end": 68.83,
+   "gap_before_s": 2.6,
+   "hening_terdesain_insert_s": 1.6,
+   "offset_episode": 544.46,
+   "episode_start": 598.98,
+   "episode_end": 612.76,
+   "beat": "PENGAKUAN MANUSIA Rudi",
+   "gap_before_asli_s": 1.6,
+   "regang_add_s": 1.0
+  },
+  {
+   "chunk": "C45",
+   "bagian": 2,
+   "teks": "Ia bercerita tanpa diminta, seperti orang yang sudah terlalu lama menahan kalimat itu. Dulu alamat kosong itu rumahnya sendiri, yang sudah dibongkar sebelum ia pulang dari merantau.",
+   "kata": 27,
+   "src_start": 69.36,
+   "src_end": 80.94,
+   "src_cut_start": 68.83,
+   "src_cut_end": 80.94,
+   "gap_before_s": 2.61,
+   "hening_terdesain_insert_s": 1.55,
+   "offset_episode": 546.01,
+   "episode_start": 615.37,
+   "episode_end": 626.95,
+   "gap_before_asli_s": 1.06,
+   "regang_add_s": 1.55
+  },
+  {
+   "chunk": "C46",
+   "bagian": 2,
+   "teks": "Sejak malam itu, suara Rudi tinggal di helm penumpang. Ia menjadi driver pengganti, mengambil tujuh penumpang setiap malam, dan memakai suara-suara yang tertinggal di helm untuk bertanya.",
+   "kata": 27,
+   "src_start": 80.94,
+   "src_end": 93.22,
+   "src_cut_start": 80.94,
+   "src_cut_end": 93.85,
+   "gap_before_s": 0.4,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 546.41,
+   "episode_start": 627.35,
+   "episode_end": 639.63,
+   "gap_before_asli_s": 0.0,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C47",
+   "bagian": 2,
+   "teks": "Perempuan yang berbisik itu adalah penumpang ketujuh malam sebelumnya. Ia menjawab Rudi, tetapi tiba di rumah yang berpenghuni, sehingga badannya pulang dan hanya suaranya yang tertinggal.",
+   "kata": 26,
+   "src_start": 94.48,
+   "src_end": 105.62,
+   "src_cut_start": 93.85,
+   "src_cut_end": 106.14,
+   "gap_before_s": 1.56,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 546.71,
+   "episode_start": 641.19,
+   "episode_end": 652.33,
+   "gap_before_asli_s": 1.26,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C48",
+   "bagian": 2,
+   "teks": "Rudi menunduk dan berkata lirih. Kalau Mbak turun di alamat kosong sebelum pukul tiga, rantai ini pindah ke Mbak, dan suara saya kembali. Saya cuma ingin pulang dan bicara lagi.",
+   "kata": 30,
+   "src_start": 106.66,
+   "src_end": 118.26,
+   "src_cut_start": 106.14,
+   "src_cut_end": 118.87,
+   "gap_before_s": 1.39,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 547.06,
+   "episode_start": 653.72,
+   "episode_end": 665.32,
+   "gap_before_asli_s": 1.04,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C49",
+   "bagian": 2,
+   "teks": "Nadia tidak menjawab Rudi. Ia mengingat bisikan di helm itu. Bicara pada orang lain tidak apa-apa, tetapi menjawab driver itu adalah harga yang harus dibayar dengan suara.",
+   "kata": 27,
+   "src_start": 119.48,
+   "src_end": 130.42,
+   "src_cut_start": 118.87,
+   "src_cut_end": 130.95,
+   "gap_before_s": 1.52,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 547.36,
+   "episode_start": 666.84,
+   "episode_end": 677.78,
+   "gap_before_asli_s": 1.22,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C50",
+   "bagian": 2,
+   "teks": "Di layar teleponnya, tujuan perjalanan sudah berubah. Alamat kosnya hilang, diganti alamat lama yang tidak ia kenal, dan peta menunjukkan mereka hampir tiba di titik itu.",
+   "kata": 26,
+   "src_start": 131.48,
+   "src_end": 141.96,
+   "src_cut_start": 130.95,
+   "src_cut_end": 142.38,
+   "gap_before_s": 1.41,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 547.71,
+   "episode_start": 679.19,
+   "episode_end": 689.67,
+   "gap_before_asli_s": 1.06,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C51",
+   "bagian": 2,
+   "teks": "Motor berjalan lagi, lebih pelan dari sebelumnya. Gang itu berakhir di tanah kosong berpagar seng, dengan sisa fondasi rumah dan satu pohon besar yang daunnya tidak bergerak sama sekali.",
+   "kata": 29,
+   "src_start": 142.8,
+   "src_end": 157.68,
+   "src_cut_start": 142.38,
+   "src_cut_end": 158.17,
+   "gap_before_s": 1.19,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 548.06,
+   "episode_start": 690.86,
+   "episode_end": 705.74,
+   "gap_before_asli_s": 0.84,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C52",
+   "bagian": 2,
+   "teks": "Di mulut gang, jauh di belakang mereka, ada pos ronda yang lampunya menyala dan seorang satpam duduk berjaga. Nadia melihat lampu pos itu dan mengingatnya baik-baik, seperti mengingat jalan keluar.",
+   "kata": 30,
+   "src_start": 158.66,
+   "src_end": 167.69,
+   "src_cut_start": 158.17,
+   "src_cut_end": 167.725,
+   "gap_before_s": 1.33,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 548.41,
+   "episode_start": 707.07,
+   "episode_end": 716.1,
+   "gap_before_asli_s": 0.98,
+   "regang_add_s": 0.35,
+   "teks_terucap": "Di mulut gang, jauh di belakang mereka, ada pos ronda yang lampunya menyala dan seorang satpam duduk berjaga.",
+   "catatan_c52": "kalimat kedua hilang di TTS, lanjut apa adanya (keputusan sementara); subtitle v2 hanya teks_terucap"
+  },
+  {
+   "chunk": "C53",
+   "bagian": 2,
+   "teks": "Rudi menghentikan motor tepat di depan tanah kosong itu. Ia berkata dengan suara ibu Nadia lagi, lembut dan memohon. Turun di sini saja, Nak. Di sini rumah kita.",
+   "kata": 28,
+   "src_start": 167.76,
+   "src_end": 180.4,
+   "src_cut_start": 167.725,
+   "src_cut_end": 181.0,
+   "gap_before_s": 0.47,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 548.81,
+   "episode_start": 716.57,
+   "episode_end": 729.21,
+   "gap_before_asli_s": 0.07,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C54",
+   "bagian": 2,
+   "teks": "Nadia tidak menjawab, dan ia tidak turun. Tangannya mencengkeram pegangan jok, sementara helm di kepalanya terasa semakin hangat, seolah suara di dalamnya ikut menahan napas bersamanya.",
+   "kata": 26,
+   "src_start": 181.6,
+   "src_end": 194.44,
+   "src_cut_start": 181.0,
+   "src_cut_end": 195.07,
+   "gap_before_s": 1.5,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 549.11,
+   "episode_start": 730.71,
+   "episode_end": 743.55,
+   "gap_before_asli_s": 1.2,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C55",
+   "bagian": 2,
+   "teks": "Dalam suratnya, Nadia menulis bahwa saat itu ia sempat ingin menjawab. Satu jawaban saja, pikirnya, mungkin cukup untuk menukar suaranya kembali, dan ia bisa pulang seperti penumpang biasa.",
+   "kata": 28,
+   "src_start": 195.7,
+   "src_end": 208.38,
+   "src_cut_start": 195.07,
+   "src_cut_end": 209.1,
+   "gap_before_s": 1.56,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 549.41,
+   "episode_start": 745.11,
+   "episode_end": 757.79,
+   "gap_before_asli_s": 1.26,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C56",
+   "bagian": 2,
+   "teks": "Di layar telepon Nadia, jam menunjukkan beberapa menit lagi menuju pukul tiga, dan titik tujuan di peta berhenti bergerak tepat di tanah kosong itu.",
+   "kata": 24,
+   "src_start": 209.82,
+   "src_end": 219.26,
+   "src_cut_start": 209.1,
+   "src_cut_end": 219.69,
+   "gap_before_s": 1.74,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 549.71,
+   "episode_start": 759.53,
+   "episode_end": 768.97,
+   "beat": "TENGGAT tiba",
+   "gap_before_asli_s": 1.44,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C57",
+   "bagian": 2,
+   "teks": "Lalu dari tengah tanah kosong itu, seorang perempuan berhelm berdiri menghadap mereka. Badannya utuh, bajunya basah seperti habis kehujanan, dan kaca helmnya gelap tanpa wajah di baliknya.",
+   "kata": 27,
+   "src_start": 220.12,
+   "src_end": 233.28,
+   "src_cut_start": 219.69,
+   "src_cut_end": 233.99,
+   "gap_before_s": 3.0,
+   "hening_terdesain_insert_s": 2.14,
+   "offset_episode": 551.85,
+   "episode_start": 771.97,
+   "episode_end": 785.13,
+   "beat": "PENAMPAKAN 3 penuh + JUMPSCARE 2",
+   "gap_before_asli_s": 2.0,
+   "regang_add_s": 1.0
+  },
+  {
+   "chunk": "C58",
+   "bagian": 2,
+   "teks": "Perempuan itu mengangkat satu tangan ke arah Nadia, dan suara yang keluar dari helmnya adalah suara Nadia sendiri, yang jernih seperti saat ia siaran. Turun di sini. Suaramu sudah menunggu di sini.",
+   "kata": 32,
+   "src_start": 234.7,
+   "src_end": 248.6,
+   "src_cut_start": 233.99,
+   "src_cut_end": 249.26,
+   "gap_before_s": 4.42,
+   "hening_terdesain_insert_s": 3.0,
+   "offset_episode": 554.85,
+   "episode_start": 789.55,
+   "episode_end": 803.45,
+   "gap_before_asli_s": 1.42,
+   "regang_add_s": 3.0
+  },
+  {
+   "chunk": "C59",
+   "bagian": 2,
+   "teks": "Nadia hampir mengangkat kaki dari pijakan motor. Suara itu terlalu mirip suaranya, dan ada bagian dari dirinya yang ingin mengambil suara itu kembali dengan cara apa pun.",
+   "kata": 27,
+   "src_start": 249.92,
+   "src_end": 260.54,
+   "src_cut_start": 249.26,
+   "src_cut_end": 261.12,
+   "gap_before_s": 4.32,
+   "hening_terdesain_insert_s": 3.0,
+   "offset_episode": 557.85,
+   "episode_start": 807.77,
+   "episode_end": 818.39,
+   "gap_before_asli_s": 1.32,
+   "regang_add_s": 3.0
+  },
+  {
+   "chunk": "C60",
+   "bagian": 2,
+   "teks": "Tetapi bisikan perempuan di dalam helmnya terdengar lagi, lebih lemah dari sebelumnya. Jangan percaya suara itu. Alamat kosong meminjam suaramu supaya kamu mau turun.",
+   "kata": 24,
+   "src_start": 261.7,
+   "src_end": 273.24,
+   "src_cut_start": 261.12,
+   "src_cut_end": 273.85,
+   "gap_before_s": 1.46,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 558.15,
+   "episode_start": 819.85,
+   "episode_end": 831.39,
+   "gap_before_asli_s": 1.16,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C61",
+   "bagian": 2,
+   "teks": "Nadia membuat pilihannya malam itu. Ia tidak menjawab Rudi, dan ia tidak menjawab sosok di tanah kosong itu. Ia berteriak ke arah pos ronda, kepada satpam yang berjaga di sana.",
+   "kata": 30,
+   "src_start": 274.46,
+   "src_end": 285.14,
+   "src_cut_start": 273.85,
+   "src_cut_end": 285.66,
+   "gap_before_s": 3.0,
+   "hening_terdesain_insert_s": 1.78,
+   "offset_episode": 559.93,
+   "episode_start": 834.39,
+   "episode_end": 845.07,
+   "beat": "PILIHAN MORAL",
+   "gap_before_asli_s": 2.0,
+   "regang_add_s": 1.0
+  },
+  {
+   "chunk": "C62",
+   "bagian": 2,
+   "teks": "Nadia berteriak sekuat sisa suaranya. Pak, tolong, saya penumpang, alamat saya bukan di sini. Tolong temani saya sampai motor ini berhenti di pos.",
+   "kata": 23,
+   "src_start": 286.18,
+   "src_end": 296.9,
+   "src_cut_start": 285.66,
+   "src_cut_end": 297.41,
+   "gap_before_s": 2.59,
+   "hening_terdesain_insert_s": 1.55,
+   "offset_episode": 561.48,
+   "episode_start": 847.66,
+   "episode_end": 858.38,
+   "gap_before_asli_s": 1.04,
+   "regang_add_s": 1.55
+  },
+  {
+   "chunk": "C63",
+   "bagian": 2,
+   "teks": "Satpam itu berdiri dan berjalan mendekat sambil membawa senter. Rudi menunduk lama, lalu memutar motornya perlahan, kembali menyusuri gang menuju pos ronda yang lampunya menyala.",
+   "kata": 25,
+   "src_start": 297.92,
+   "src_end": 310.58,
+   "src_cut_start": 297.41,
+   "src_cut_end": 311.0,
+   "gap_before_s": 1.37,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 561.83,
+   "episode_start": 859.75,
+   "episode_end": 872.41,
+   "gap_before_asli_s": 1.02,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C64",
+   "bagian": 2,
+   "teks": "Di pos itu, Nadia turun dari motor dengan kaki gemetar. Jam dinding pos menunjukkan pukul tiga tepat, dan satpam itu berkata bahwa gang tersebut memang sudah lama tidak berpenghuni di ujungnya.",
+   "kata": 31,
+   "src_start": 311.42,
+   "src_end": 324.4,
+   "src_cut_start": 311.0,
+   "src_cut_end": 324.81,
+   "gap_before_s": 1.19,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 562.18,
+   "episode_start": 873.6,
+   "episode_end": 886.58,
+   "beat": "turun di pos pukul tiga + DENTUM 1x",
+   "gap_before_asli_s": 0.84,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C65",
+   "bagian": 2,
+   "teks": "Satpam itu bertanya nama Nadia untuk dicatat di buku pos. Nadia membuka mulut, dan namanya sendiri keluar dengan suara perempuan yang lelah, sampai satpam itu menatapnya lama tanpa berani bertanya lagi.",
+   "kata": 31,
+   "src_start": 325.22,
+   "src_end": 339.32,
+   "src_cut_start": 324.81,
+   "src_cut_end": 339.81,
+   "gap_before_s": 2.17,
+   "hening_terdesain_insert_s": 1.35,
+   "offset_episode": 563.53,
+   "episode_start": 888.75,
+   "episode_end": 902.85,
+   "gap_before_asli_s": 0.82,
+   "regang_add_s": 1.35
+  },
+  {
+   "chunk": "C66",
+   "bagian": 2,
+   "teks": "Rudi pergi tanpa menoleh, membawa motornya masuk ke gelap, dan helm penumpang itu masih terpasang di kepala Nadia karena ia lupa melepasnya saat turun.",
+   "kata": 24,
+   "src_start": 340.3,
+   "src_end": 350.3,
+   "src_cut_start": 339.81,
+   "src_cut_end": 350.87,
+   "gap_before_s": 1.33,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 563.88,
+   "episode_start": 904.18,
+   "episode_end": 914.18,
+   "gap_before_asli_s": 0.98,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C67",
+   "bagian": 2,
+   "teks": "Malam-malam berikutnya, suara Nadia kembali sedikit demi sedikit. Ia bisa siaran lagi, ia bisa menelepon ibunya lagi, dan ibunya mulai mengenali suaranya seperti dulu.",
+   "kata": 24,
+   "src_start": 351.44,
+   "src_end": 362.06,
+   "src_cut_start": 350.87,
+   "src_cut_end": 362.45,
+   "gap_before_s": 1.44,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 564.18,
+   "episode_start": 915.62,
+   "episode_end": 926.24,
+   "gap_before_asli_s": 1.14,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C68",
+   "bagian": 2,
+   "teks": "Di studio, Nadia mulai memakai rekaman lama untuk membuka siarannya. Pendengar mengira itu gaya baru, padahal ia hanya menghindari menyebut namanya sendiri secara langsung di depan mikrofon.",
+   "kata": 27,
+   "src_start": 362.84,
+   "src_end": 375.2,
+   "src_cut_start": 362.45,
+   "src_cut_end": 375.46,
+   "gap_before_s": 1.13,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 564.53,
+   "episode_start": 927.37,
+   "episode_end": 939.73,
+   "gap_before_asli_s": 0.78,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C69",
+   "bagian": 2,
+   "teks": "Tetapi ada satu kata yang tidak pernah kembali utuh. Setiap kali Nadia menyebut namanya sendiri di awal siaran, yang terdengar adalah suara perempuan lain yang lelah, bukan suaranya.",
+   "kata": 28,
+   "src_start": 375.72,
+   "src_end": 387.96,
+   "src_cut_start": 375.46,
+   "src_cut_end": 388.32,
+   "gap_before_s": 0.92,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 564.93,
+   "episode_start": 940.65,
+   "episode_end": 952.89,
+   "gap_before_asli_s": 0.52,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C70",
+   "bagian": 2,
+   "teks": "Helm itu ia simpan di sudut studio, jauh dari mikrofon, karena setiap malam siaran bagian dalamnya terasa hangat lagi. Nadia tidak berani membuangnya, takut suara yang tertinggal di dalamnya justru mencari jalan pulang lewat dirinya.",
+   "kata": 35,
+   "src_start": 388.68,
+   "src_end": 403.5,
+   "src_cut_start": 388.32,
+   "src_cut_end": 403.87,
+   "gap_before_s": 1.07,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 565.28,
+   "episode_start": 953.96,
+   "episode_end": 968.78,
+   "gap_before_asli_s": 0.72,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C71",
+   "bagian": 2,
+   "teks": "Ia juga tidak berani memakainya lagi, karena ia tahu helm itu menunggu penumpang ketujuh berikutnya, dan ia tidak mau menjadi orang yang menyerahkannya kepada siapa pun.",
+   "kata": 26,
+   "src_start": 404.24,
+   "src_end": 414.29,
+   "src_cut_start": 403.87,
+   "src_cut_end": 414.425,
+   "gap_before_s": 1.09,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 565.63,
+   "episode_start": 969.87,
+   "episode_end": 979.92,
+   "gap_before_asli_s": 0.74,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C72",
+   "bagian": 2,
+   "teks": "Ibunya pernah bertanya kenapa suara Nadia berubah setiap menyebut nama sendiri. Nadia hanya menjawab bahwa tenggorokannya belum pulih, karena ia tidak tahu bagaimana menjelaskan helm yang masih ia simpan itu.",
+   "kata": 30,
+   "src_start": 414.56,
+   "src_end": 426.32,
+   "src_cut_start": 414.425,
+   "src_cut_end": 426.62,
+   "gap_before_s": 0.67,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 566.03,
+   "episode_start": 980.59,
+   "episode_end": 992.35,
+   "gap_before_asli_s": 0.27,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C73",
+   "bagian": 2,
+   "teks": "Pendengar setianya mulai bertanya lewat pesan, kenapa pembuka siarannya selalu rekaman yang sama. Nadia membalas dengan tulisan, bukan suara, dan untuk pertama kalinya dalam pekerjaannya, ia merasa aman justru saat tidak berbicara.",
+   "kata": 32,
+   "src_start": 426.92,
+   "src_end": 445.34,
+   "src_cut_start": 426.62,
+   "src_cut_end": 446.02,
+   "gap_before_s": 1.0,
+   "hening_terdesain_insert_s": 0.4,
+   "offset_episode": 566.43,
+   "episode_start": 993.35,
+   "episode_end": 1011.77,
+   "gap_before_asli_s": 0.6,
+   "regang_add_s": 0.4
+  },
+  {
+   "chunk": "C74",
+   "bagian": 2,
+   "teks": "Seminggu kemudian, telepon studio berdering saat Nadia siaran tengah malam. Ia mengangkatnya seperti biasa, dan suara di seberang sana adalah suaranya sendiri yang jernih.",
+   "kata": 24,
+   "src_start": 446.7,
+   "src_end": 459.58,
+   "src_cut_start": 446.02,
+   "src_cut_end": 459.87,
+   "gap_before_s": 1.66,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 566.73,
+   "episode_start": 1013.43,
+   "episode_end": 1026.31,
+   "beat": "TWIST telepon studio",
+   "gap_before_asli_s": 1.36,
+   "regang_add_s": 0.3
+  },
+  {
+   "chunk": "C75",
+   "bagian": 2,
+   "teks": "Suara itu bertanya pelan. Mbak Nadia, ya.",
+   "kata": 7,
+   "src_start": 460.16,
+   "src_end": 463.39,
+   "src_cut_start": 459.87,
+   "src_cut_end": 463.595,
+   "gap_before_s": 3.0,
+   "hening_terdesain_insert_s": 2.42,
+   "offset_episode": 569.15,
+   "episode_start": 1029.31,
+   "episode_end": 1032.54,
+   "beat": "TWIST suara Nadia sendiri",
+   "gap_before_asli_s": 2.0,
+   "regang_add_s": 1.0
+  },
+  {
+   "chunk": "C76",
+   "bagian": 2,
+   "teks": "Nadia tidak menjawab. Ia memutus telepon itu, menatap helm penumpang yang sejak malam itu ia simpan di sudut studio, dan melihat kaca helmnya berembun dari dalam lagi.",
+   "kata": 27,
+   "src_start": 463.8,
+   "src_end": 475.04,
+   "src_cut_start": 463.595,
+   "src_cut_end": 475.52,
+   "gap_before_s": 2.31,
+   "hening_terdesain_insert_s": 1.9,
+   "offset_episode": 571.05,
+   "episode_start": 1034.85,
+   "episode_end": 1046.09,
+   "gap_before_asli_s": 0.41,
+   "regang_add_s": 1.9
+  },
+  {
+   "chunk": "C77",
+   "bagian": 2,
+   "teks": "Keesokan harinya, Nadia mengemas helm itu bersama suratnya dan mengirimkannya pergi dari rumahnya. Dalam suratnya, ia menulis, aku tidak tahu suara siapa yang masih tinggal di helm ini, tetapi helm ini masih hangat.",
+   "kata": 33,
+   "src_start": 476.0,
+   "src_end": 490.76,
+   "src_cut_start": 475.52,
+   "src_cut_end": 491.21,
+   "gap_before_s": 1.31,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 571.4,
+   "episode_start": 1047.4,
+   "episode_end": 1062.16,
+   "gap_before_asli_s": 0.96,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C78",
+   "bagian": 2,
+   "teks": "Di jalan pulang, diam kadang bukan takut, melainkan cara menjaga suara sendiri.",
+   "kata": 12,
+   "src_start": 491.66,
+   "src_end": 497.76,
+   "src_cut_start": 491.21,
+   "src_cut_end": 498.32,
+   "gap_before_s": 1.25,
+   "hening_terdesain_insert_s": 0.35,
+   "offset_episode": 571.75,
+   "episode_start": 1063.41,
+   "episode_end": 1069.51,
+   "beat": "MORAL",
+   "gap_before_asli_s": 0.9,
+   "regang_add_s": 0.35
+  },
+  {
+   "chunk": "C79",
+   "bagian": 2,
+   "teks": "Kalau kamu pernah diminta driver untuk tidak bicara sampai tiba, atau helm penumpangmu terasa hangat padahal malam sedang dingin, tulis ceritamu di komentar. Ceritamu bisa menjadi kisah kita berikutnya.",
+   "kata": 29,
+   "src_start": 498.88,
+   "src_end": 510.98,
+   "src_cut_start": 498.32,
+   "src_cut_end": 511.16,
+   "gap_before_s": 1.42,
+   "hening_terdesain_insert_s": 0.3,
+   "offset_episode": 572.05,
+   "episode_start": 1070.93,
+   "episode_end": 1083.03,
+   "beat": "CTA / akhir narasi",
+   "gap_before_asli_s": 1.12,
+   "regang_add_s": 0.3
+  }
+ ],
+ "cakupan_small_cek": {
+  "1": {
+   "exact": 945,
+   "mirip": 75,
+   "beda": 2,
+   "hilang": 9,
+   "sisipan": 14,
+   "kata_teks": 1031,
+   "exact_pct": 91.66,
+   "terdeteksi_pct": 98.93
+  },
+  "2": {
+   "exact": 996,
+   "mirip": 53,
+   "beda": 0,
+   "hilang": 20,
+   "sisipan": 5,
+   "kata_teks": 1069,
+   "exact_pct": 93.17,
+   "terdeteksi_pct": 98.13
+  }
+ },
+ "anomali_small_bagian1": [
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C2",
+   "teks": "ketujuh",
+   "asr": "ketuju",
+   "t_sumber": 9.78,
+   "t_end": 10.28,
+   "prob_asr": 0.8077
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C6",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 62.82,
+   "t_end": 63.1,
+   "prob_asr": 0.814
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.96,
+   "chunk": "C6",
+   "teks": "menggerakkan",
+   "asr": "menggerakan",
+   "t_sumber": 64.98,
+   "t_end": 65.38,
+   "prob_asr": 0.9242
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C6",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 65.38,
+   "t_end": 65.68,
+   "prob_asr": 0.9652
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C6",
+   "teks": "walau",
+   "asr": "walaupun",
+   "t_sumber": 69.12,
+   "t_end": 69.58,
+   "prob_asr": 0.8773
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C6",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 71.78,
+   "t_end": 72.0,
+   "prob_asr": 0.9788
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C7",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 78.02,
+   "t_end": 78.26,
+   "prob_asr": 0.2238
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "pelan",
+   "t_sumber": 80.6,
+   "t_end": 81.0,
+   "prob_asr": 0.9953
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C7",
+   "teks": "pelan-pelan",
+   "asr": "pelan",
+   "t_sumber": 81.0,
+   "t_end": 81.38,
+   "prob_asr": 0.9506
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C7",
+   "teks": "mbak",
+   "asr": "bapak",
+   "t_sumber": 82.28,
+   "t_end": 83.04,
+   "prob_asr": 0.4925
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C7",
+   "teks": "apa"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C7",
+   "teks": "pun",
+   "asr": "apapun",
+   "t_sumber": 84.16,
+   "t_end": 84.6,
+   "prob_asr": 0.862
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C10",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 118.34,
+   "t_end": 118.56,
+   "prob_asr": 0.1752
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C10",
+   "teks": "ketujuh",
+   "asr": "ketuju",
+   "t_sumber": 126.8,
+   "t_end": 127.12,
+   "prob_asr": 0.7744
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C11",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 130.56,
+   "t_end": 130.96,
+   "prob_asr": 0.5226
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "laki",
+   "t_sumber": 134.48,
+   "t_end": 134.72,
+   "prob_asr": 0.9773
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C11",
+   "teks": "laki-laki",
+   "asr": "laki",
+   "t_sumber": 134.72,
+   "t_end": 134.96,
+   "prob_asr": 0.9767
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C12",
+   "teks": "berpikir",
+   "asr": "berfikir",
+   "t_sumber": 138.38,
+   "t_end": 139.18,
+   "prob_asr": 0.8268
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "apa",
+   "t_sumber": 146.56,
+   "t_end": 146.8,
+   "prob_asr": 0.9841
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C13",
+   "teks": "apa-apa",
+   "asr": "apa",
+   "t_sumber": 146.8,
+   "t_end": 147.18,
+   "prob_asr": 0.9537
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C13",
+   "teks": "tenggorokan",
+   "asr": "tenggorakan",
+   "t_sumber": 148.4,
+   "t_end": 148.86,
+   "prob_asr": 0.8188
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C13",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.78,
+   "chunk": "C13",
+   "teks": "mulutnya",
+   "asr": "kemolutnya",
+   "t_sumber": 154.52,
+   "t_end": 155.12,
+   "prob_asr": 0.8293
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C14",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 155.12,
+   "t_end": 156.2,
+   "prob_asr": 0.0226
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "di",
+   "t_sumber": 188.24,
+   "t_end": 188.46,
+   "prob_asr": 0.5128
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C16",
+   "teks": "diminta",
+   "asr": "minta",
+   "t_sumber": 188.46,
+   "t_end": 188.82,
+   "prob_asr": 0.9867
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C17",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 196.92,
+   "t_end": 197.34,
+   "prob_asr": 0.6234
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "laki",
+   "t_sumber": 200.86,
+   "t_end": 201.08,
+   "prob_asr": 0.9875
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C17",
+   "teks": "laki-laki",
+   "asr": "laki",
+   "t_sumber": 201.08,
+   "t_end": 201.26,
+   "prob_asr": 0.9828
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.95,
+   "chunk": "C17",
+   "teks": "melainkan",
+   "asr": "melayinkan",
+   "t_sumber": 202.02,
+   "t_end": 202.58,
+   "prob_asr": 0.7538
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C18",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 212.88,
+   "t_end": 213.2,
+   "prob_asr": 0.7528
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C18",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C18",
+   "teks": "jalan",
+   "asr": "kejalan",
+   "t_sumber": 216.26,
+   "t_end": 216.6,
+   "prob_asr": 0.9833
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.95,
+   "chunk": "C19",
+   "teks": "teleponnya",
+   "asr": "telponnya",
+   "t_sumber": 219.38,
+   "t_end": 220.04,
+   "prob_asr": 0.6324
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.71,
+   "chunk": "C19",
+   "teks": "deretan",
+   "asr": "daritan",
+   "t_sumber": 227.62,
+   "t_end": 227.96,
+   "prob_asr": 0.4504
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C19",
+   "teks": "ruko",
+   "asr": "rukot",
+   "t_sumber": 227.96,
+   "t_end": 228.3,
+   "prob_asr": 0.5585
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C20",
+   "teks": "papan",
+   "asr": "apa",
+   "t_sumber": 237.46,
+   "t_end": 237.58,
+   "prob_asr": 0.9605
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.95,
+   "chunk": "C20",
+   "teks": "teleponnya",
+   "asr": "telponnya",
+   "t_sumber": 239.64,
+   "t_end": 240.12,
+   "prob_asr": 0.694
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C21",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 245.92,
+   "t_end": 246.14,
+   "prob_asr": 0.682
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C21",
+   "teks": "terngiang",
+   "asr": "tergian",
+   "t_sumber": 246.14,
+   "t_end": 246.6,
+   "prob_asr": 0.4743
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C21",
+   "teks": "apa"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C21",
+   "teks": "pun",
+   "asr": "apapun",
+   "t_sumber": 248.58,
+   "t_end": 249.14,
+   "prob_asr": 0.862
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C22",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 258.94,
+   "t_end": 259.34,
+   "prob_asr": 0.8654
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "laki",
+   "t_sumber": 263.04,
+   "t_end": 263.4,
+   "prob_asr": 0.9695
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C22",
+   "teks": "laki-laki",
+   "asr": "laki",
+   "t_sumber": 263.4,
+   "t_end": 263.64,
+   "prob_asr": 0.9804
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C24",
+   "teks": "menebal",
+   "asr": "menembal",
+   "t_sumber": 296.14,
+   "t_end": 296.74,
+   "prob_asr": 0.7565
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C24",
+   "teks": "bersamanya",
+   "asr": "persamanya",
+   "t_sumber": 303.48,
+   "t_end": 304.14,
+   "prob_asr": 0.8801
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "apa",
+   "t_sumber": 318.28,
+   "t_end": 318.52,
+   "prob_asr": 0.9829
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C25",
+   "teks": "apa-apa",
+   "asr": "apa",
+   "t_sumber": 318.52,
+   "t_end": 318.8,
+   "prob_asr": 0.9023
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C26",
+   "teks": "membeku",
+   "asr": "membegu",
+   "t_sumber": 320.64,
+   "t_end": 321.12,
+   "prob_asr": 0.617
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C26",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 324.38,
+   "t_end": 324.68,
+   "prob_asr": 0.5075
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.74,
+   "chunk": "C26",
+   "teks": "berubah-ubah",
+   "asr": "berubah",
+   "t_sumber": 324.92,
+   "t_end": 325.3,
+   "prob_asr": 0.9954
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ubah",
+   "t_sumber": 325.3,
+   "t_end": 325.72,
+   "prob_asr": 0.976
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C27",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 338.0,
+   "t_end": 338.4,
+   "prob_asr": 0.6971
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C27",
+   "teks": "meninggalkan",
+   "asr": "meningkalkan",
+   "t_sumber": 344.48,
+   "t_end": 345.0,
+   "prob_asr": 0.8563
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "jalan",
+   "t_sumber": 346.72,
+   "t_end": 346.9,
+   "prob_asr": 0.9764
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C27",
+   "teks": "jalan-jalan",
+   "asr": "jalan",
+   "t_sumber": 346.9,
+   "t_end": 347.1,
+   "prob_asr": 0.9833
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C29",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 362.72,
+   "t_end": 363.1,
+   "prob_asr": 0.6484
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C29",
+   "teks": "menelepon",
+   "asr": "menelefon",
+   "t_sumber": 363.66,
+   "t_end": 364.18,
+   "prob_asr": 0.9154
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C29",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 366.24,
+   "t_end": 366.56,
+   "prob_asr": 0.0413
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.95,
+   "chunk": "C29",
+   "teks": "melainkan",
+   "asr": "melayinkan",
+   "t_sumber": 367.08,
+   "t_end": 367.6,
+   "prob_asr": 0.7632
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C29",
+   "teks": "mengangkat",
+   "asr": "mengakat",
+   "t_sumber": 371.84,
+   "t_end": 372.22,
+   "prob_asr": 0.6646
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C29",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 372.22,
+   "t_end": 372.54,
+   "prob_asr": 0.7701
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C29",
+   "teks": "menelepon",
+   "asr": "menelefon",
+   "t_sumber": 375.2,
+   "t_end": 375.6,
+   "prob_asr": 0.9898
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "malam",
+   "t_sumber": 375.6,
+   "t_end": 375.82,
+   "prob_asr": 0.956
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C29",
+   "teks": "malam-malam",
+   "asr": "malam",
+   "t_sumber": 375.82,
+   "t_end": 376.16,
+   "prob_asr": 0.949
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C30",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 387.1,
+   "t_end": 387.36,
+   "prob_asr": 0.4931
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C31",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 390.04,
+   "t_end": 390.64,
+   "prob_asr": 0.8492
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.29,
+   "chunk": "C32",
+   "teks": "di",
+   "asr": "tidak",
+   "t_sumber": 403.34,
+   "t_end": 403.6,
+   "prob_asr": 0.2043
+  },
+  {
+   "jenis": "beda",
+   "ratio": 0.5,
+   "chunk": "C32",
+   "teks": "dagu",
+   "asr": "guna",
+   "t_sumber": 403.6,
+   "t_end": 403.9,
+   "prob_asr": 0.8982
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C32",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 406.78,
+   "t_end": 407.0,
+   "prob_asr": 0.4266
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "pelan",
+   "t_sumber": 419.82,
+   "t_end": 420.18,
+   "prob_asr": 0.8483
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C33",
+   "teks": "pelan-pelan",
+   "asr": "pelan",
+   "t_sumber": 420.18,
+   "t_end": 420.56,
+   "prob_asr": 0.8547
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C33",
+   "teks": "kata"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C33",
+   "teks": "pun",
+   "asr": "katapun",
+   "t_sumber": 422.22,
+   "t_end": 422.78,
+   "prob_asr": 0.8793
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C34",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 424.72,
+   "t_end": 425.16,
+   "prob_asr": 0.8155
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C34",
+   "teks": "nak",
+   "asr": "na",
+   "t_sumber": 435.28,
+   "t_end": 435.48,
+   "prob_asr": 0.3103
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C35",
+   "teks": "lidah",
+   "asr": "lida",
+   "t_sumber": 445.38,
+   "t_end": 445.68,
+   "prob_asr": 0.6178
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C35",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C35",
+   "teks": "gang",
+   "asr": "kegang",
+   "t_sumber": 448.08,
+   "t_end": 448.5,
+   "prob_asr": 0.7046
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "besar",
+   "t_sumber": 453.28,
+   "t_end": 453.72,
+   "prob_asr": 0.98
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C36",
+   "teks": "besar-besar",
+   "asr": "besar",
+   "t_sumber": 453.72,
+   "t_end": 454.26,
+   "prob_asr": 0.8729
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C36",
+   "teks": "teleponnya",
+   "asr": "telefonnya",
+   "t_sumber": 454.86,
+   "t_end": 455.48,
+   "prob_asr": 0.758
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C36",
+   "teks": "berulang-ulang",
+   "asr": "berulang",
+   "t_sumber": 465.94,
+   "t_end": 466.58,
+   "prob_asr": 0.9806
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ulang",
+   "t_sumber": 466.58,
+   "t_end": 467.0,
+   "prob_asr": 0.9781
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C36",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 467.8,
+   "t_end": 468.02,
+   "prob_asr": 0.0167
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C36",
+   "teks": "naskah",
+   "asr": "naska",
+   "t_sumber": 469.94,
+   "t_end": 470.4,
+   "prob_asr": 0.4931
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C36",
+   "teks": "kata"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C36",
+   "teks": "pun",
+   "asr": "katapun",
+   "t_sumber": 472.24,
+   "t_end": 472.72,
+   "prob_asr": 0.9728
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "rumah",
+   "t_sumber": 476.08,
+   "t_end": 476.36,
+   "prob_asr": 0.9256
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C37",
+   "teks": "rumah-rumah",
+   "asr": "rumah",
+   "t_sumber": 476.36,
+   "t_end": 476.74,
+   "prob_asr": 0.9351
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.91,
+   "chunk": "C37",
+   "teks": "suara",
+   "asr": "suarat",
+   "t_sumber": 478.96,
+   "t_end": 479.28,
+   "prob_asr": 0.9096
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C37",
+   "teks": "televisi",
+   "asr": "levisi",
+   "t_sumber": 479.28,
+   "t_end": 479.82,
+   "prob_asr": 0.9045
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C38",
+   "teks": "per"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C38",
+   "teks": "satu",
+   "asr": "persatu",
+   "t_sumber": 487.68,
+   "t_end": 488.28,
+   "prob_asr": 0.9216
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C38",
+   "teks": "di"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C38",
+   "teks": "tenggorokan",
+   "asr": "ditenggorokan",
+   "t_sumber": 495.94,
+   "t_end": 496.76,
+   "prob_asr": 0.8561
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.75,
+   "chunk": "C39",
+   "teks": "rudi",
+   "asr": "rudy",
+   "t_sumber": 502.1,
+   "t_end": 502.48,
+   "prob_asr": 0.65
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C39",
+   "teks": "berhelm",
+   "asr": "berhelem",
+   "t_sumber": 506.2,
+   "t_end": 506.74,
+   "prob_asr": 0.8075
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C39",
+   "teks": "helm",
+   "asr": "helem",
+   "t_sumber": 510.16,
+   "t_end": 510.5,
+   "prob_asr": 0.8148
+  }
+ ],
+ "anomali_small_bagian2": [
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C40",
+   "teks": "ke"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C40",
+   "teks": "belakang",
+   "asr": "kebelakang",
+   "t_sumber": 1.08,
+   "t_end": 1.62,
+   "prob_asr": 0.8468
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C40",
+   "teks": "jok",
+   "asr": "jog",
+   "t_sumber": 4.06,
+   "t_end": 4.36,
+   "prob_asr": 0.4653
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C41",
+   "teks": "kaca"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.71,
+   "chunk": "C41",
+   "teks": "spion",
+   "asr": "kacaspion",
+   "t_sumber": 14.44,
+   "t_end": 15.12,
+   "prob_asr": 0.7185
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C41",
+   "teks": "berhelm",
+   "asr": "berhelem",
+   "t_sumber": 16.38,
+   "t_end": 16.8,
+   "prob_asr": 0.8574
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C41",
+   "teks": "kaca",
+   "asr": "kacaspion",
+   "t_sumber": 20.88,
+   "t_end": 21.42,
+   "prob_asr": 0.9946
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C41",
+   "teks": "spion"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C43",
+   "teks": "bertahun-tahun",
+   "asr": "bertahun",
+   "t_sumber": 51.56,
+   "t_end": 52.1,
+   "prob_asr": 0.9877
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "tahun",
+   "t_sumber": 52.1,
+   "t_end": 52.46,
+   "prob_asr": 0.9806
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C43",
+   "teks": "tidur",
+   "asr": "tidurnya",
+   "t_sumber": 52.66,
+   "t_end": 53.2,
+   "prob_asr": 0.9229
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C43",
+   "teks": "nyenyak",
+   "asr": "nyak",
+   "t_sumber": 53.2,
+   "t_end": 53.48,
+   "prob_asr": 0.9738
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C44",
+   "teks": "mbak",
+   "asr": "ba",
+   "t_sumber": 61.88,
+   "t_end": 62.24,
+   "prob_asr": 0.0834
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C44",
+   "teks": "ketujuh",
+   "asr": "ketuju",
+   "t_sumber": 64.06,
+   "t_end": 64.46,
+   "prob_asr": 0.7412
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "suara",
+   "t_sumber": 90.28,
+   "t_end": 90.6,
+   "prob_asr": 0.9942
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C46",
+   "teks": "suara-suara",
+   "asr": "suara",
+   "t_sumber": 90.6,
+   "t_end": 90.96,
+   "prob_asr": 0.9776
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C47",
+   "teks": "ketujuh",
+   "asr": "ketuju",
+   "t_sumber": 97.1,
+   "t_end": 97.48,
+   "prob_asr": 0.4475
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C48",
+   "teks": "berkata",
+   "asr": "berkat",
+   "t_sumber": 107.82,
+   "t_end": 108.14,
+   "prob_asr": 0.7658
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C48",
+   "teks": "lirih",
+   "asr": "aliri",
+   "t_sumber": 108.14,
+   "t_end": 108.48,
+   "prob_asr": 0.8057
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C48",
+   "teks": "mbak",
+   "asr": "embak",
+   "t_sumber": 109.74,
+   "t_end": 110.02,
+   "prob_asr": 0.3862
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C48",
+   "teks": "mbak",
+   "asr": "embak",
+   "t_sumber": 113.4,
+   "t_end": 113.66,
+   "prob_asr": 0.9002
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "apa",
+   "t_sumber": 125.38,
+   "t_end": 125.62,
+   "prob_asr": 0.9816
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.6,
+   "chunk": "C49",
+   "teks": "apa-apa",
+   "asr": "apa",
+   "t_sumber": 125.62,
+   "t_end": 125.9,
+   "prob_asr": 0.9495
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.9,
+   "chunk": "C50",
+   "teks": "teleponnya",
+   "asr": "telefonnya",
+   "t_sumber": 132.18,
+   "t_end": 132.86,
+   "prob_asr": 0.5719
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C50",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 138.5,
+   "t_end": 138.76,
+   "prob_asr": 0.5994
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "nadia"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "melihat"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "lampu"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "pos"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "itu"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "dan"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "mengingatnya"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "baik-baik"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "seperti"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "mengingat"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "jalan"
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C52",
+   "teks": "keluar"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C53",
+   "teks": "nak",
+   "asr": "na",
+   "t_sumber": 178.7,
+   "t_end": 178.72,
+   "prob_asr": 0.3362
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C54",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 183.46,
+   "t_end": 183.82,
+   "prob_asr": 0.6318
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C54",
+   "teks": "di"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C54",
+   "teks": "dalamnya",
+   "asr": "didalamnya",
+   "t_sumber": 191.84,
+   "t_end": 192.48,
+   "prob_asr": 0.8264
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C55",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 199.2,
+   "t_end": 199.5,
+   "prob_asr": 0.5635
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C55",
+   "teks": "sempat",
+   "asr": "sempak",
+   "t_sumber": 199.5,
+   "t_end": 199.8,
+   "prob_asr": 0.9732
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C55",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 206.36,
+   "t_end": 206.6,
+   "prob_asr": 0.7335
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C56",
+   "teks": "di"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.83,
+   "chunk": "C56",
+   "teks": "layar",
+   "asr": "dilayar",
+   "t_sumber": 209.62,
+   "t_end": 210.46,
+   "prob_asr": 0.7882
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C57",
+   "teks": "berhelm",
+   "asr": "berhelem",
+   "t_sumber": 223.66,
+   "t_end": 224.18,
+   "prob_asr": 0.7963
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "ke",
+   "t_sumber": 229.3,
+   "t_end": 229.44,
+   "prob_asr": 0.8679
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.88,
+   "chunk": "C57",
+   "teks": "kehujanan",
+   "asr": "hujanan",
+   "t_sumber": 229.44,
+   "t_end": 229.96,
+   "prob_asr": 0.7455
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C59",
+   "teks": "apa"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C59",
+   "teks": "pun",
+   "asr": "apapun",
+   "t_sumber": 260.02,
+   "t_end": 260.6,
+   "prob_asr": 0.9808
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C62",
+   "teks": "sisa",
+   "asr": "sisah",
+   "t_sumber": 287.64,
+   "t_end": 287.92,
+   "prob_asr": 0.4441
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C64",
+   "teks": "gang",
+   "asr": "gan",
+   "t_sumber": 321.4,
+   "t_end": 321.66,
+   "prob_asr": 0.3531
+  },
+  {
+   "jenis": "sisipan",
+   "ratio": 0,
+   "asr": "malam",
+   "t_sumber": 351.0,
+   "t_end": 351.48,
+   "prob_asr": 0.9159
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.62,
+   "chunk": "C67",
+   "teks": "malam-malam",
+   "asr": "malam",
+   "t_sumber": 351.48,
+   "t_end": 351.72,
+   "prob_asr": 0.9337
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.89,
+   "chunk": "C67",
+   "teks": "menelepon",
+   "asr": "menelefon",
+   "t_sumber": 357.68,
+   "t_end": 358.16,
+   "prob_asr": 0.8566
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.93,
+   "chunk": "C68",
+   "teks": "mengira",
+   "asr": "mengirai",
+   "t_sumber": 368.26,
+   "t_end": 368.68,
+   "prob_asr": 0.7892
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.67,
+   "chunk": "C68",
+   "teks": "itu",
+   "asr": "tuh",
+   "t_sumber": 368.68,
+   "t_end": 368.84,
+   "prob_asr": 0.4945
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C70",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 389.32,
+   "t_end": 389.56,
+   "prob_asr": 0.526
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C71",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 406.84,
+   "t_end": 407.14,
+   "prob_asr": 0.7371
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.92,
+   "chunk": "C71",
+   "teks": "ketujuh",
+   "asr": "ketuju",
+   "t_sumber": 409.22,
+   "t_end": 409.5,
+   "prob_asr": 0.6457
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C71",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 410.76,
+   "t_end": 411.08,
+   "prob_asr": 0.5894
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.77,
+   "chunk": "C71",
+   "teks": "siapa",
+   "asr": "siapapun",
+   "t_sumber": 413.34,
+   "t_end": 414.0,
+   "prob_asr": 0.9566
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C71",
+   "teks": "pun"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.73,
+   "chunk": "C72",
+   "teks": "nama",
+   "asr": "namanya",
+   "t_sumber": 418.2,
+   "t_end": 418.5,
+   "prob_asr": 0.0392
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C72",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 422.88,
+   "t_end": 423.24,
+   "prob_asr": 0.8756
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C72",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 425.56,
+   "t_end": 425.72,
+   "prob_asr": 0.7708
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.94,
+   "chunk": "C73",
+   "teks": "siarannya",
+   "asr": "siaranya",
+   "t_sumber": 432.0,
+   "t_end": 432.68,
+   "prob_asr": 0.9604
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C73",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 442.0,
+   "t_end": 442.4,
+   "prob_asr": 0.5236
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C74",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 448.5,
+   "t_end": 448.86,
+   "prob_asr": 0.3949
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C74",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 452.04,
+   "t_end": 452.38,
+   "prob_asr": 0.6402
+  },
+  {
+   "jenis": "hilang",
+   "ratio": 0,
+   "chunk": "C74",
+   "teks": "di"
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.82,
+   "chunk": "C74",
+   "teks": "seberang",
+   "asr": "disebrang",
+   "t_sumber": 455.16,
+   "t_end": 455.68,
+   "prob_asr": 0.6287
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.57,
+   "chunk": "C75",
+   "teks": "mbak",
+   "asr": "pak",
+   "t_sumber": 461.56,
+   "t_end": 462.52,
+   "prob_asr": 0.0156
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C76",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 465.76,
+   "t_end": 465.96,
+   "prob_asr": 0.5148
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.86,
+   "chunk": "C76",
+   "teks": "telepon",
+   "asr": "telefon",
+   "t_sumber": 466.4,
+   "t_end": 466.68,
+   "prob_asr": 0.892
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C76",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 470.16,
+   "t_end": 470.38,
+   "prob_asr": 0.875
+  },
+  {
+   "jenis": "mirip",
+   "ratio": 0.8,
+   "chunk": "C77",
+   "teks": "ia",
+   "asr": "iya",
+   "t_sumber": 483.92,
+   "t_end": 484.28,
+   "prob_asr": 0.6487
+  }
+ ],
+ "regang_v2": {
+  "total_asli_s": 1038.48,
+  "total_v2_s": 1087.53,
+  "tambahan_s": 49.05,
+  "cold_open": "5,0 -> 6,5 (+1,5)",
+  "ekor_black_fade": "2,5 -> 4,5 (+2,0)",
+  "jeda_beat_besar_+1,0": [
+   "C25",
+   "C39",
+   "C44",
+   "C57",
+   "C61",
+   "C75"
+  ],
+  "hold_sesudah_jumpscare_C39_+1,5": "sebelum C40",
+  "hold_penampakan_penuh": "sesudah C57 +3,0 (sebelum C58); sesudah C58 +3,0 (sebelum C59)",
+  "jeda_biasa": "+0,30/+0,35/+0,40 menurut jeda asli (>1,10 / 0,70-1,10 / <0,70)",
+  "hold_aftermath_tambahan": {
+   "sesudah_C6": 0.7,
+   "sesudah_C12": 0.8,
+   "sesudah_C15": 1.2,
+   "sesudah_C25": 1.2,
+   "sesudah_C44": 1.2,
+   "sesudah_C61": 1.2,
+   "sesudah_C64": 1.0,
+   "sesudah_C75": 1.5
+  },
+  "catatan": "kecepatan narasi & kata tidak diubah; bed/ambience terdengar di semua jeda; C52 kalimat kedua hilang di TTS lanjut apa adanya, subtitle-nya dihapus di v2"
+ }
+}
