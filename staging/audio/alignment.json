@@ -1,0 +1,3195 @@
+{
+ "episode": "Day 05 — Timbangan Kopi yang Selalu Lebih Berat Sebelah — Malang 2011",
+ "metode": "faster-whisper base (utama) + small (cek), CPU int8, language=id, word_timestamps, beam 5, cpu_threads=2; alignment DP Levenshtein per kata; angka ASR diekspansi ke kata Indonesia",
+ "sumber": {
+  "bagian1": {
+   "file": "audio-source/bagian1.wav",
+   "durasi_s": 533.97,
+   "kata_asr": 1110
+  },
+  "bagian2": {
+   "file": "audio-source/bagian2.wav",
+   "durasi_s": 490.6,
+   "kata_asr": 1018
+  }
+ },
+ "cakupan": {
+  "bagian1_base": {
+   "model": "base",
+   "bagian": 1,
+   "kata_teks": 1102,
+   "kata_asr": 1110,
+   "exact": 964,
+   "mirip": 121,
+   "beda": 4,
+   "hilang": 13,
+   "sisipan": 21,
+   "terdeteksi_pct": 98.46,
+   "exact_pct": 87.48,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 533.82,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  },
+  "bagian1_small": {
+   "model": "small",
+   "bagian": 1,
+   "kata_teks": 1102,
+   "kata_asr": 1091,
+   "exact": 1034,
+   "mirip": 51,
+   "beda": 1,
+   "hilang": 16,
+   "sisipan": 5,
+   "terdeteksi_pct": 98.46,
+   "exact_pct": 93.83,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 533.84,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  },
+  "bagian2_base": {
+   "model": "base",
+   "bagian": 2,
+   "kata_teks": 1022,
+   "kata_asr": 1018,
+   "exact": 892,
+   "mirip": 112,
+   "beda": 0,
+   "hilang": 18,
+   "sisipan": 14,
+   "terdeteksi_pct": 98.24,
+   "exact_pct": 87.28,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 490.42,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  },
+  "bagian2_small": {
+   "model": "small",
+   "bagian": 2,
+   "kata_teks": 1022,
+   "kata_asr": 1011,
+   "exact": 956,
+   "mirip": 50,
+   "beda": 1,
+   "hilang": 15,
+   "sisipan": 4,
+   "terdeteksi_pct": 98.43,
+   "exact_pct": 93.54,
+   "narasi_mulai_s": 0.0,
+   "narasi_akhir_s": 490.44,
+   "ekstra_awal": [],
+   "ekstra_akhir": []
+  }
+ },
+ "anomali": {
+  "bagian1": [
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "malang",
+    "asr": "malah",
+    "t": 0.12
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "antre",
+    "asr": "antres",
+    "t": 7.92
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C2",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "trotoar",
+    "asr": "ketrotowar",
+    "t": 8.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C2",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 15.98
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C2",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C3",
+    "teks": "rahasianya",
+    "asr": "rasiannya",
+    "t": 17.78
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C3",
+    "teks": "di",
+    "asr": "dimajak",
+    "t": 21.98
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C3",
+    "teks": "meja",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C3",
+    "teks": "kasir",
+    "asr": "hasir",
+    "t": 22.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C3",
+    "teks": "penglaris",
+    "asr": "pengelaris",
+    "t": 32.24
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 34.3
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C3",
+    "teks": "dikalibrasi",
+    "asr": "kalibrasi",
+    "t": 34.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "cerita",
+    "asr": "cercita",
+    "t": 36.24
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 40.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "disertai",
+    "asr": "sertai",
+    "t": 40.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "meja",
+    "asr": "mejak",
+    "t": 42.54
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "kasir",
+    "asr": "hasir",
+    "t": 42.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "mengklaimnya",
+    "asr": "mengklimnya",
+    "t": 51.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "kisah",
+    "asr": "kisahnya",
+    "t": 52.7
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C4",
+    "teks": "nyata",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C4",
+    "teks": "terverifikasi",
+    "asr": "taterverifikasi",
+    "t": 53.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C5",
+    "teks": "wulan",
+    "asr": "ulan",
+    "t": 59.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C5",
+    "teks": "meja",
+    "asr": "mejak",
+    "t": 66.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C6",
+    "teks": "pelanggan",
+    "asr": "pelangan",
+    "t": 75.24
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 75.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C6",
+    "teks": "dihitung",
+    "asr": "hitung",
+    "t": 76.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C6",
+    "teks": "sewa",
+    "asr": "sewat",
+    "t": 77.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C6",
+    "teks": "besok",
+    "asr": "pesok",
+    "t": 85.4
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 88.04
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "dikaruniai",
+    "asr": "karun",
+    "t": 88.16
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "yai",
+    "t": 88.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "mendorong",
+    "asr": "menorong",
+    "t": 93.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C7",
+    "teks": "besarnya",
+    "asr": "besar",
+    "t": 100.18
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "nya",
+    "t": 100.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "pada",
+    "asr": "para",
+    "t": 101.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 105.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "meja",
+    "asr": "mejak",
+    "t": 114.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C8",
+    "teks": "kasir",
+    "asr": "hasir",
+    "t": 115.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 117.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "menjadi",
+    "asr": "menjadir",
+    "t": 121.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "syaratnya",
+    "asr": "sheratnya",
+    "t": 123.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "danu",
+    "asr": "dan",
+    "t": 126.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C9",
+    "teks": "sanggup",
+    "asr": "usanggup",
+    "t": 126.36
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 135.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "dikalibrasi",
+    "asr": "kalibrasi",
+    "t": 135.54
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 137.14
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "disetel",
+    "asr": "setel",
+    "t": 137.32
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "meja",
+    "asr": "mejak",
+    "t": 142.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "kasir",
+    "asr": "hasir",
+    "t": 143.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C10",
+    "teks": "syarat",
+    "asr": "sherat",
+    "t": 150.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "syarat",
+    "asr": "sherat",
+    "t": 154.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 156.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "syarat",
+    "asr": "sherat",
+    "t": 158.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C11",
+    "teks": "setuju",
+    "asr": "setujuh",
+    "t": 164.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "wulan",
+    "asr": "hulan",
+    "t": 166.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "berbisik",
+    "asr": "berbisi",
+    "t": 167.1
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 169.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "diterima",
+    "asr": "terima",
+    "t": 169.34
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 171.28
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "dicari",
+    "asr": "cari",
+    "t": 171.4
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 176.28
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C12",
+    "teks": "keluarganya",
+    "asr": "luarganya",
+    "t": 176.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C13",
+    "teks": "danu",
+    "asr": "danus",
+    "t": 186.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C14",
+    "teks": "saat",
+    "asr": "seat",
+    "t": 197.01
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C14",
+    "teks": "di",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C14",
+    "teks": "laci",
+    "asr": "dilaci",
+    "t": 198.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C14",
+    "teks": "melebihi",
+    "asr": "melebiji",
+    "t": 199.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C14",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 210.38
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C14",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "mengira",
+    "asr": "mengilat",
+    "t": 212.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "sekrup",
+    "asr": "segerup",
+    "t": 215.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C15",
+    "teks": "angka",
+    "asr": "angkano",
+    "t": 224.76
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C15",
+    "teks": "nol",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "antrean",
+    "asr": "antrehan",
+    "t": 227.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "anehnya",
+    "asr": "ananya",
+    "t": 230.68
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C16",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C16",
+    "teks": "warung",
+    "asr": "kewarung",
+    "t": 240.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "menjelang",
+    "asr": "menjalang",
+    "t": 241.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "bubuk",
+    "asr": "bubu",
+    "t": 243.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "jejak",
+    "asr": "jajak",
+    "t": 245.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "kaki",
+    "asr": "kakimungil",
+    "t": 246.06
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C17",
+    "teks": "mungil",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "jejak",
+    "asr": "jajak",
+    "t": 248.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C17",
+    "teks": "mana",
+    "asr": "manapun",
+    "t": 253.12
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C17",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "di",
+    "asr": "dila",
+    "t": 254.28
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C18",
+    "teks": "laci",
+    "asr": "ciba",
+    "t": 254.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "bawah",
+    "asr": "wah",
+    "t": 254.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "catatan",
+    "asr": "cetatan",
+    "t": 257.12
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C18",
+    "teks": "berisi",
+    "asr": "perisi",
+    "t": 259.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C19",
+    "teks": "merebut",
+    "asr": "merubut",
+    "t": 280.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "saat",
+    "asr": "sat",
+    "t": 282.92
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 286.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "dikaruniai",
+    "asr": "karunnya",
+    "t": 286.9
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "i",
+    "t": 287.4
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C20",
+    "teks": "seseorang",
+    "asr": "sesuatu",
+    "t": 291.4
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 301.8
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C20",
+    "teks": "ditipu",
+    "asr": "tipu",
+    "t": 301.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "kembalikan",
+    "asr": "kembali",
+    "t": 307.76
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "kan",
+    "t": 308.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C21",
+    "teks": "mengangguk",
+    "asr": "menganggung",
+    "t": 310.66
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C22",
+    "teks": "keesokan",
+    "asr": "kesokan",
+    "t": 320.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C22",
+    "teks": "wiryo",
+    "asr": "wiri",
+    "t": 322.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C22",
+    "teks": "wiryo",
+    "asr": "wiri",
+    "t": 329.44
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "yang",
+    "t": 329.62
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C22",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C22",
+    "teks": "mana",
+    "asr": "kemana",
+    "t": 334.3
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "pelanggan",
+    "asr": "pelangan",
+    "t": 343.62
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C23",
+    "teks": "dijadwalkan",
+    "asr": "dijadualkan",
+    "t": 350.14
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "receh",
+    "asr": "rechehe",
+    "t": 354.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 364.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C24",
+    "teks": "menyusunnya",
+    "asr": "menyesunnya",
+    "t": 364.78
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "menoleh",
+    "asr": "menolah",
+    "t": 367.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 369.12
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 375.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "menoleh",
+    "asr": "menolah",
+    "t": 375.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "timbangan",
+    "asr": "timbang",
+    "t": 380.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C25",
+    "teks": "yang",
+    "asr": "nganyang",
+    "t": 380.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C26",
+    "teks": "beban",
+    "asr": "buban",
+    "t": 392.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C27",
+    "teks": "wulan",
+    "asr": "hulan",
+    "t": 408.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C27",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 412.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "celah",
+    "asr": "celapin",
+    "t": 418.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "pintu",
+    "asr": "itu",
+    "t": 419.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "pelanggan",
+    "asr": "pelangan",
+    "t": 421.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "trotoar",
+    "asr": "troto",
+    "t": 423.78
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "war",
+    "t": 424.04
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C28",
+    "teks": "beranjak",
+    "asr": "berancak",
+    "t": 430.82
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 433.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "keempat",
+    "asr": "empat",
+    "t": 433.96
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "bernegosiasi",
+    "asr": "bernegotiasi",
+    "t": 435.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C29",
+    "teks": "meletakkan",
+    "asr": "meletakan",
+    "t": 437.52
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C30",
+    "teks": "menyentuh",
+    "asr": "menyentu",
+    "t": 455.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C30",
+    "teks": "kata",
+    "asr": "katapun",
+    "t": 459.04
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C30",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C30",
+    "teks": "timbangan",
+    "asr": "tiba",
+    "t": 460.88
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ngan",
+    "t": 461.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 466.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "berkata",
+    "asr": "berkatapalan",
+    "t": 472.14
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C31",
+    "teks": "pelan",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C31",
+    "teks": "hening",
+    "asr": "handing",
+    "t": 481.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "lengan",
+    "asr": "lenghan",
+    "t": 484.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 495.32
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C32",
+    "teks": "menolak",
+    "asr": "penolak",
+    "t": 495.8
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 502.76
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "kelima",
+    "asr": "lima",
+    "t": 502.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "antrean",
+    "asr": "anrean",
+    "t": 507.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "cangkir",
+    "asr": "jangkir",
+    "t": 509.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 509.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "sajikan",
+    "asr": "sahjikan",
+    "t": 510.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C33",
+    "teks": "seolah",
+    "asr": "soallah",
+    "t": 514.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "meja",
+    "asr": "mejak",
+    "t": 519.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "kasir",
+    "asr": "hasir",
+    "t": 519.68
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 523.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "kemejanya",
+    "asr": "mejanya",
+    "t": 523.36
+   },
+   {
+    "jenis": "beda",
+    "chunk": "C34",
+    "teks": "bawah",
+    "asr": "bohong",
+    "t": 524.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 525.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "jejak",
+    "asr": "cecak",
+    "t": 529.82
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C34",
+    "teks": "timbangan",
+    "asr": "tingpangan",
+    "t": 533.34
+   }
+  ],
+  "bagian2": [
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "jejak",
+    "asr": "jajak",
+    "t": 0.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "kaki",
+    "asr": "kakime",
+    "t": 1.54
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C35",
+    "teks": "meja",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "kasir",
+    "asr": "jakasir",
+    "t": 1.98
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 8.74
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "ditinggalkan",
+    "asr": "tinggalkan",
+    "t": 8.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "danu",
+    "asr": "dan",
+    "t": 12.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "dan",
+    "asr": "udan",
+    "t": 12.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C35",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 16.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 19.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "kayu",
+    "asr": "kaya",
+    "t": 22.64
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 25.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 28.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "seolah",
+    "asr": "soalah",
+    "t": 31.08
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C36",
+    "teks": "tahu",
+    "asr": "tau",
+    "t": 31.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 34.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "meja",
+    "asr": "mejakasir",
+    "t": 38.34
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C37",
+    "teks": "kasir",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 39.96
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "mau",
+    "t": 40.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "mewariskannya",
+    "asr": "riskannya",
+    "t": 40.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C37",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 43.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 51.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "menjelaskan",
+    "asr": "menjalaskan",
+    "t": 51.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "mengkalibrasi",
+    "asr": "mengkali",
+    "t": 53.76
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "berasi",
+    "t": 54.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "angka",
+    "asr": "angkanol",
+    "t": 55.4
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C38",
+    "teks": "nol",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "keramaian",
+    "asr": "krama",
+    "t": 58.68
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "yang",
+    "t": 59.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "tujuh",
+    "asr": "tujum",
+    "t": 59.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "malam",
+    "asr": "alam",
+    "t": 59.48
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 59.86
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C38",
+    "teks": "ditarik",
+    "asr": "tarik",
+    "t": 60.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "wiryo",
+    "asr": "wirio",
+    "t": 67.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "kolektor",
+    "asr": "collector",
+    "t": 70.46
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "tuyul",
+    "asr": "tujul",
+    "t": 71.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 72.86
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 76.86
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "dipenuhi",
+    "asr": "penuhi",
+    "t": 76.98
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C39",
+    "teks": "di",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C39",
+    "teks": "hadapannya",
+    "asr": "dihadapannya",
+    "t": 79.24
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "wulan",
+    "asr": "hulan",
+    "t": 86.16
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "pelan",
+    "asr": "kelan",
+    "t": 91.7
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 97.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C40",
+    "teks": "bernapas",
+    "asr": "bernafas",
+    "t": 98.18
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ke",
+    "t": 100.34
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C41",
+    "teks": "keenam",
+    "asr": "enam",
+    "t": 100.48
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C41",
+    "teks": "pelanggan",
+    "asr": "pelangan",
+    "t": 105.56
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "jarum",
+    "asr": "jaram",
+    "t": 114.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "condong",
+    "asr": "cendong",
+    "t": 115.2
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "jauh",
+    "asr": "jawuh",
+    "t": 116.04
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "tua",
+    "asr": "tuha",
+    "t": 122.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C42",
+    "teks": "pelanggan",
+    "asr": "pelangan",
+    "t": 127.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C43",
+    "teks": "jawabanku",
+    "asr": "jawaban",
+    "t": 138.14
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C43",
+    "teks": "tetap",
+    "asr": "kutetap",
+    "t": 138.4
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C43",
+    "teks": "per",
+    "asr": "persatu",
+    "t": 145.94
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C43",
+    "teks": "satu",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C43",
+    "teks": "pelanggan",
+    "asr": "pelangan",
+    "t": 146.78
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C43",
+    "teks": "pergi",
+    "asr": "pergitan",
+    "t": 148.24
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C43",
+    "teks": "tanpa",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C43",
+    "teks": "membayar",
+    "asr": "pemembayar",
+    "t": 148.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C44",
+    "teks": "tenggatnya",
+    "asr": "tenggartnya",
+    "t": 155.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C44",
+    "teks": "wulan",
+    "asr": "bulan",
+    "t": 161.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C44",
+    "teks": "menyala",
+    "asr": "menyalarmang",
+    "t": 168.66
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C44",
+    "teks": "remang",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "antrean",
+    "asr": "entreyan",
+    "t": 171.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "keheningan",
+    "asr": "kehaningan",
+    "t": 180.12
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "jarum",
+    "asr": "jaram",
+    "t": 181.58
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 186.94
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C45",
+    "teks": "diduduki",
+    "asr": "duduki",
+    "t": 187.26
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "danu",
+    "asr": "dan",
+    "t": 203.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "tahu",
+    "asr": "utau",
+    "t": 204.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C46",
+    "teks": "menimbang",
+    "asr": "meningbang",
+    "t": 208.68
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C47",
+    "teks": "syarat",
+    "asr": "siara",
+    "t": 214.88
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C47",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 220.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C47",
+    "teks": "penagih",
+    "asr": "penagi",
+    "t": 222.46
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C48",
+    "teks": "di",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C48",
+    "teks": "laci",
+    "asr": "dilachi",
+    "t": 229.34
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C49",
+    "teks": "di",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "samping",
+    "asr": "disamping",
+    "t": 242.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "tangannya",
+    "asr": "tengannya",
+    "t": 249.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C49",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 250.98
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "syarat",
+    "asr": "siara",
+    "t": 259.84
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "walau",
+    "asr": "walaul",
+    "t": 261.44
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C50",
+    "teks": "maupun",
+    "asr": "mau",
+    "t": 267.76
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "pun",
+    "t": 268.02
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "sekrup",
+    "asr": "secerup",
+    "t": 272.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "penyetel",
+    "asr": "penyatel",
+    "t": 273.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "jarum",
+    "asr": "jarung",
+    "t": 273.86
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "mengkalibrasi",
+    "asr": "mengkali",
+    "t": 274.66
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "berasi",
+    "t": 275.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C51",
+    "teks": "diam",
+    "asr": "diyam",
+    "t": 286.5
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C52",
+    "teks": "menyala",
+    "asr": "menyalah",
+    "t": 293.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C52",
+    "teks": "sosok",
+    "asr": "so",
+    "t": 294.8
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "so",
+    "t": 294.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C53",
+    "teks": "keramaian",
+    "asr": "keramayan",
+    "t": 318.1
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C53",
+    "teks": "dari",
+    "asr": "darah",
+    "t": 319.42
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C53",
+    "teks": "apa",
+    "asr": "apapun",
+    "t": 320.16
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C53",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C54",
+    "teks": "sambil",
+    "asr": "samil",
+    "t": 327.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C55",
+    "teks": "danu",
+    "asr": "danuh",
+    "t": 345.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C55",
+    "teks": "keramaian",
+    "asr": "keramayan",
+    "t": 346.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "kuningan",
+    "asr": "huningan",
+    "t": 370.42
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C57",
+    "teks": "di",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "gudang",
+    "asr": "digudang",
+    "t": 373.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 375.96
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C57",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C57",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "mana",
+    "asr": "kemana",
+    "t": 377.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C57",
+    "teks": "ia",
+    "asr": "iya",
+    "t": 384.0
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 392.78
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C58",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "hidupnya",
+    "asr": "hidumnya",
+    "t": 397.14
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C58",
+    "teks": "putus",
+    "asr": "putusasa",
+    "t": 401.2
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C58",
+    "teks": "asa",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "antre",
+    "asr": "antres",
+    "t": 423.72
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C60",
+    "teks": "ke",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "trotoar",
+    "asr": "ketrotowar",
+    "t": 424.78
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "kuningan",
+    "asr": "huningan",
+    "t": 429.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "jarumnya",
+    "asr": "carumnya",
+    "t": 431.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "condong",
+    "asr": "contong",
+    "t": 431.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C60",
+    "teks": "padahal",
+    "asr": "pada",
+    "t": 433.6
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "hal",
+    "t": 433.92
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "tersenyum",
+    "asr": "tersenjung",
+    "t": 439.5
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "ku",
+    "t": 442.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "kudapat",
+    "asr": "dapat",
+    "t": 443.08
+   },
+   {
+    "jenis": "sisipan",
+    "chunk": null,
+    "teks": null,
+    "asr": "di",
+    "t": 446.36
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "dikalibrasi",
+    "asr": "kalibrasi",
+    "t": 446.6
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "etalase",
+    "asr": "etala",
+    "t": 448.9
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C61",
+    "teks": "warung",
+    "asr": "sewarung",
+    "t": 449.28
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "siapa",
+    "asr": "siapapun",
+    "t": 459.0
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C62",
+    "teks": "pun",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "keramaian",
+    "asr": "keramai",
+    "t": 463.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "tujuh",
+    "asr": "tujum",
+    "t": 464.18
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "malam",
+    "asr": "alam",
+    "t": 464.58
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "terdengar",
+    "asr": "ternyeringan",
+    "t": 465.86
+   },
+   {
+    "jenis": "hilang",
+    "chunk": "C62",
+    "teks": "ringan",
+    "asr": null,
+    "t": null
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C62",
+    "teks": "menagih",
+    "asr": "menagi",
+    "t": 469.22
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C63",
+    "teks": "rezeki",
+    "asr": "rejeki",
+    "t": 471.38
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C63",
+    "teks": "ditagih",
+    "asr": "ditagi",
+    "t": 474.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "tujuh",
+    "asr": "tujum",
+    "t": 478.72
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "malam",
+    "asr": "alam",
+    "t": 479.06
+   },
+   {
+    "jenis": "mirip",
+    "chunk": "C64",
+    "teks": "kisah",
+    "asr": "kisa",
+    "t": 489.18
+   }
+  ]
+ },
+ "chunk": [
+  {
+   "label": "C2",
+   "bagian": 1,
+   "teks": "Di Malang, pada tahun dua ribu sebelas, sebuah warung kopi yang hampir tutup mendadak antre sampai ke trotoar selama tujuh malam berturut-turut, tanpa spanduk baru dan tanpa promosi apa pun.",
+   "kata": 31,
+   "src_start": 0.0,
+   "src_end": 16.58,
+   "slice_start": 0.0,
+   "episode_start": 5.0,
+   "episode_end": 21.58,
+   "insert_before": 0.0,
+   "gap_before": 5.0,
+   "hold_after": 0.0,
+   "beat": "Establishing warung kopi malam; antrean sampai trotoar."
+  },
+  {
+   "label": "C3",
+   "bagian": 1,
+   "teks": "Rahasianya bukan biji kopinya, melainkan timbangan tua di meja kasir yang jarumnya selalu lebih berat sebelah, bahkan ketika kedua piringnya kosong. Aturannya hanya satu, timbangan penglaris itu tidak boleh dikalibrasi.",
+   "kata": 30,
+   "src_start": 17.78,
+   "src_end": 35.36,
+   "slice_start": 16.58,
+   "episode_start": 22.78,
+   "episode_end": 40.36,
+   "insert_before": 0.0,
+   "gap_before": 1.2,
+   "hold_after": 0.0,
+   "beat": "Reveal timbangan tua; jarum condong sebelah; highlight objek. HOOK SELESAI."
+  },
+  {
+   "label": "C4",
+   "bagian": 1,
+   "teks": "Cerita ini tiba sebagai surat dari pemilik warung itu, disertai foto timbangan yang sama di atas meja kasir yang sudah kosong. Dalam suratnya, ia meminta nama dan tempat disamarkan, dan Nora menceritakan ulangnya tanpa mengklaimnya kisah nyata terverifikasi.",
+   "kata": 38,
+   "src_start": 36.24,
+   "src_end": 54.4,
+   "slice_start": 35.36,
+   "episode_start": 41.24,
+   "episode_end": 59.4,
+   "insert_before": 0.0,
+   "gap_before": 0.88,
+   "hold_after": 0.0,
+   "beat": "Surat + foto timbangan (bukti framing C); nama/tempat disamarkan dinyatakan eksplisit."
+  },
+  {
+   "label": "C5",
+   "bagian": 1,
+   "teks": "Pemilik warung itu kita sebut Danu, dan istrinya kita sebut Wulan. Mereka membuka warung kopi kecil dekat pasar di Malang, dengan modal pinjaman, meja kayu sederhana, dan harapan bisa hidup dari kopi yang mereka seduh sendiri.",
+   "kata": 36,
+   "src_start": 55.16,
+   "src_end": 71.18,
+   "slice_start": 54.4,
+   "episode_start": 60.16,
+   "episode_end": 76.18,
+   "insert_before": 0.0,
+   "gap_before": 0.76,
+   "hold_after": 0.0,
+   "beat": "Perkenalan Danu + Wulan di warung; lokasi utama."
+  },
+  {
+   "label": "C6",
+   "bagian": 1,
+   "teks": "Namun warung itu sepi sejak bulan pertama. Pelanggan bisa dihitung dengan jari, sewa tempat menunggak tiga bulan, dan setiap malam Danu menutup warung sambil menghitung uang yang tidak pernah cukup untuk besok.",
+   "kata": 32,
+   "src_start": 72.3,
+   "src_end": 85.82,
+   "slice_start": 71.18,
+   "episode_start": 77.3,
+   "episode_end": 90.82,
+   "insert_before": 0.0,
+   "gap_before": 1.12,
+   "hold_after": 0.0,
+   "beat": "Warung sepi; Danu menghitung uang; lampu remang."
+  },
+  {
+   "label": "C7",
+   "bagian": 1,
+   "teks": "Mereka sudah lama berharap dikaruniai anak, tetapi menunda rencana itu sampai warungnya stabil. Yang mendorong Danu menerima tawaran berbahaya bukan keserakahan besar, melainkan malu bangkrut di depan keluarga besarnya.",
+   "kata": 29,
+   "src_start": 86.42,
+   "src_end": 100.4,
+   "slice_start": 85.82,
+   "episode_start": 91.42,
+   "episode_end": 105.4,
+   "insert_before": 0.0,
+   "gap_before": 0.6,
+   "hold_after": 0.0,
+   "beat": "Motif 2 kata dinamai eksplisit sebelum eskalasi; Danu menatap warung kosong."
+  },
+  {
+   "label": "C8",
+   "bagian": 1,
+   "teks": "Pada suatu malam hujan, seorang pedagang biji kopi tua bernama Wiryo datang membawa karung kecil dan sebuah timbangan kuningan yang sudah menghitam di tepinya. Ia tidak memesan kopi. Ia hanya menatap meja kasir yang kosong.",
+   "kata": 35,
+   "src_start": 101.38,
+   "src_end": 116.3,
+   "slice_start": 100.4,
+   "episode_start": 106.38,
+   "episode_end": 121.3,
+   "insert_before": 0.0,
+   "gap_before": 0.98,
+   "hold_after": 0.0,
+   "beat": "Wiryo masuk membawa timbangan; hujan di luar; SFX hujan."
+  },
+  {
+   "label": "C9",
+   "bagian": 1,
+   "teks": "Wiryo berkata pelan, timbangan ini pernah membuat warung yang sepi menjadi ramai dalam semalam. Syaratnya ringan, katanya, asal Danu sanggup menurut selama tujuh malam dan tidak banyak bertanya sebelum waktunya.",
+   "kata": 30,
+   "src_start": 117.1,
+   "src_end": 131.34,
+   "slice_start": 116.3,
+   "episode_start": 122.1,
+   "episode_end": 136.34,
+   "insert_before": 0.0,
+   "gap_before": 0.8,
+   "hold_after": 0.0,
+   "beat": "Dialog Wiryo; timbangan diletakkan di meja kasir; highlight objek."
+  },
+  {
+   "label": "C10",
+   "bagian": 1,
+   "teks": "Aturan pertama, timbangan itu tidak boleh dikalibrasi dan tidak boleh disetel ulang ke angka nol. Aturan kedua, timbangan tidak boleh dipindahkan dari meja kasir. Aturan ketiga, pada malam ketujuh, sebelum tengah malam, Danu harus menjawab syarat terakhirnya.",
+   "kata": 37,
+   "src_start": 132.08,
+   "src_end": 151.36,
+   "slice_start": 131.34,
+   "episode_start": 137.08,
+   "episode_end": 156.36,
+   "insert_before": 0.0,
+   "gap_before": 0.74,
+   "hold_after": 0.0,
+   "beat": "Explainer aturan sebelum dilanggar; tenggat malam ketujuh disebut di awal."
+  },
+  {
+   "label": "C11",
+   "bagian": 1,
+   "teks": "Danu bertanya dengan hati-hati, syarat terakhir itu apa. Wiryo menggeleng dan menjawab, syarat itu akan disampaikan sendiri oleh pemilik timbangan yang sebenarnya, dan Danu cukup menjawab setuju atau menolak.",
+   "kata": 30,
+   "src_start": 152.12,
+   "src_end": 165.92,
+   "slice_start": 151.36,
+   "episode_start": 157.12,
+   "episode_end": 170.92,
+   "insert_before": 0.0,
+   "gap_before": 0.76,
+   "hold_after": 0.0,
+   "beat": "Dialog; Wiryo menghindar; jarum timbangan bergerak sangat pelan."
+  },
+  {
+   "label": "C12",
+   "bagian": 1,
+   "teks": "Wulan berbisik kepada suaminya, jangan diterima, warung sepi masih bisa dicari jalan lain. Tetapi Danu memikirkan tunggakan sewa dan wajah keluarganya, lalu ia mengangguk dan menerima timbangan itu malam itu juga.",
+   "kata": 31,
+   "src_start": 166.76,
+   "src_end": 181.14,
+   "slice_start": 165.92,
+   "episode_start": 171.76,
+   "episode_end": 186.14,
+   "insert_before": 0.0,
+   "gap_before": 0.84,
+   "hold_after": 0.0,
+   "beat": "Wulan ragu; Danu menerima; keputusan manusia pertama."
+  },
+  {
+   "label": "C13",
+   "bagian": 1,
+   "teks": "Malam pertama, warung yang biasanya sepi mendadak penuh sebelum Danu selesai menyalakan kompor. Pelanggan datang silih berganti, memesan kopi, duduk lama, dan pulang sambil berjanji akan kembali besok malam.",
+   "kata": 29,
+   "src_start": 182.18,
+   "src_end": 196.26,
+   "slice_start": 181.14,
+   "episode_start": 187.18,
+   "episode_end": 201.26,
+   "insert_before": 0.0,
+   "gap_before": 1.04,
+   "hold_after": 0.0,
+   "beat": "Malam pertama ramai; keramaian warung; uap kopi."
+  },
+  {
+   "label": "C14",
+   "bagian": 1,
+   "teks": "Saat warung tutup, uang di laci jauh melebihi catatan penjualan Danu. Ia menatap timbangan di meja kasir, dan jarumnya tetap condong ke sebelah, padahal kedua piring kuningan itu kosong dan tidak menyentuh apa pun.",
+   "kata": 34,
+   "src_start": 197.01,
+   "src_end": 210.8,
+   "slice_start": 196.26,
+   "episode_start": 202.01,
+   "episode_end": 215.8,
+   "insert_before": 0.0,
+   "gap_before": 0.75,
+   "hold_after": 0.0,
+   "beat": "Indra dengar awal: bunyi logam pelan; jarum condong piring kosong."
+  },
+  {
+   "label": "C15",
+   "bagian": 1,
+   "teks": "Danu sempat mengira timbangan itu rusak dan tangannya hampir memutar sekrup penyetel di bawah jarum. Ia teringat aturan pertama, lalu menarik tangannya kembali, dan pada detik itu jarumnya bergerak menjauh dari angka nol.",
+   "kata": 33,
+   "src_start": 211.96,
+   "src_end": 225.16,
+   "slice_start": 210.8,
+   "episode_start": 217.4,
+   "episode_end": 230.6,
+   "insert_before": 0.44,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Tangan Danu berhenti; jarum bergerak sendiri; HENING singkat."
+  },
+  {
+   "label": "C16",
+   "bagian": 1,
+   "teks": "Malam kedua, antrean bahkan sampai menutup jalan masuk pasar. Anehnya, tidak ada pelanggan yang mengeluh kopinya terlalu pahit atau terlalu manis, seolah semua orang datang bukan untuk rasa, melainkan karena diarahkan ke warung itu.",
+   "kata": 34,
+   "src_start": 226.26,
+   "src_end": 240.7,
+   "slice_start": 225.16,
+   "episode_start": 231.7,
+   "episode_end": 246.14,
+   "insert_before": 0.0,
+   "gap_before": 1.1,
+   "hold_after": 0.0,
+   "beat": "Malam kedua lebih ramai; antrean pasar."
+  },
+  {
+   "label": "C17",
+   "bagian": 1,
+   "teks": "Menjelang tutup, Danu melihat bubuk kopi yang tumpah di lantai membentuk jejak kaki mungil yang mengelilingi meja kasir. Jejak itu berhenti tepat di bawah timbangan, lalu tidak berlanjut ke pintu mana pun.",
+   "kata": 32,
+   "src_start": 241.56,
+   "src_end": 253.56,
+   "slice_start": 240.7,
+   "episode_start": 247.0,
+   "episode_end": 259.0,
+   "insert_before": 0.0,
+   "gap_before": 0.86,
+   "hold_after": 2.0,
+   "beat": "Bukti jejak kaki mungil di bidang lantai menuju timbangan."
+  },
+  {
+   "label": "C18",
+   "bagian": 1,
+   "teks": "Di laci bawah meja kasir, Danu menemukan buku catatan kecil yang tertinggal, berisi nama-nama warung yang semuanya sudah dicoret dengan tinta hitam. Nama warung Danu tertulis paling bawah, dan belum dicoret.",
+   "kata": 32,
+   "src_start": 254.28,
+   "src_end": 267.22,
+   "slice_start": 253.56,
+   "episode_start": 261.72,
+   "episode_end": 274.66,
+   "insert_before": 0.0,
+   "gap_before": 0.72,
+   "hold_after": 0.0,
+   "beat": "Buku catatan Wiryo; nama warung dicoret; highlight buku."
+  },
+  {
+   "label": "C19",
+   "bagian": 1,
+   "teks": "Di halaman terakhir buku itu, tulisan tangan yang sama berbunyi begini. Tumbalnya anak pertama yang belum lahir. Danu membaca kalimat itu berulang kali, sampai Wulan merebut buku itu dari tangannya.",
+   "kata": 30,
+   "src_start": 268.12,
+   "src_end": 282.24,
+   "slice_start": 267.22,
+   "episode_start": 276.26,
+   "episode_end": 290.38,
+   "insert_before": 0.7,
+   "gap_before": 1.6,
+   "hold_after": 3.0,
+   "beat": "Kalimat tumbal verbatim 1x, awal eskalasi; close-up tulisan."
+  },
+  {
+   "label": "C20",
+   "bagian": 1,
+   "teks": "Saat itu Wulan tidak sedang mengandung, dan mereka belum dikaruniai anak. Yang diincar perjanjian itu bukan seseorang yang sudah ada, melainkan masa depan yang selama ini mereka jaga dalam rencana dan doa, dan justru karena itu Danu merasa ditipu sejak awal.",
+   "kata": 41,
+   "src_start": 282.92,
+   "src_end": 303.2,
+   "slice_start": 282.24,
+   "episode_start": 294.06,
+   "episode_end": 314.34,
+   "insert_before": 0.0,
+   "gap_before": 0.68,
+   "hold_after": 0.0,
+   "beat": "Penegasan sensitivitas: tidak ada anak/bayi; harga = masa depan yang terancam tersirat."
+  },
+  {
+   "label": "C21",
+   "bagian": 1,
+   "teks": "Wulan berkata tegas, tutup warung ini sekarang, kembalikan timbangannya besok pagi. Danu mengangguk, tetapi ketika ia mencoba mengangkat timbangan itu dari meja kasir, piring kosongnya turun seperti menahan beban yang tidak terlihat.",
+   "kata": 32,
+   "src_start": 303.72,
+   "src_end": 319.56,
+   "slice_start": 303.2,
+   "episode_start": 314.86,
+   "episode_end": 330.7,
+   "insert_before": 0.0,
+   "gap_before": 0.52,
+   "hold_after": 0.0,
+   "beat": "Dialog Wulan; timbangan terasa berat; piring turun."
+  },
+  {
+   "label": "C22",
+   "bagian": 1,
+   "teks": "Keesokan harinya Danu pergi ke kios Wiryo di pasar, tetapi kios itu tertutup dan kosong. Pedagang di sebelahnya berkata, Wiryo sudah lama tidak berjualan di pasar itu, dan tidak ada yang tahu ia pindah ke mana.",
+   "kata": 36,
+   "src_start": 320.18,
+   "src_end": 334.62,
+   "slice_start": 319.56,
+   "episode_start": 331.32,
+   "episode_end": 345.76,
+   "insert_before": 0.0,
+   "gap_before": 0.62,
+   "hold_after": 0.0,
+   "beat": "Satelit pasar; kios kosong; benang Wiryo dibuka."
+  },
+  {
+   "label": "C23",
+   "bagian": 1,
+   "teks": "Malam ketiga, Danu dan Wulan sengaja membuka warung hanya setengah pintu dan tidak menyalakan lampu depan. Tetap saja pelanggan berdatangan dalam diam, duduk memenuhi bangku, dan menunggu kopi mereka seperti sudah dijadwalkan.",
+   "kata": 32,
+   "src_start": 335.5,
+   "src_end": 350.84,
+   "slice_start": 334.62,
+   "episode_start": 346.64,
+   "episode_end": 361.98,
+   "insert_before": 0.0,
+   "gap_before": 0.88,
+   "hold_after": 0.0,
+   "beat": "Warung setengah buka tetap ramai; pelanggan diam."
+  },
+  {
+   "label": "C24",
+   "bagian": 1,
+   "teks": "Di tengah keramaian itu, Danu mendengar uang receh berpindah di dalam laci yang terkunci. Ia membuka laci itu perlahan, dan uang di dalamnya tersusun rapi dalam tumpukan kecil, padahal ia tidak pernah menyusunnya seperti itu.",
+   "kata": 35,
+   "src_start": 351.44,
+   "src_end": 366.0,
+   "slice_start": 350.84,
+   "episode_start": 363.58,
+   "episode_end": 378.14,
+   "insert_before": 1.0,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Indra dengar: SFX uang receh di laci terkunci; HENING sebelum bunyi."
+  },
+  {
+   "label": "C25",
+   "bagian": 1,
+   "teks": "Ketika Danu menoleh ke kaca etalase, ia melihat bayangan sosok kecil melintas di belakang karung kopi, terlalu cepat untuk dikenali. Saat ia menoleh langsung ke karung itu, tidak ada siapa pun, hanya jarum timbangan yang berayun pelan.",
+   "kata": 37,
+   "src_start": 366.68,
+   "src_end": 381.88,
+   "slice_start": 366.0,
+   "episode_start": 379.74,
+   "episode_end": 394.94,
+   "insert_before": 0.92,
+   "gap_before": 1.6,
+   "hold_after": 2.5,
+   "beat": "PENAMPAKAN 1 kilasan/bukti ~30%; bayangan di kaca; HENING sebelum reveal."
+  },
+  {
+   "label": "C26",
+   "bagian": 1,
+   "teks": "Danu mencoba menimbang biji kopi seperti biasa, tetapi piring yang kosong turun lebih rendah daripada piring yang berisi. Dalam hati, Danu bertanya, beban apa yang sedang duduk di sebelah sana, dan kenapa warungnya harus membayar dengan masa depan.",
+   "kata": 38,
+   "src_start": 382.72,
+   "src_end": 398.22,
+   "slice_start": 381.88,
+   "episode_start": 398.28,
+   "episode_end": 413.78,
+   "insert_before": 0.0,
+   "gap_before": 0.84,
+   "hold_after": 0.0,
+   "beat": "Piring kosong lebih berat; monolog batin Danu."
+  },
+  {
+   "label": "C27",
+   "bagian": 1,
+   "teks": "Menjelang tengah malam, dari bawah meja kasir terdengar suara tipis dan tua memanggil nama Danu, hanya sekali, tetapi jelas. Wulan yang sedang mencuci gelas berhenti bergerak, karena ia mendengar panggilan itu juga.",
+   "kata": 32,
+   "src_start": 398.7,
+   "src_end": 413.86,
+   "slice_start": 398.22,
+   "episode_start": 415.38,
+   "episode_end": 430.54,
+   "insert_before": 1.12,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "Indra dipanggil; HENING sebelum panggilan; reaksi Wulan."
+  },
+  {
+   "label": "C28",
+   "bagian": 1,
+   "teks": "Mereka menutup warung lebih awal malam itu. Namun dari celah pintu, Danu melihat beberapa pelanggan masih berdiri di trotoar dalam gelap, menatap warung yang sudah tutup, tanpa bicara dan tanpa beranjak pergi.",
+   "kata": 32,
+   "src_start": 414.56,
+   "src_end": 431.7,
+   "slice_start": 413.86,
+   "episode_start": 431.24,
+   "episode_end": 448.38,
+   "insert_before": 0.0,
+   "gap_before": 0.7,
+   "hold_after": 0.0,
+   "beat": "Pelanggan berdiri diam di trotoar gelap."
+  },
+  {
+   "label": "C29",
+   "bagian": 1,
+   "teks": "Malam keempat, Danu mulai bernegosiasi. Ia meletakkan seluruh keuntungan tiga malam di piring timbangan yang ringan, lalu berkata kepada ruangan yang kosong, ambil uang ini saja, dan lepaskan warung ini dari perjanjianmu.",
+   "kata": 32,
+   "src_start": 433.36,
+   "src_end": 448.0,
+   "slice_start": 431.7,
+   "episode_start": 450.04,
+   "episode_end": 464.68,
+   "insert_before": 0.0,
+   "gap_before": 1.66,
+   "hold_after": 0.0,
+   "beat": "Negosiasi 1: tawaran uang; dialog Danu ke ruangan kosong."
+  },
+  {
+   "label": "C30",
+   "bagian": 1,
+   "teks": "Piring berisi uang itu justru terangkat semakin ringan, sedangkan piring kosong di sebelahnya turun sampai hampir menyentuh meja. Tawaran Danu ditolak tanpa satu kata pun, dan jarum timbangan condong lebih jauh dari sebelumnya.",
+   "kata": 33,
+   "src_start": 448.9,
+   "src_end": 463.12,
+   "slice_start": 448.0,
+   "episode_start": 465.58,
+   "episode_end": 479.8,
+   "insert_before": 0.0,
+   "gap_before": 0.9,
+   "hold_after": 0.0,
+   "beat": "Tawaran ditolak; piring kosong turun; aturan diperagakan live."
+  },
+  {
+   "label": "C31",
+   "bagian": 1,
+   "teks": "Danu belum menyerah. Ia menawarkan peralatan warung, meja, bangku, bahkan warung itu sendiri, sambil berkata pelan, ambil semuanya, asal syarat terakhir itu dibatalkan. Lampu warung berkedip sekali, lalu ruangan menjadi sangat hening.",
+   "kata": 32,
+   "src_start": 464.3,
+   "src_end": 482.34,
+   "slice_start": 463.12,
+   "episode_start": 481.4,
+   "episode_end": 499.44,
+   "insert_before": 0.42,
+   "gap_before": 1.6,
+   "hold_after": 2.0,
+   "beat": "Negosiasi 2: tawaran warung/peralatan; lampu kedip; HENING terdesain."
+  },
+  {
+   "label": "C32",
+   "bagian": 1,
+   "teks": "Wulan memegang lengan suaminya dan berkata, kalau memang tidak bisa ditawar dengan barang, kita jawab saja dengan penolakan. Danu menatap timbangan itu lama sekali, karena ia tahu menolak berarti warungnya kembali sepi dan utangnya tetap menunggu.",
+   "kata": 36,
+   "src_start": 483.22,
+   "src_end": 501.12,
+   "slice_start": 482.34,
+   "episode_start": 502.32,
+   "episode_end": 520.22,
+   "insert_before": 0.0,
+   "gap_before": 0.88,
+   "hold_after": 0.0,
+   "beat": "Pilihan moral mulai terbentuk; dialog Wulan."
+  },
+  {
+   "label": "C33",
+   "bagian": 1,
+   "teks": "Malam kelima, warung tetap ramai, tetapi Danu tidak lagi merasa senang melihat antrean. Setiap cangkir yang ia sajikan terasa seperti utang baru, dan setiap pelanggan yang pulang seolah membawa pergi sebagian masa depannya.",
+   "kata": 33,
+   "src_start": 502.3,
+   "src_end": 516.96,
+   "slice_start": 501.12,
+   "episode_start": 521.4,
+   "episode_end": 536.06,
+   "insert_before": 0.0,
+   "gap_before": 1.18,
+   "hold_after": 0.0,
+   "beat": "Eskalasi batin; antrean terasa mengancam."
+  },
+  {
+   "label": "C34",
+   "bagian": 1,
+   "teks": "Saat Danu menghitung uang di meja kasir, jari-jari dingin menarik ujung kemejanya dari arah bawah meja. Ia menoleh cepat, tetapi tidak ada siapa pun di sana, hanya jejak kaki mungil di lantai yang masih basah menuju timbangan.",
+   "kata": 38,
+   "src_start": 517.78,
+   "src_end": 533.82,
+   "slice_start": 516.96,
+   "episode_start": 538.26,
+   "episode_end": 554.3,
+   "insert_before": 1.38,
+   "gap_before": 2.2,
+   "hold_after": 7.0,
+   "beat": "PENAMPAKAN 2 parsial + indra disentuh; HENING + JUMPSCARE visual 1 di puncak terbangun."
+  },
+  {
+   "label": "C35",
+   "bagian": 2,
+   "teks": "Jejak itu berhenti di kaki meja kasir, dan piring kosong timbangan masih berayun sangat pelan, seperti baru saja ditinggalkan beban yang duduk di atasnya. Danu dan Wulan saling menatap, dan malam itu mereka memutuskan mencari Wiryo sampai ketemu.",
+   "kata": 38,
+   "src_start": 0.0,
+   "src_end": 17.72,
+   "slice_start": 0.0,
+   "episode_start": 561.3,
+   "episode_end": 579.02,
+   "insert_before": 0.0,
+   "gap_before": 7.0,
+   "hold_after": 0.0,
+   "beat": "Aftermath parsial; keputusan mencari Wiryo."
+  },
+  {
+   "label": "C36",
+   "bagian": 2,
+   "teks": "Mereka menemukan rumah Wiryo di kampung belakang pasar, rumah kayu kecil dengan karung kopi menumpuk di beranda. Wiryo tidak terkejut melihat mereka datang, dan ia langsung menatap tangan Danu yang kosong, seolah tahu timbangan itu tidak bisa dibawa pergi.",
+   "kata": 39,
+   "src_start": 18.72,
+   "src_end": 33.42,
+   "slice_start": 17.72,
+   "episode_start": 580.02,
+   "episode_end": 594.72,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Satelit rumah Wiryo; Wiryo menunggu."
+  },
+  {
+   "label": "C37",
+   "bagian": 2,
+   "teks": "Wiryo berkata lirih, dulu timbangan itu juga pernah duduk di meja kasir warungnya, dan ia mewariskannya kepada orang lain supaya gilirannya berhenti. Ia tidak meminta maaf, karena menurutnya, orang yang menerima timbangan selalu merasa syaratnya ringan di awal.",
+   "kata": 38,
+   "src_start": 34.44,
+   "src_end": 50.02,
+   "slice_start": 33.42,
+   "episode_start": 595.74,
+   "episode_end": 611.32,
+   "insert_before": 0.0,
+   "gap_before": 1.02,
+   "hold_after": 0.0,
+   "beat": "Penjelasan Wiryo; bukan pengakuan klimaks."
+  },
+  {
+   "label": "C38",
+   "bagian": 2,
+   "teks": "Lalu Wiryo menjelaskan jalan keluarnya. Mengkalibrasi timbangan ke angka nol berarti memutus perjanjian, tetapi semua keramaian tujuh malam akan ditarik kembali, warung akan sepi seperti semula, dan utang yang ada tetap harus dibayar dengan cara biasa.",
+   "kata": 36,
+   "src_start": 50.76,
+   "src_end": 66.56,
+   "slice_start": 50.02,
+   "episode_start": 612.06,
+   "episode_end": 627.86,
+   "insert_before": 0.0,
+   "gap_before": 0.74,
+   "hold_after": 0.0,
+   "beat": "Explainer jalan keluar: kalibrasi = memutus perjanjian."
+  },
+  {
+   "label": "C39",
+   "bagian": 2,
+   "teks": "Wiryo menambahkan satu peringatan lagi. Kolektor timbangan itu adalah tuyul, dan ia hanya menerima dua jawaban pada malam ketujuh, syarat terakhir dipenuhi, atau pemilik warung menolaknya di hadapannya. Tawaran uang dan barang tidak pernah cukup untuk menggantikannya.",
+   "kata": 37,
+   "src_start": 67.56,
+   "src_end": 83.72,
+   "slice_start": 66.56,
+   "episode_start": 628.86,
+   "episode_end": 645.02,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Kolektor tuyul dinamai; aturan negosiasi ditutup."
+  },
+  {
+   "label": "C40",
+   "bagian": 2,
+   "teks": "Dalam perjalanan pulang, Wulan berkata kepada Danu, kita tutup saja warungnya, jual peralatannya, dan bayar utang pelan-pelan. Danu mengangguk, dan untuk pertama kalinya sejak menerima timbangan itu, ia merasa bisa bernapas lagi.",
+   "kata": 33,
+   "src_start": 84.16,
+   "src_end": 99.06,
+   "slice_start": 83.72,
+   "episode_start": 645.46,
+   "episode_end": 660.36,
+   "insert_before": 0.0,
+   "gap_before": 0.44,
+   "hold_after": 0.0,
+   "beat": "Keputusan bersama; dialog Wulan."
+  },
+  {
+   "label": "C41",
+   "bagian": 2,
+   "teks": "Malam keenam, mereka mengumumkan warung akan tutup dan tidak menerima pesanan baru. Namun pelanggan tetap berdatangan dan duduk dalam diam, bahkan setelah kopi di dapur habis, seolah mereka menunggu jawaban yang belum diberikan Danu.",
+   "kata": 34,
+   "src_start": 99.94,
+   "src_end": 113.52,
+   "slice_start": 99.06,
+   "episode_start": 661.24,
+   "episode_end": 674.82,
+   "insert_before": 0.0,
+   "gap_before": 0.88,
+   "hold_after": 0.0,
+   "beat": "Malam keenam; pelanggan menunggu dalam diam."
+  },
+  {
+   "label": "C42",
+   "bagian": 2,
+   "teks": "Jarum timbangan condong semakin jauh malam itu, sampai piring kosongnya menyentuh permukaan meja kasir. Dari arah timbangan terdengar suara tipis dan tua berkata, besok malam, jawabannya. Seluruh pelanggan menoleh ke meja kasir pada saat yang bersamaan.",
+   "kata": 36,
+   "src_start": 114.4,
+   "src_end": 131.6,
+   "slice_start": 113.52,
+   "episode_start": 676.42,
+   "episode_end": 693.62,
+   "insert_before": 0.72,
+   "gap_before": 1.6,
+   "hold_after": 2.5,
+   "beat": "Suara tuyul; pelanggan menoleh bersamaan; HENING sesudahnya."
+  },
+  {
+   "label": "C43",
+   "bagian": 2,
+   "teks": "Danu menjawab dengan suara gemetar tetapi jelas, besok malam jawabanku tetap sama, aku menolak syarat terakhir itu. Ruangan menjadi hening, lalu satu per satu pelanggan berdiri dan pergi tanpa membayar, tanpa menoleh lagi.",
+   "kata": 33,
+   "src_start": 132.56,
+   "src_end": 151.64,
+   "slice_start": 131.6,
+   "episode_start": 697.08,
+   "episode_end": 716.16,
+   "insert_before": 0.0,
+   "gap_before": 0.96,
+   "hold_after": 2.0,
+   "beat": "Penolakan awal Danu; pelanggan pergi; kutipan protagonis."
+  },
+  {
+   "label": "C44",
+   "bagian": 2,
+   "teks": "Malam ketujuh tiba, dan tenggatnya jelas, jawaban harus diberikan sebelum tengah malam. Danu dan Wulan sengaja tidak membuka warung, mengunci pintu dari dalam, dan menunggu di dekat meja kasir dengan lampu yang menyala remang.",
+   "kata": 34,
+   "src_start": 153.12,
+   "src_end": 169.5,
+   "slice_start": 151.64,
+   "episode_start": 719.64,
+   "episode_end": 736.02,
+   "insert_before": 0.0,
+   "gap_before": 1.48,
+   "hold_after": 0.0,
+   "beat": "Tenggat tiba ~75%; warung dikunci; menunggu."
+  },
+  {
+   "label": "C45",
+   "bagian": 2,
+   "teks": "Tidak ada antrean malam itu, tidak ada suara cangkir, dan serangga di luar warung berhenti bersuara bersamaan. Dalam keheningan itu, jarum timbangan bergerak sangat pelan, lalu piring kosongnya turun seperti diduduki sesuatu yang baru datang.",
+   "kata": 35,
+   "src_start": 170.78,
+   "src_end": 189.36,
+   "slice_start": 169.5,
+   "episode_start": 737.62,
+   "episode_end": 756.2,
+   "insert_before": 0.32,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "HENING terdesain sebelum reveal penuh; ambience berhenti."
+  },
+  {
+   "label": "C46",
+   "bagian": 2,
+   "teks": "Lalu sosok itu terlihat penuh di atas piring timbangan, sosok kecil dan kurus dengan kaki menjuntai tidak menyentuh meja. Wajahnya tetap tersembunyi dalam bayangan lampu, tetapi Danu tahu, inilah tuyul kolektor yang selama tujuh malam menimbang masa depannya.",
+   "kata": 38,
+   "src_start": 190.32,
+   "src_end": 209.98,
+   "slice_start": 189.36,
+   "episode_start": 758.4,
+   "episode_end": 778.06,
+   "insert_before": 1.24,
+   "gap_before": 2.2,
+   "hold_after": 8.0,
+   "beat": "PENAMPAKAN 3 penuh ~72%; tahan; wajah detail tidak pernah ditampilkan."
+  },
+  {
+   "label": "C47",
+   "bagian": 2,
+   "teks": "Tuyul itu berkata dengan suara tipis dan tua, syarat terakhirnya tetap sama, dan warung ini bisa ramai bertahun-tahun. Ia hanya menunggu, seperti penagih yang yakin tagihannya akan dibayar.",
+   "kata": 29,
+   "src_start": 211.2,
+   "src_end": 225.32,
+   "slice_start": 209.98,
+   "episode_start": 787.28,
+   "episode_end": 801.4,
+   "insert_before": 0.0,
+   "gap_before": 1.22,
+   "hold_after": 0.0,
+   "beat": "Negosiasi klimaks; dialog tuyul; tahan shot."
+  },
+  {
+   "label": "C48",
+   "bagian": 2,
+   "teks": "Danu menawarkan semuanya sekali lagi, uang di laci, peralatan warung, bahkan tenaganya sendiri bertahun-tahun. Setiap tawaran membuat piring kosong turun lebih rendah, dan tuyul itu hanya menggeleng pelan.",
+   "kata": 29,
+   "src_start": 226.46,
+   "src_end": 240.88,
+   "slice_start": 225.32,
+   "episode_start": 802.54,
+   "episode_end": 816.96,
+   "insert_before": 0.0,
+   "gap_before": 1.14,
+   "hold_after": 0.0,
+   "beat": "Negosiasi terakhir: semua tawaran ditolak satu per satu."
+  },
+  {
+   "label": "C49",
+   "bagian": 2,
+   "teks": "Wulan berdiri di samping suaminya dan berkata tegas, masa depan keluarga ini bukan barang dagangan. Tangannya gemetar, tetapi ia tidak mundur selangkah pun dari meja kasir.",
+   "kata": 26,
+   "src_start": 241.74,
+   "src_end": 253.6,
+   "slice_start": 240.88,
+   "episode_start": 817.82,
+   "episode_end": 829.68,
+   "insert_before": 0.0,
+   "gap_before": 0.86,
+   "hold_after": 0.0,
+   "beat": "Dialog penolakan Wulan; dua tokoh dewasa menghadapi kolektor."
+  },
+  {
+   "label": "C50",
+   "bagian": 2,
+   "teks": "Danu menatap timbangan itu, lalu berkata dengan jelas, aku menolak syarat terakhir itu, walau warung ini tutup malam ini juga. Itu jawaban terakhirku, dan tidak akan berubah sebelum tengah malam maupun sesudahnya.",
+   "kata": 32,
+   "src_start": 254.94,
+   "src_end": 268.8,
+   "slice_start": 253.6,
+   "episode_start": 831.28,
+   "episode_end": 845.14,
+   "insert_before": 0.26,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "PILIHAN MORAL / PENOLAKAN klimaks M5; kutipan protagonis."
+  },
+  {
+   "label": "C51",
+   "bagian": 2,
+   "teks": "Dengan tangan gemetar, Danu memutar sekrup penyetel di bawah jarum dan mengkalibrasi timbangan itu perlahan sampai jarumnya berhenti tepat di angka nol. Untuk pertama kalinya dalam tujuh malam, kedua piring kuningan itu sejajar dan diam.",
+   "kata": 35,
+   "src_start": 269.64,
+   "src_end": 287.02,
+   "slice_start": 268.8,
+   "episode_start": 847.34,
+   "episode_end": 864.72,
+   "insert_before": 1.36,
+   "gap_before": 2.2,
+   "hold_after": 5.0,
+   "beat": "Danu mengkalibrasi ke nol; JUMPSCARE visual 2 + DENTUM 1x setelah penolakan."
+  },
+  {
+   "label": "C52",
+   "bagian": 2,
+   "teks": "Lampu warung padam sesaat, piring timbangan berbunyi jatuh ke meja, dan ketika lampu menyala lagi, sosok kecil itu sudah tidak ada. Yang tersisa hanya Danu dan Wulan yang berpegangan tangan di warung yang tiba-tiba terasa sangat sepi.",
+   "kata": 38,
+   "src_start": 287.96,
+   "src_end": 305.1,
+   "slice_start": 287.02,
+   "episode_start": 870.66,
+   "episode_end": 887.8,
+   "insert_before": 0.0,
+   "gap_before": 0.94,
+   "hold_after": 2.5,
+   "beat": "Aftermath; sosok hilang; black fade singkat."
+  },
+  {
+   "label": "C53",
+   "bagian": 2,
+   "teks": "Sejak malam itu, pelanggan tidak pernah kembali seperti tujuh malam sebelumnya. Warung Danu sepi lagi seperti semula, dan utang sewanya tetap harus dibayar, tanpa bantuan keramaian yang datang dari perjanjian apa pun.",
+   "kata": 32,
+   "src_start": 306.18,
+   "src_end": 320.76,
+   "slice_start": 305.1,
+   "episode_start": 891.38,
+   "episode_end": 905.96,
+   "insert_before": 0.0,
+   "gap_before": 1.08,
+   "hold_after": 0.0,
+   "beat": "Harga penolakan: keramaian ditarik; utang tetap."
+  },
+  {
+   "label": "C54",
+   "bagian": 2,
+   "teks": "Mereka menjual peralatan warung, menutup tempat itu, dan Danu bekerja di kedai milik orang lain sambil membayar utang sedikit demi sedikit. Hidup mereka berjalan pelan dan sederhana, tetapi setiap rupiah yang masuk adalah hasil kerja mereka sendiri.",
+   "kata": 37,
+   "src_start": 321.8,
+   "src_end": 338.22,
+   "slice_start": 320.76,
+   "episode_start": 907.0,
+   "episode_end": 923.42,
+   "insert_before": 0.0,
+   "gap_before": 1.04,
+   "hold_after": 0.0,
+   "beat": "Konsekuensi; hidup sederhana; benang utang ditutup."
+  },
+  {
+   "label": "C55",
+   "bagian": 2,
+   "teks": "Tetangga dan pelanggan lama bertanya kenapa warung seramai itu ditutup begitu saja. Danu hanya menjawab, keramaian yang datang terlalu cepat biasanya pergi dengan cara yang sama, dan ia tidak pernah menceritakan syarat terakhir itu kepada mereka.",
+   "kata": 36,
+   "src_start": 339.22,
+   "src_end": 354.92,
+   "slice_start": 338.22,
+   "episode_start": 924.42,
+   "episode_end": 940.12,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 0.0,
+   "beat": "Tetangga bertanya; Danu menutup cerita."
+  },
+  {
+   "label": "C56",
+   "bagian": 2,
+   "teks": "Perlahan, mereka mulai menabung lagi dari penghasilan yang kecil tetapi bersih. Rencana masa depan yang dulu mereka tunda mulai dibicarakan lagi dengan tenang, tanpa rasa takut ada tagihan yang menunggu di meja kasir.",
+   "kata": 33,
+   "src_start": 355.66,
+   "src_end": 368.88,
+   "slice_start": 354.92,
+   "episode_start": 940.86,
+   "episode_end": 954.08,
+   "insert_before": 0.0,
+   "gap_before": 0.74,
+   "hold_after": 0.0,
+   "beat": "Menabung lagi; rencana masa depan tenang."
+  },
+  {
+   "label": "C57",
+   "bagian": 2,
+   "teks": "Timbangan kuningan itu dibungkus kain dan disimpan Danu di gudang kontrakan lama, tidak diberikan kepada siapa pun dan tidak dijual ke mana pun. Ia tidak ingin ada pemilik warung lain yang menerima tawaran ringan seperti yang pernah ia terima.",
+   "kata": 39,
+   "src_start": 369.84,
+   "src_end": 384.64,
+   "slice_start": 368.88,
+   "episode_start": 955.04,
+   "episode_end": 969.84,
+   "insert_before": 0.0,
+   "gap_before": 0.96,
+   "hold_after": 0.0,
+   "beat": "Timbangan disimpan; tidak diwariskan."
+  },
+  {
+   "label": "C58",
+   "bagian": 2,
+   "teks": "Dalam suratnya, Danu menulis bahwa masa depan yang dulu terancam kini kembali menjadi urusan mereka berdua, bukan tagihan siapa pun. Ia menulis surat itu bertahun-tahun kemudian, setelah hidupnya tenang, supaya peringatannya sampai kepada orang yang sedang putus asa.",
+   "kata": 39,
+   "src_start": 385.6,
+   "src_end": 401.8,
+   "slice_start": 384.64,
+   "episode_start": 970.8,
+   "episode_end": 987.0,
+   "insert_before": 0.0,
+   "gap_before": 0.96,
+   "hold_after": 0.0,
+   "beat": "Kutipan surat; masa depan aman tersirat, tanpa menampilkan anak."
+  },
+  {
+   "label": "C59",
+   "bagian": 2,
+   "teks": "Namun ada satu hal yang membuat Danu akhirnya mengirim surat itu. Gudang kontrakan lamanya dibersihkan pemilik rumah tanpa sepengetahuan Danu, dan barang-barang yang dianggap tidak bertuan dijual begitu saja kepada tukang besi tua di pasar.",
+   "kata": 36,
+   "src_start": 402.7,
+   "src_end": 417.64,
+   "slice_start": 401.8,
+   "episode_start": 987.9,
+   "episode_end": 1002.84,
+   "insert_before": 0.0,
+   "gap_before": 0.9,
+   "hold_after": 0.0,
+   "beat": "Twist setup; benang gudang dijelaskan."
+  },
+  {
+   "label": "C60",
+   "bagian": 2,
+   "teks": "Beberapa malam kemudian, Danu melewati sebuah warung kopi baru yang mendadak antre sampai ke trotoar. Di meja kasirnya duduk timbangan kuningan tua yang sama, jarumnya condong ke sebelah, padahal kedua piringnya kosong.",
+   "kata": 32,
+   "src_start": 418.92,
+   "src_end": 435.44,
+   "slice_start": 417.64,
+   "episode_start": 1004.44,
+   "episode_end": 1020.96,
+   "insert_before": 0.32,
+   "gap_before": 1.6,
+   "hold_after": 0.0,
+   "beat": "TWIST ~90%; timbangan yang sama di warung lain."
+  },
+  {
+   "label": "C61",
+   "bagian": 2,
+   "teks": "Danu bertanya kepada pemilik barunya, dan orang itu tersenyum sambil berkata, timbangan ini baru kudapat, aturannya hanya satu, tidak boleh dikalibrasi. Di kaca etalase warung itu, bayangan sosok kecil melintas di belakang karung kopi, lalu hilang.",
+   "kata": 36,
+   "src_start": 436.12,
+   "src_end": 454.74,
+   "slice_start": 435.44,
+   "episode_start": 1022.56,
+   "episode_end": 1041.18,
+   "insert_before": 0.92,
+   "gap_before": 1.6,
+   "hold_after": 3.0,
+   "beat": "PENAMPAKAN 4 twist; bayangan di kaca; HENING."
+  },
+  {
+   "label": "C62",
+   "bagian": 2,
+   "teks": "Dalam suratnya, Danu menulis peringatan terakhir untuk siapa pun yang mendengar cerita ini. Kalau ada yang menawarkan keramaian dalam tujuh malam dengan syarat yang terdengar ringan, tanyakan dulu siapa yang akan menagih syarat terakhirnya.",
+   "kata": 34,
+   "src_start": 455.74,
+   "src_end": 470.64,
+   "slice_start": 454.74,
+   "episode_start": 1045.18,
+   "episode_end": 1060.08,
+   "insert_before": 0.0,
+   "gap_before": 1.0,
+   "hold_after": 2.0,
+   "beat": "Peringatan surat Danu; kutipan protagonis."
+  },
+  {
+   "label": "C63",
+   "bagian": 2,
+   "teks": "Rezeki yang ditimbang dengan curang akan selalu ditagih dari masa depan pemiliknya sendiri.",
+   "kata": 13,
+   "src_start": 471.38,
+   "src_end": 476.2,
+   "slice_start": 470.64,
+   "episode_start": 1062.82,
+   "episode_end": 1067.64,
+   "insert_before": 0.0,
+   "gap_before": 0.74,
+   "hold_after": 0.0,
+   "beat": "Moral 1 kalimat, verbatim 1x."
+  },
+  {
+   "label": "C64",
+   "bagian": 2,
+   "teks": "Kalau warungmu mendadak ramai selama tujuh malam dan ada benda yang tidak boleh kamu sentuh, berani tidak kamu menolak syarat terakhirnya sebelum tengah malam. Tulis ceritamu di komentar, karena ceritamu bisa menjadi kisah kita berikutnya.",
+   "kata": 35,
+   "src_start": 477.04,
+   "src_end": 490.42,
+   "slice_start": 476.2,
+   "episode_start": 1068.48,
+   "episode_end": 1081.86,
+   "insert_before": 0.0,
+   "gap_before": 0.84,
+   "hold_after": 0.0,
+   "beat": "CTA minta cerita penonton; penutup moral/CTA."
+  }
+ ],
+ "timing": {
+  "cold_open": 5.0,
+  "tail": 8.0,
+  "total_durasi": 1089.86,
+  "target_gap": {
+   "C15": 1.6,
+   "C19": 1.6,
+   "C24": 1.6,
+   "C25": 1.6,
+   "C27": 1.6,
+   "C31": 1.6,
+   "C42": 1.6,
+   "C45": 1.6,
+   "C50": 1.6,
+   "C60": 1.6,
+   "C61": 1.6,
+   "C34": 2.2,
+   "C46": 2.2,
+   "C51": 2.2
+  },
+  "hold_after": {
+   "C17": 2.0,
+   "C19": 3.0,
+   "C25": 2.5,
+   "C31": 2.0,
+   "C34": 7.0,
+   "C42": 2.5,
+   "C43": 2.0,
+   "C46": 8.0,
+   "C51": 5.0,
+   "C52": 2.5,
+   "C61": 3.0,
+   "C62": 2.0
+  }
+ }
+}
