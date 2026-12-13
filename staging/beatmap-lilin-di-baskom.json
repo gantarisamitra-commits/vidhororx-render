@@ -1,0 +1,2653 @@
+{
+ "project": "hororidtumbal-lilin-di-baskom",
+ "title": "LILIN DI BASKOM! Jangan Tidur Selama Suamimu Jadi Babi",
+ "channel": "Horor ID Tumbal (/hororidtumbal) — core /hororbromuse v1.5.1 + revisi 2026-12-11",
+ "format": "1920x1080 24fps",
+ "subtitle": "ON (semua teks PUTIH, DejaVu Sans Bold 33px, stroke hitam 2px, bottom-center, maks 2 baris)",
+ "watermark": false,
+ "version": "skenario tahap 1 (2026-12-12) — full production mode, QC internal",
+ "duration_target": "RANGE 18-23 menit (1080-1380 dtk) — target resmi gantari 2026-12-12, bukan pas 20:00",
+ "duration_estimated_s": 1250.8,
+ "wpm_measured": 115.8,
+ "words_per_sec_measured": 1.635,
+ "cold_open_s": 5.0,
+ "word_count": {
+  "total_lisan": 2027,
+  "chunks": 78
+ },
+ "distribusi_kata": {
+  "Nora": 1193,
+  "Sari": 575,
+  "Bambang": 229,
+  "Laras dewasa": 30
+ },
+ "kalimat_tumbal": "Suami Sari menjanjikan anak yang paling ia sayangi sebagai tumbal agar bisa berubah jadi babi ngepet dan mencuri uang tetangga.",
+ "motif": "rezeki curian (dinamai eksplisit tepat 1x, C9)",
+ "pertanyaan_utama": "Apa yang terjadi kalau penjaga lilin sengaja membiarkan apinya padam?",
+ "deadline": "Nyala lilin + fajar, berulang tiap malam, dalam hitungan tujuh malam; malam ketujuh sebelum fajar tumbal ditagih",
+ "casting": {
+  "Nora": "nina dramatic slow (bisik nina whispering slow gain -2 dB di kalimat tumbal C9)",
+  "Sari": "sofia (sad slow kutipan surat; calm slow dialog; frightened slow monolog takut)",
+  "Bambang": "sam serious slow (pengakuan native slow, tanpa time-stretch)",
+  "Laras dewasa": "maya calm slow (1 baris, C72)",
+  "Laras kecil": "TIDAK bersuara, tidak ditampilkan dalam bahaya"
+ },
+ "bed": {
+  "musik_latar": "63-latar-misteri-gaib.mp3 (loop, gantari) + 03-angin-malam tipis",
+  "serangga": "38-serangga-malam 0,26 malam luar; sangat pelan di dalam ruangan; DIPOTONG sebelum glimpse/pengakuan/klimaks/twist"
+ },
+ "sfx_baru_wajib_cc0": [
+  "kentongan",
+  "gesekan dinding"
+ ],
+ "dentum": "TEPAT 1x, C63 setelah api padam sendiri (setelah klimaks)",
+ "benang_penjelasan": {
+  "B1-pertanyaan": "Pertanyaan utama: apa yang terjadi kalau penjaga lilin sengaja membiarkan apinya padam? (dibuka C0, ditutup C63)",
+  "B2-aturan-lilin": "Aturan lilin: nyalakan jam 23:00, jaga sampai fajar, jangan tidur (C1, dinyatakan C6, diperagakan C10-C15)",
+  "B3-tujuh-malam": "Tujuh malam perjanjian, malam ketujuh tumbal ditagih sebelum fajar (C1, ditutup C50)",
+  "B4-surat-kain": "Surat + kain hitam di amplop (C2, ditutup C67: selembar lipatan kain yang sama)",
+  "B5-keluarga": "Keluarga Sari-Bambang-Laras, kampung dekat Gunung Kawi 2018 (C3, ditutup C69)",
+  "B6-utang": "Utang + dapur kosong, alasan Sari ikut (C4, ditutup C68 uang dikembalikan)",
+  "B7-kain-kuncen": "Kain hitam dari kuncen Gunung Kawi (C5, ditutup C32)",
+  "B8-api-bergoyang": "Api tegak=aman, bergoyang=padamkan cepat (C7, terbukti C21-C22 + C40-C44, ditutup C63)",
+  "B9-syarat": "Syarat disembunyikan dari Sari (C8, dibuka ke penonton C9)",
+  "B10-tumbal-laras": "Tumbal = anak paling disayangi = Laras (kalimat tumbal C9, diakui C48-C50)",
+  "B11-gesekan": "Suara gesekan dinding rumah seberang (C13, ditutup C15 kain penuh + C25 bayangan)",
+  "B12-uang-pas": "Uang pas sejumlah utang (C17, ditutup C19 sama dengan uang tetangga hilang)",
+  "B13-tetangga-hilang": "Tetangga kehilangan uang, pintu terkunci (C18, ditutup C66 kain terkubur)",
+  "B14-warga-berjaga": "Warga berjaga bergiliran + kentongan (C23, naik tahap C39)",
+  "B15-padam-sendiri": "Api padam sendiri sebelum pulang = tidak pernah pulang (C33-C34, ditutup C63)",
+  "B16-luka-punggung": "Luka punggung babi (C43, ditutup C45 luka sama di punggung Bambang)",
+  "B17-nyawa-ganti": "Janji tak dipenuhi = nyawa pelaku gantinya (C52, ditutup C65 Bambang tidak pulang)"
+ },
+ "keputusan": {
+  "tujuh_malam": "Perjanjian diberi hitungan TUJUH malam (angka hook + countdown) di dalam deadline lilin+fajar tiap malam; malam ketujuh sebelum fajar tumbal ditagih. Brief menetapkan deadline lilin+fajar berulang; hitungan malam membuat eskalasi terukur tanpa menambah deadline kedua.",
+  "bambang_sam": "Bambang = sam serious slow. Alasan: jon adalah suara protagonis/narasumber laki-laki di config ID (evidence voice) dan Sari adalah narasumber episode ini (sofia); sam memberi warna pelaku yang lebih berat dan beda jelas dari sofia. Pisah F0 >=20 Hz dari suara dialog berdampingan = tugas tahap audio (ukur + pitch bila perlu).",
+  "kain_amplop": "Kain hitam di amplop (C2) = selembar lipatan dari kain ritual yang sama, diambil Sari sebelum warga menguburnya (C67). Menutup benang tanpa kain kedua yang tidak dijelaskan.",
+  "twist_posisi": "Kain hitam di selokan (C65) diposisikan sebagai HARGA/konsekuensi (~83%), twist proper = lilin menyala tegak tanpa siapa-siapa (C75) di 60 dtk terakhir, sesuai tangga v1.5.1 twist ~90%.",
+  "moral_suara": "Moral 1 kalimat diucapkan Sari sebagai baris terakhir suratnya (C76), bukan Nora — harga cerita ini milik Sari; CTA tetap Nora.",
+  "laras_dewasa": "Laras dewasa bersuara tepat 1 baris (C72, maya calm slow); Laras kecil tidak bersuara dan tidak ditampilkan dalam bahaya (hanya disebut tidur di kamar belakang).",
+  "uji_padam": "Sari menguji aturan dengan memadamkan api saat tegak (C35-C37): membuktikan jalan keluar mudah tidak ada (perjanjian tidak batal) dan membuat pilihan klimaks (membiarkan padam sendiri) terbaca sebagai satu-satunya jalan.",
+  "bakar_kain": "Sari mencoba membakar kain hitam dan gagal (C54): menutup jalan pintas kedua secara live, bukan ceramah.",
+  "sfx_baru": "SFX belum ada di library dan WAJIB download CC0 di tahap audio (aturan no-skip): kentongan, gesekan dinding. File lain memakai library 53 file yang ada."
+ },
+ "chunks": [
+  {
+   "id": "C0",
+   "speaker": "— (visual saja)",
+   "voice": "visual saja",
+   "text": "",
+   "words": 0,
+   "t_start": 0.0,
+   "t_end": 5.0,
+   "dur_s": 5.0,
+   "pos_pct": 0.0,
+   "lokasi": "Ruang tengah rumah Sari (malam)",
+   "visual": "Close-up baskom air di lantai ruang tengah gelap: lilin menyala, api bergoyang HEBAT, tangan perempuan gemetar berhenti di atas api, lalu layar gelap (black fade)",
+   "shot": "close-up baskom / STATIS (animasi api + tangan saja)",
+   "pose": "Tangan Sari gemetar di atas api (hanya tangan, wajah tidak ditampilkan)",
+   "highlight": "lilin di baskom air",
+   "objek": [
+    "baskom air",
+    "lilin",
+    "tangan"
+   ],
+   "sfx": [
+    "50-api-lilin pelan",
+    "38-serangga-malam DIPOTONG total (hening)",
+    "tanpa dentum, tanpa flash"
+   ],
+   "flag": "cold-open",
+   "jam": "",
+   "benang_dibuka": [
+    "B1-pertanyaan"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Baskom + lilin di posisi kanonik lantai ruang tengah sejak frame pertama; momen ini adalah klimaks C56-C58 yang ditampilkan dulu",
+   "subs": null,
+   "extra_s": 5.0
+  },
+  {
+   "id": "C1",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Selama lilin itu menyala tegak, suaminya sedang menggesek dinding rumah tetangga, dan uang tetangga itu berpindah ke kain hitamnya. Tujuh malam berturut-turut, dari jam sebelas sampai sebelum fajar, Sari tidak boleh tidur.",
+   "words": 32,
+   "t_start": 5.0,
+   "t_end": 24.57,
+   "dur_s": 19.57,
+   "pos_pct": 0.4,
+   "lokasi": "Ruang tengah rumah Sari (malam)",
+   "visual": "Medium ruang tengah: Sari duduk bersila di depan baskom, api tegak; cut jam 23:00 saat 'jam sebelas'",
+   "shot": "medium ruang tengah -> cut jam / STATIS",
+   "pose": "Sari duduk-bersila-menatap-api (tremble sangat pelan)",
+   "highlight": "lilin di baskom air + jam",
+   "objek": [
+    "lilin di baskom air",
+    "kain hitam (disebut, belum tampil)",
+    "jam dinding"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "50-api-lilin pelan"
+   ],
+   "flag": "hook",
+   "jam": "23:00",
+   "benang_dibuka": [
+    "B2-aturan-lilin",
+    "B3-tujuh-malam"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Hook larangan+angka selesai di chunk ini (<60 dtk bersama C0); api tegak = suami aman",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C2",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Cerita ini datang sebagai surat. Surat seorang ibu, untuk anak perempuannya yang sudah dewasa. Di dalam amplopnya, ada selembar kain hitam yang dilipat rapi. Nama dan tempat sudah disamarkan.",
+   "words": 29,
+   "t_start": 24.57,
+   "t_end": 42.31,
+   "dur_s": 17.74,
+   "pos_pct": 2.0,
+   "lokasi": "Meja (framing surat, masa kini)",
+   "visual": "Close-up amplop cokelat + surat tulisan tangan; kain hitam terlipat di samping amplop",
+   "shot": "close-up surat / STATIS",
+   "pose": "— (Nora off-screen)",
+   "highlight": "surat + kain hitam",
+   "objek": [
+    "amplop",
+    "surat",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "22-kertas-dibalik (potong SATU bunyi)",
+    "58-kain-berdesir pelan"
+   ],
+   "flag": "framing-C",
+   "jam": "",
+   "benang_dibuka": [
+    "B4-surat-kain"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Kain hitam yang sama dengan kain ritual; amplop cokelat konsisten sampai C66/C68",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C3",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Kampung itu dekat Gunung Kawi, Malang, tahun dua ribu delapan belas. Sari tinggal di rumah kecil bersama suaminya, Bambang, dan anak mereka, Laras, yang baru berumur enam tahun.",
+   "words": 28,
+   "t_start": 42.31,
+   "t_end": 59.43,
+   "dur_s": 17.13,
+   "pos_pct": 3.4,
+   "lokasi": "Kampung dekat Gunung Kawi (malam)",
+   "visual": "Wide kampung malam di kaki gunung -> medium rumah kecil Sari, satu jendela menyala",
+   "shot": "wide kampung -> medium rumah / STATIS (cut)",
+   "pose": "— (Nora off-screen); siluet gunung di latar",
+   "highlight": "rumah Sari + Gunung Kawi",
+   "objek": [
+    "Gunung Kawi",
+    "rumah Sari",
+    "jendela menyala"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "03-angin-malam 0,20"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B5-keluarga"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Laras kecil TIDAK ditampilkan dalam bahaya dan tidak bersuara sepanjang episode (aturan anak)",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C4",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Laras, kalau surat ini sampai ke tanganmu, berarti Ibu sudah tidak bisa menjelaskan sendiri. Dulu dapur kita kosong berhari-hari. Beras tinggal segenggam, dan utang Bapakmu ditagih hampir tiap sore, kadang sampai malam, di depan pintu rumah kita.",
+   "words": 37,
+   "t_start": 59.43,
+   "t_end": 82.06,
+   "dur_s": 22.63,
+   "pos_pct": 4.8,
+   "lokasi": "Dapur rumah Sari (sore)",
+   "visual": "Medium dapur kosong: Sari menatap wadah beras hampir kosong; surat tampil selintas di awal chunk",
+   "shot": "close-up surat -> medium dapur / STATIS (cut)",
+   "pose": "Sari menunduk-di-dapur (tangan memegang wadah beras)",
+   "highlight": "wadah beras + surat",
+   "objek": [
+    "surat",
+    "wadah beras",
+    "dapur kosong"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "36-tetesan-air pelan (dapur)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B6-utang"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Alasan Sari ikut komplotan: utang + dapur kosong, bukan keserakahan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C5",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Bambang sudah mencoba semuanya. Kerja serabutan, pinjam ke saudara, jual motor satu-satunya. Semuanya habis. Lalu suatu sore, dia pulang dari arah Gunung Kawi membawa kain hitam.",
+   "words": 26,
+   "t_start": 82.06,
+   "t_end": 97.97,
+   "dur_s": 15.9,
+   "pos_pct": 6.6,
+   "lokasi": "Pintu rumah Sari (sore)",
+   "visual": "Medium pintu rumah sore: Bambang masuk membawa kain hitam terlipat; halaman kosong tanpa motor",
+   "shot": "medium pintu / STATIS",
+   "pose": "Bambang masuk-membawa-kain (kiri, hadap kanan); Sari berdiri-menunggu (kanan, hadap kiri)",
+   "highlight": "kain hitam",
+   "objek": [
+    "kain hitam",
+    "pintu",
+    "halaman kosong"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "24-derit-pintu (potong SATU bunyi)",
+    "39-langkah-pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B7-kain-kuncen"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Kain hitam pertama tampil; asal dari kuncen Gunung Kawi baru diakui C29",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C6",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Sari, dengarkan aku. Mulai malam ini, jam sebelas, nyalakan lilin di baskom air itu. Jaga apinya. Jangan tidur sampai aku pulang sebelum fajar.",
+   "words": 23,
+   "t_start": 97.97,
+   "t_end": 112.03,
+   "dur_s": 14.07,
+   "pos_pct": 7.8,
+   "lokasi": "Ruang tengah rumah Sari (malam)",
+   "visual": "Two-shot ruang tengah: Bambang menunjuk baskom di lantai; cut jam 23:00 saat 'jam sebelas'",
+   "shot": "two-shot -> cut jam / STATIS",
+   "pose": "Bambang menjelaskan-menunjuk-baskom (kiri, hadap kanan); Sari mendengarkan-cemas (kanan, hadap kiri)",
+   "highlight": "baskom air + jam",
+   "objek": [
+    "baskom air",
+    "lilin (belum menyala)",
+    "jam dinding"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "23:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B2-aturan-lilin"
+   ],
+   "kontinuitas": "Posisi dialog ditetapkan: Bambang kiri, Sari kanan, saling berhadapan (180 derajat dijaga)",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C7",
+   "speaker": "Sari",
+   "voice": "sofia calm slow",
+   "text": "Lilin untuk apa, Mas? Kamu mau ke mana tengah malam begini? Jangan banyak tanya dulu. Kalau apinya tegak, aku aman. Kalau apinya bergoyang, padamkan. Cepat.",
+   "words": 25,
+   "t_start": 112.03,
+   "t_end": 127.32,
+   "dur_s": 15.29,
+   "pos_pct": 9.0,
+   "lokasi": "Ruang tengah rumah Sari (malam)",
+   "visual": "Close-up Sari bertanya -> close-up Bambang menjawab; baskom di antara mereka di lantai",
+   "shot": "close-up Sari -> close-up Bambang / STATIS (cut)",
+   "pose": "Sari bertanya-cemas (kanan, hadap kiri); Bambang serius-menghindar (kiri, hadap kanan)",
+   "highlight": "lilin di baskom air",
+   "objek": [
+    "lilin di baskom air"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B8-api-bergoyang"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Aturan inti dinyatakan dialog: tegak=aman, bergoyang=padamkan",
+   "subs": [
+    [
+     "Sari",
+     "sofia calm slow",
+     "Lilin untuk apa, Mas? Kamu mau ke mana tengah malam begini?",
+     0
+    ],
+    [
+     "Bambang",
+     "sam serious slow",
+     "Jangan banyak tanya dulu. Kalau apinya tegak, aku aman. Kalau apinya bergoyang, padamkan. Cepat.",
+     0
+    ]
+   ],
+   "extra_s": 0.0
+  },
+  {
+   "id": "C8",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Bambang tidak bilang dia pergi ke mana. Dia juga tidak bilang apa syaratnya. Yang Sari tahu, dapur mereka kosong, dan suaminya baru saja memberi jalan keluar.",
+   "words": 26,
+   "t_start": 127.32,
+   "t_end": 143.23,
+   "dur_s": 15.9,
+   "pos_pct": 10.2,
+   "lokasi": "Ruang tengah rumah Sari (malam)",
+   "visual": "Medium ruang tengah: Sari menatap baskom kosong; Bambang pergi ke kamar belakang",
+   "shot": "medium ruang tengah / STATIS",
+   "pose": "Sari menatap-baskom-ragu; Bambang berjalan-pergi (punggung, menjauh ke pintu kamar)",
+   "highlight": "baskom air",
+   "objek": [
+    "baskom air",
+    "pintu kamar"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "39-langkah-pelan menjauh"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B9-syarat"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Syarat sengaja disembunyikan dari Sari; penonton diberi tahu di C9",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C9",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Motifnya dua kata: rezeki curian. Dan harganya begini. Suami Sari menjanjikan anak yang paling ia sayangi sebagai tumbal agar bisa berubah jadi babi ngepet dan mencuri uang tetangga.",
+   "words": 28,
+   "t_start": 143.23,
+   "t_end": 160.35,
+   "dur_s": 17.13,
+   "pos_pct": 11.5,
+   "lokasi": "Ruang tengah rumah Sari (malam)",
+   "visual": "Close-up baskom + lilin belum menyala; cahaya meredup pelan saat kalimat tumbal (tanpa flash)",
+   "shot": "close-up baskom / STATIS",
+   "pose": "— (Nora off-screen)",
+   "highlight": "lilin di baskom air",
+   "objek": [
+    "lilin di baskom air"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam DIPOTONG 1-2 dtk sebelum kalimat tumbal"
+   ],
+   "flag": "kalimat-tumbal",
+   "jam": "",
+   "benang_dibuka": [
+    "B10-tumbal-laras"
+   ],
+   "benang_ditutup": [
+    "B9-syarat"
+   ],
+   "kontinuitas": "Motif 'rezeki curian' dinamai eksplisit TEPAT 1x di seluruh teks; kalimat tumbal verbatim lock",
+   "subs": [
+    [
+     "Nora",
+     "nina dramatic slow",
+     "Motifnya dua kata: rezeki curian. Dan harganya begini.",
+     0
+    ],
+    [
+     "Nora [bisik]",
+     "nina whispering slow",
+     "Suami Sari menjanjikan anak yang paling ia sayangi sebagai tumbal agar bisa berubah jadi babi ngepet dan mencuri uang tetangga.",
+     -2
+    ]
+   ],
+   "extra_s": 0.0
+  },
+  {
+   "id": "C10",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam pertama, jam sebelas tepat, Sari menyalakan lilin itu. Lilin kecil, berdiri di tengah baskom berisi air, di lantai ruang tengah. Bambang sudah tidak ada di kamar.",
+   "words": 27,
+   "t_start": 160.35,
+   "t_end": 176.87,
+   "dur_s": 16.51,
+   "pos_pct": 12.8,
+   "lokasi": "Ruang tengah rumah Sari (malam pertama)",
+   "visual": "Close-up tangan menyalakan lilin di baskom; cut jam 23:00; pintu kamar kosong selintas",
+   "shot": "close-up baskom -> cut jam / STATIS",
+   "pose": "Sari menyalakan-lilin (tangan + badan condong); kamar kosong di latar",
+   "highlight": "lilin di baskom air + jam",
+   "objek": [
+    "lilin di baskom air",
+    "jam dinding",
+    "pintu kamar"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "50-api-lilin",
+    "53-air-bergerak sangat pelan"
+   ],
+   "flag": "",
+   "jam": "23:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Ritual diperagakan live pertama kali; Bambang sudah berubah/pergi sebelum lilin menyala",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C11",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia calm slow",
+   "text": "Api ini tegak. Berarti dia aman, kata Mas Bambang. Tapi aman dari apa? Dan kenapa aku yang harus menjaganya, seperti menjaga nyawa orang?",
+   "words": 23,
+   "t_start": 176.87,
+   "t_end": 190.93,
+   "dur_s": 14.07,
+   "pos_pct": 14.1,
+   "lokasi": "Ruang tengah rumah Sari (malam pertama)",
+   "visual": "Close-up wajah Sari kena cahaya api; api tegak di foreground bawah",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari menatap-api-bertanya-dalam-hati (tremble pelan, bicara bergerak)",
+   "highlight": "api lilin",
+   "objek": [
+    "api lilin",
+    "baskom air"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "50-api-lilin pelan",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Monolog karakter diutamakan atas narator untuk pertanyaan Sari",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C12",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Rumah itu sunyi sekali. Laras tidur di kamar belakang. Sari duduk bersila di depan baskom, menatap api, mendengar serangga malam dari luar jendela, dan sesekali suara kentongan jauh dari pos ronda.",
+   "words": 31,
+   "t_start": 190.93,
+   "t_end": 209.89,
+   "dur_s": 18.96,
+   "pos_pct": 15.3,
+   "lokasi": "Ruang tengah rumah Sari (malam pertama)",
+   "visual": "Wide ruang tengah sunyi: Sari bersila, pintu kamar belakang tertutup, jendela gelap",
+   "shot": "wide ruang tengah / STATIS",
+   "pose": "Sari duduk-bersila-menatap-api",
+   "highlight": "baskom air + pintu kamar belakang",
+   "objek": [
+    "baskom air",
+    "pintu kamar belakang",
+    "jendela"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "03-angin-malam tipis"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Laras hanya disebut tidur di kamar belakang; tidak ditampilkan, tidak bersuara",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C13",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Lewat tengah malam, dari rumah seberang terdengar suara gesekan pelan di dinding. Sekali. Lalu berhenti. Api lilin Sari tetap tegak, tidak bergoyang sedikit pun.",
+   "words": 24,
+   "t_start": 209.89,
+   "t_end": 224.57,
+   "dur_s": 14.68,
+   "pos_pct": 16.8,
+   "lokasi": "Ruang tengah rumah Sari (malam pertama)",
+   "visual": "Medium Sari menoleh ke jendela; cut jam 00:10 saat 'lewat tengah malam'; dinding rumah seberang gelap di luar; api tetap tegak",
+   "shot": "medium Sari -> jendela / STATIS (cut)",
+   "pose": "Sari menoleh-kaget-ke-jendela",
+   "highlight": "jendela + api lilin",
+   "objek": [
+    "jendela",
+    "dinding rumah seberang",
+    "api lilin"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "GESERAN-DINDING (file baru CC0 wajib download tahap audio; sementara 46-benda-diseret-kayu pelan)",
+    "38-serangga-malam meredup"
+   ],
+   "flag": "",
+   "jam": "00:10",
+   "benang_dibuka": [
+    "B11-gesekan"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Ketakutan pertama = SUARA (gesekan), belum visual; api tegak membuktikan aturan bekerja",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C14",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia frightened slow",
+   "text": "Itu suara apa? Dinding rumah siapa yang digesek tengah malam begini? Kenapa bulu kudukku berdiri, padahal apinya baik-baik saja?",
+   "words": 19,
+   "t_start": 224.57,
+   "t_end": 236.19,
+   "dur_s": 11.62,
+   "pos_pct": 18.0,
+   "lokasi": "Ruang tengah rumah Sari (malam pertama)",
+   "visual": "Close-up Sari membeku menatap jendela; api tegak tidak berubah",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari membeku-menatap-jendela (tremble)",
+   "highlight": "jendela",
+   "objek": [
+    "jendela",
+    "api lilin"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "13-detak-jantung pelan masuk"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Reaksi sensorik naik: dengar -> bulu kuduk; belum melihat apa-apa",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C15",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Menjelang fajar, pintu belakang berderit. Bambang masuk, bajunya basah oleh embun, dan di tangannya kain hitam itu menggembung, berat, penuh uang kertas.",
+   "words": 22,
+   "t_start": 236.19,
+   "t_end": 249.65,
+   "dur_s": 13.46,
+   "pos_pct": 18.9,
+   "lokasi": "Pintu belakang rumah Sari (menjelang fajar)",
+   "visual": "Medium pintu belakang: Bambang masuk membawa kain hitam menggembung; cahaya fajar tipis",
+   "shot": "medium pintu belakang / STATIS",
+   "pose": "Bambang masuk-membawa-kain-penuh (lelah); Sari berdiri-menoleh",
+   "highlight": "kain hitam + pintu belakang",
+   "objek": [
+    "pintu belakang",
+    "kain hitam",
+    "uang kertas (di dalam kain)"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "24-derit-pintu (potong SATU bunyi)",
+    "58-kain-berdesir"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B11-gesekan"
+   ],
+   "kontinuitas": "Deadline fajar terbukti: pulang sebelum fajar = selamat; kain penuh uang",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C16",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Lihat, Sari. Kita tidak akan kelaparan lagi. Besok bayar utang yang paling mendesak dulu. Sisanya simpan, jangan diceritakan ke siapa pun.",
+   "words": 21,
+   "t_start": 249.65,
+   "t_end": 262.49,
+   "dur_s": 12.84,
+   "pos_pct": 20.0,
+   "lokasi": "Ruang tengah rumah Sari (fajar)",
+   "visual": "Two-shot ruang tengah fajar: Bambang menyerahkan kain hitam; Sari menerima ragu",
+   "shot": "two-shot / STATIS",
+   "pose": "Bambang menyerahkan-kain (kiri, hadap kanan); Sari menerima-ragu (kanan, hadap kiri)",
+   "highlight": "kain hitam",
+   "objek": [
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "58-kain-berdesir"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Kain hitam berpindah tangan; kerahasiaan ditekankan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C17",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Malam itu aku menghitung uangnya tiga kali. Jumlahnya pas untuk utang kami. Terlalu pas, Laras. Seperti ada yang tahu persis berapa yang kami butuhkan.",
+   "words": 24,
+   "t_start": 262.49,
+   "t_end": 277.17,
+   "dur_s": 14.68,
+   "pos_pct": 21.0,
+   "lokasi": "Ruang tengah rumah Sari (fajar)",
+   "visual": "Close-up tangan Sari menghitung uang kertas di lantai; kain hitam terbuka di samping",
+   "shot": "close-up uang / STATIS",
+   "pose": "Sari menghitung-uang (tangan bergerak, wajah cemas di latar)",
+   "highlight": "uang kertas + kain hitam",
+   "objek": [
+    "uang kertas",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "58-kain-berdesir pelan (uang kertas)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B12-uang-pas"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Angka 'tiga kali' = hitungan Sari, bukan aturan baru",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C18",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Pagi harinya, tetangga seberang rumah ribut. Uang simpanan di lemarinya hilang semalam, padahal pintu dan jendelanya terkunci rapat dari dalam, dan tidak ada bekas congkelan di mana pun.",
+   "words": 28,
+   "t_start": 277.17,
+   "t_end": 294.3,
+   "dur_s": 17.13,
+   "pos_pct": 22.2,
+   "lokasi": "Halaman / rumah seberang (pagi)",
+   "visual": "Wide halaman pagi: rumah seberang, warga berkumpul tanpa nama di depan pintu; insert lemari terbuka kosong di dalam rumah seberang; Sari mengintip dari jendela",
+   "shot": "wide halaman -> jendela Sari / STATIS (cut)",
+   "pose": "Figuran warga berkumpul (beda baju/rambut, gerak pelan beda fase); Sari mengintip-cemas",
+   "highlight": "rumah seberang + lemari (disebut)",
+   "objek": [
+    "rumah seberang",
+    "pintu terkunci",
+    "jendela"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "34-keramaian-resto SANGAT pelan sebagai kerumunan jauh (atau file kerumunan kampung baru CC0 tahap audio)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B13-tetangga-hilang"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Tetangga tanpa nama (maks 3 bernama dijaga); pintu terkunci = uang berpindah tanpa pencuri masuk",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C19",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Sari mendengar ribut itu dari dapur. Tangannya berhenti mengaduk nasi. Jumlah uang yang hilang itu, sama persis dengan uang yang dia hitung semalam.",
+   "words": 23,
+   "t_start": 294.3,
+   "t_end": 308.36,
+   "dur_s": 14.07,
+   "pos_pct": 23.5,
+   "lokasi": "Dapur rumah Sari (pagi)",
+   "visual": "Medium dapur pagi: Sari berhenti mengaduk nasi, menatap ke arah jendela",
+   "shot": "medium dapur / STATIS",
+   "pose": "Sari berhenti-mengaduk-menoleh (sendok berhenti di udara)",
+   "highlight": "panci nasi + jendela",
+   "objek": [
+    "panci nasi",
+    "jendela"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "kerumunan jauh meredup"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B12-uang-pas"
+   ],
+   "kontinuitas": "Kecurigaan Sari berdasar bukti angka yang sama, bukan firasat kosong",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C20",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia frightened slow",
+   "text": "Tidak mungkin. Mas Bambang tidak mungkin mencuri dari tetangga sendiri. Tapi uang itu datang dari mana? Dan kenapa harus ada lilin yang kujaga semalaman?",
+   "words": 24,
+   "t_start": 308.36,
+   "t_end": 323.04,
+   "dur_s": 14.68,
+   "pos_pct": 24.7,
+   "lokasi": "Dapur rumah Sari (pagi)",
+   "visual": "Close-up Sari di dapur, wajah pucat kena cahaya pagi",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari pucat-bertanya-dalam-hati (tremble pelan)",
+   "highlight": "— (wajah Sari)",
+   "objek": [
+    "panci nasi (latar)"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari aktif menyangkal lalu mempertanyakan; belum tahu tumbal",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C21",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam kedua, api itu bergoyang kecil untuk pertama kalinya. Hanya sebentar, seperti ditiup napas. Sari langsung duduk tegak, tangannya melayang di atas api, siap memadamkan.",
+   "words": 25,
+   "t_start": 323.04,
+   "t_end": 338.33,
+   "dur_s": 15.29,
+   "pos_pct": 25.8,
+   "lokasi": "Ruang tengah rumah Sari (malam kedua)",
+   "visual": "Close-up api bergoyang kecil; tangan Sari melayang di atas api (gema cold open, versi kecil)",
+   "shot": "close-up baskom / STATIS",
+   "pose": "Tangan Sari melayang-siap-memadamkan; Sari duduk-tegak-tegang",
+   "highlight": "api lilin + tangan",
+   "objek": [
+    "lilin di baskom air",
+    "tangan"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "50-api-lilin",
+    "13-detak-jantung pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Eskalasi sensorik: goyang kecil dulu sebelum goyang hebat C37; tangan di atas api = motif visual berulang",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C22",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Tapi api itu tegak lagi. Dan sebelum fajar, Bambang pulang lebih cepat dari biasanya, napasnya memburu, kain hitamnya hanya terisi separuh. Malam itu, ada yang hampir menangkapnya.",
+   "words": 27,
+   "t_start": 338.33,
+   "t_end": 354.85,
+   "dur_s": 16.51,
+   "pos_pct": 27.1,
+   "lokasi": "Pintu belakang rumah Sari (malam kedua)",
+   "visual": "Medium pintu belakang: Bambang masuk tergesa, kain hitam separuh; Sari berdiri",
+   "shot": "medium pintu belakang / STATIS",
+   "pose": "Bambang masuk-tergesa-napas-berat; Sari berdiri-cemas",
+   "highlight": "kain hitam",
+   "objek": [
+    "pintu belakang",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "24-derit-pintu",
+    "35-napas-berat pelan",
+    "39-langkah-pelan cepat"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Api bergoyang = Bambang dalam bahaya terbukti live; kain separuh = ritual terganggu",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C23",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam ketiga, warga mulai berjaga bergiliran. Ada yang membawa kentongan, ada yang duduk di pos ronda sampai pagi. Sari tetap di depan baskomnya, jam sebelas, seperti biasa.",
+   "words": 27,
+   "t_start": 354.85,
+   "t_end": 371.36,
+   "dur_s": 16.51,
+   "pos_pct": 28.4,
+   "lokasi": "Lorong kampung + ruang tengah (malam ketiga)",
+   "visual": "Wide lorong kampung malam: pos ronda + figuran berjaga membawa kentongan; cut jam 23:00; Sari di ruang tengah",
+   "shot": "wide lorong -> medium ruang tengah -> cut jam / STATIS",
+   "pose": "Figuran berjaga (beda baju, gerak beda fase); Sari duduk-bersila-menatap-api",
+   "highlight": "kentongan + pos ronda + jam",
+   "objek": [
+    "kentongan",
+    "pos ronda",
+    "lilin di baskom air",
+    "jam dinding"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "KENTONGAN (file baru CC0 wajib download tahap audio; ketukan kayu 16/17 bukan pengganti final)"
+   ],
+   "flag": "",
+   "jam": "23:00",
+   "benang_dibuka": [
+    "B14-warga-berjaga"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Eskalasi warga mulai; satelit lorong kampung pertama tampil",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C24",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam itu api lilinnya tegak lebih lama dari biasanya. Lalu serangga di luar berhenti berbunyi. Sunyi. Dan dari jendela, Sari melihat dinding rumah seberang.",
+   "words": 24,
+   "t_start": 371.36,
+   "t_end": 386.04,
+   "dur_s": 14.68,
+   "pos_pct": 29.7,
+   "lokasi": "Ruang tengah rumah Sari (malam ketiga)",
+   "visual": "Medium Sari menoleh ke jendela; luar gelap sunyi; api tegak di foreground",
+   "shot": "medium Sari / STATIS (tahan shot)",
+   "pose": "Sari menoleh-perlahan-ke-jendela (membeku)",
+   "highlight": "jendela + dinding rumah seberang",
+   "objek": [
+    "jendela",
+    "dinding rumah seberang",
+    "api lilin"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam DIPOTONG (hening sebelum glimpse)",
+    "50-api-lilin sangat pelan"
+   ],
+   "flag": "puncak-1-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "PUNCAK 1 dibangun: HENING dulu, baru suara/visual",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C25",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia frightened slow",
+   "text": "Ada bayangan besar di dinding itu. Bergerak pelan, menggesek. Itu bukan anjing. Itu terlalu besar untuk anjing, dan bentuknya... seperti babi.",
+   "words": 21,
+   "t_start": 386.04,
+   "t_end": 398.88,
+   "dur_s": 12.84,
+   "pos_pct": 30.9,
+   "lokasi": "Jendela rumah Sari menghadap rumah seberang (malam ketiga)",
+   "visual": "Dari jendela Sari: bayangan babi BESAR menggesek dinding rumah seberang, siluet charcoal, wajah tidak detail; lampu rumah itu menyala",
+   "shot": "reveal shot jendela / STATIS (tahan 12-15 dtk)",
+   "pose": "Sari membeku-menatap-jendela (foreground, punggung sebagian); bayangan babi bergerak pelan di dinding",
+   "highlight": "bayangan babi + dinding rumah seberang",
+   "objek": [
+    "bayangan babi",
+    "dinding rumah seberang",
+    "jendela"
+   ],
+   "sfx": [
+    "HENING lanjut",
+    "GESERAN-DINDING pelan (file baru CC0 tahap audio)",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "penampakan-1-glimpse puncak-1",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "GLIMPSE ~30%: hanya bayangan di dinding, bukan badan penuh; wajah makhluk tidak ditampilkan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C26",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Lampu rumah seberang padam. Bayangan itu berhenti, seperti tahu sedang dilihat. Sari menahan napas di depan baskomnya, tangannya gemetar di atas lutut.",
+   "words": 22,
+   "t_start": 398.88,
+   "t_end": 412.34,
+   "dur_s": 13.46,
+   "pos_pct": 31.9,
+   "lokasi": "Jendela + ruang tengah (malam ketiga)",
+   "visual": "Dinding seberang gelap setelah lampu padam; bayangan berhenti; close-up tangan Sari gemetar",
+   "shot": "jendela -> close-up tangan / STATIS (cut)",
+   "pose": "Sari menahan-napas-tangan-gemetar",
+   "highlight": "lampu rumah seberang (padam) + tangan",
+   "objek": [
+    "lampu rumah seberang",
+    "bayangan babi",
+    "tangan",
+    "baskom air"
+   ],
+   "sfx": [
+    "57-sakelar-lampu (satu bunyi pelan)",
+    "13-detak-jantung pelan",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis"
+   ],
+   "flag": "puncak-1",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Lampu padam = uang rumah itu sedang berpindah; bayangan sadar dilihat",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C27",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Lalu bayangan itu hilang ke arah lorong kampung. Api lilin Sari tetap tegak. Dan menjelang fajar, Bambang pulang membawa kain hitam yang kembali penuh.",
+   "words": 24,
+   "t_start": 412.34,
+   "t_end": 427.02,
+   "dur_s": 14.68,
+   "pos_pct": 33.0,
+   "lokasi": "Lorong kampung + pintu belakang (malam ketiga)",
+   "visual": "Lorong gelap kosong selintas; pintu belakang Bambang masuk membawa kain penuh",
+   "shot": "lorong -> medium pintu belakang / STATIS (cut)",
+   "pose": "Bambang masuk-membawa-kain-penuh; Sari menatap-diam",
+   "highlight": "lorong kampung + kain hitam",
+   "objek": [
+    "lorong kampung",
+    "kain hitam",
+    "api lilin"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan) kembali pelan",
+    "24-derit-pintu"
+   ],
+   "flag": "puncak-1-turun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Turunnya puncak 1: bayangan hilang, ritual selesai seperti biasa — kengerian justru karena normal",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C28",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Malam itu aku tidak berani bertanya. Tapi aku mulai mengerti, Laras. Yang menggesek dinding tetangga itu bukan orang. Dan yang menjaganya tetap hidup... aku.",
+   "words": 24,
+   "t_start": 427.02,
+   "t_end": 441.7,
+   "dur_s": 14.68,
+   "pos_pct": 34.1,
+   "lokasi": "Ruang tengah rumah Sari (malam ketiga)",
+   "visual": "Close-up Sari menatap api yang masih tegak; surat tampil selintas di akhir",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari menatap-api-sadar (air mata tertahan, tremble)",
+   "highlight": "api lilin + surat",
+   "objek": [
+    "api lilin",
+    "surat"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "50-api-lilin pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Realisasi pertama Sari: dia komplotan penjaga nyawa babi ngepet",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C29",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Pagi harinya, di tanah basah depan rumah seberang, ada jejak kaki babi. Besar, dalam, hanya sepasang jejak yang datang dan pergi. Warga berkumpul, dan tidak ada yang berani menyentuhnya.",
+   "words": 29,
+   "t_start": 441.7,
+   "t_end": 459.43,
+   "dur_s": 17.74,
+   "pos_pct": 35.3,
+   "lokasi": "Halaman rumah seberang (pagi)",
+   "visual": "Close-up jejak kaki babi besar di tanah basah; figuran warga berdiri melingkar jauh",
+   "shot": "close-up jejak / STATIS",
+   "pose": "Figuran warga berdiri-menatap-jejak (beda baju, gerak beda fase)",
+   "highlight": "jejak kaki babi",
+   "objek": [
+    "jejak kaki babi",
+    "tanah basah"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "kerumunan jauh sangat pelan"
+   ],
+   "flag": "bukti-jejak",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Jejak = bukti pendukung glimpse, BUKAN dihitung penampakan tersendiri",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C30",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam keempat, sebelum jam sebelas, Sari memberanikan diri bertanya. Bambang sedang melipat kain hitam itu, menyimpannya di bawah kasur mereka.",
+   "words": 20,
+   "t_start": 459.43,
+   "t_end": 471.67,
+   "dur_s": 12.23,
+   "pos_pct": 36.7,
+   "lokasi": "Kamar Sari-Bambang (malam keempat)",
+   "visual": "Medium kamar: Bambang melipat kain hitam di tepi kasur; Sari berdiri di pintu kamar; cut jam 23:00 selintas",
+   "shot": "medium kamar -> cut jam / STATIS",
+   "pose": "Bambang melipat-kain (kiri, hadap kanan); Sari berdiri-di-pintu (kanan, hadap kiri)",
+   "highlight": "kain hitam + kasur + jam",
+   "objek": [
+    "kain hitam",
+    "kasur",
+    "jam dinding"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "58-kain-berdesir"
+   ],
+   "flag": "",
+   "jam": "23:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari aktif menyelidiki, bukan hanya takut",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C31",
+   "speaker": "Sari",
+   "voice": "sofia calm slow",
+   "text": "Mas, jawab aku sekali ini saja. Kamu berubah jadi apa di luar sana? Dan kain hitam itu, kamu dapat dari siapa di Gunung Kawi?",
+   "words": 24,
+   "t_start": 471.67,
+   "t_end": 486.35,
+   "dur_s": 14.68,
+   "pos_pct": 37.7,
+   "lokasi": "Kamar Sari-Bambang (malam keempat)",
+   "visual": "Close-up Sari bertanya tegas; Bambang di latar berhenti melipat kain",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari bertanya-tegas (kanan, hadap kiri); Bambang berhenti-mendengar (kiri)",
+   "highlight": "kain hitam",
+   "objek": [
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Pertanyaan langsung pertama soal perubahan + asal kain",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C32",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Dari kuncen. Syaratnya cuma satu, dan sudah aku sanggupi. Tugasmu cuma menjaga lilin itu. Jangan tanya syaratnya. Percaya saja sama aku.",
+   "words": 21,
+   "t_start": 486.35,
+   "t_end": 499.19,
+   "dur_s": 12.84,
+   "pos_pct": 38.9,
+   "lokasi": "Kamar Sari-Bambang (malam keempat)",
+   "visual": "Close-up Bambang menghindar, menunduk ke kain hitam",
+   "shot": "close-up Bambang / STATIS",
+   "pose": "Bambang menunduk-menghindar (kiri, hadap kanan)",
+   "highlight": "kain hitam",
+   "objek": [
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B7-kain-kuncen"
+   ],
+   "kontinuitas": "Asal kain ditutup (kuncen Gunung Kawi); isi syarat masih disembunyikan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C33",
+   "speaker": "Sari",
+   "voice": "sofia calm slow",
+   "text": "Syarat apa yang tidak boleh diketahui istri sendiri? Kalau memang tidak berbahaya, kenapa aku tidak boleh tidur? Kenapa apinya tidak boleh padam sendiri?",
+   "words": 23,
+   "t_start": 499.19,
+   "t_end": 513.26,
+   "dur_s": 14.07,
+   "pos_pct": 39.9,
+   "lokasi": "Kamar Sari-Bambang (malam keempat)",
+   "visual": "Two-shot kamar: Sari melangkah mendekat, Bambang mundur selangkah",
+   "shot": "two-shot / STATIS",
+   "pose": "Sari mendesak-mendekat (kanan, hadap kiri); Bambang mundur (kiri, hadap kanan)",
+   "highlight": "— (dua tokoh)",
+   "objek": [
+    "kasur (latar)"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [
+    "B15-padam-sendiri"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari menekan tepat di aturan padam sendiri — benang pertanyaan utama",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C34",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Karena kalau api itu padam sendiri sebelum aku pulang, aku tidak akan pernah pulang, Sari. Itu saja yang perlu kamu tahu. Jaga apinya.",
+   "words": 23,
+   "t_start": 513.26,
+   "t_end": 528.32,
+   "dur_s": 15.07,
+   "pos_pct": 41.0,
+   "lokasi": "Kamar Sari-Bambang (malam keempat)",
+   "visual": "Close-up Bambang serius; hening 1 dtk sebelum kalimat pertama",
+   "shot": "close-up Bambang / STATIS (tahan)",
+   "pose": "Bambang serius-menatap-Sari (kiri, hadap kanan)",
+   "highlight": "— (wajah Bambang)",
+   "objek": [
+    "—"
+   ],
+   "sfx": [
+    "HENING 1 dtk (serangga dipotong)",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Aturan padam sendiri dinyatakan jelas; jawaban pertanyaan utama disiapkan di sini",
+   "subs": null,
+   "extra_s": 1.0
+  },
+  {
+   "id": "C35",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam itu Sari menguji aturan itu. Jam dua belas, api masih tegak, dan Sari memadamkannya dengan jarinya sendiri. Bukan karena bergoyang. Karena dia ingin tahu.",
+   "words": 25,
+   "t_start": 528.32,
+   "t_end": 543.61,
+   "dur_s": 15.29,
+   "pos_pct": 42.2,
+   "lokasi": "Ruang tengah rumah Sari (malam keempat)",
+   "visual": "Close-up jari Sari memadamkan api yang tegak; cut jam 00:00; asap tipis naik",
+   "shot": "close-up baskom -> cut jam / STATIS",
+   "pose": "Tangan Sari memadamkan-api-tegak (tegas, tidak gemetar)",
+   "highlight": "api lilin + jam",
+   "objek": [
+    "lilin di baskom air",
+    "jam dinding",
+    "tangan"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "50-api-lilin berhenti",
+    "53-air-bergerak sangat pelan"
+   ],
+   "flag": "",
+   "jam": "00:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari AKTIF menguji aturan; api dipadamkan saat tegak, bukan saat bahaya",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C36",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Tidak sampai semenit, pintu belakang terbuka. Bambang berdiri di sana, napasnya berat, kain hitamnya kosong. Dia menatap baskom itu, lalu menatap istrinya.",
+   "words": 22,
+   "t_start": 543.61,
+   "t_end": 557.07,
+   "dur_s": 13.46,
+   "pos_pct": 43.5,
+   "lokasi": "Pintu belakang + ruang tengah (malam keempat)",
+   "visual": "Medium pintu belakang: Bambang berdiri membeku, kain hitam kosong menjuntai",
+   "shot": "medium pintu belakang / STATIS",
+   "pose": "Bambang berdiri-membeku-marah; Sari berdiri-menghadap (kanan)",
+   "highlight": "kain hitam kosong + baskom",
+   "objek": [
+    "pintu belakang",
+    "kain hitam",
+    "baskom air"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "24-derit-pintu",
+    "35-napas-berat pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Uji membuktikan: padamkan saat tegak = pulang tangan kosong, perjanjian tidak batal",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C37",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Kamu mau membunuhku? Kalau kamu padamkan saat api tegak, aku pulang dengan tangan kosong, dan perjanjiannya tidak batal. Besok malam kita ulangi lagi.",
+   "words": 23,
+   "t_start": 557.07,
+   "t_end": 571.14,
+   "dur_s": 14.07,
+   "pos_pct": 44.5,
+   "lokasi": "Ruang tengah rumah Sari (malam keempat)",
+   "visual": "Two-shot ruang tengah: Bambang marah menunjuk baskom; Sari tidak mundur",
+   "shot": "two-shot / STATIS",
+   "pose": "Bambang marah-menunjuk-baskom (kiri, hadap kanan); Sari berdiri-tegas (kanan, hadap kiri)",
+   "highlight": "baskom air + kain hitam",
+   "objek": [
+    "baskom air",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Aturan lengkap terbukti live; jalan keluar mudah ditutup cerita",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C38",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Malam itu aku belajar dua hal, Laras. Api yang kupadamkan hanya menarik Bapakmu pulang. Tapi api yang padam sendiri... itu yang tidak boleh terjadi.",
+   "words": 24,
+   "t_start": 571.14,
+   "t_end": 585.82,
+   "dur_s": 14.68,
+   "pos_pct": 45.7,
+   "lokasi": "Ruang tengah rumah Sari (malam keempat)",
+   "visual": "Close-up Sari menatap lilin padam berasap tipis di baskom",
+   "shot": "close-up Sari + baskom / STATIS",
+   "pose": "Sari menatap-lilin-padam-sadar",
+   "highlight": "lilin padam + baskom air",
+   "objek": [
+    "lilin padam",
+    "baskom air",
+    "surat (selintas)"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "53-air-bergerak sangat pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Pelajaran aturan dirumuskan Sari sendiri; menyiapkan pilihan klimaks",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C39",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam kelima, warga berjaga lebih banyak. Kentongan dipukul tiap jam. Lorong kampung dijaga dua orang bergiliran, dan tidak ada rumah yang lampunya padam.",
+   "words": 23,
+   "t_start": 585.82,
+   "t_end": 599.88,
+   "dur_s": 14.07,
+   "pos_pct": 46.8,
+   "lokasi": "Lorong kampung (malam kelima)",
+   "visual": "Wide lorong kampung: figuran berjaga + kentongan; rumah-rumah menyala; Sari di ruang tengah selintas",
+   "shot": "wide lorong / STATIS",
+   "pose": "Figuran berjaga bergiliran (beda baju, gerak beda fase); satu memukul kentongan",
+   "highlight": "kentongan + lorong kampung",
+   "objek": [
+    "kentongan",
+    "lorong kampung",
+    "pos ronda"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "KENTONGAN berkala (file baru CC0 tahap audio)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B14-warga-berjaga"
+   ],
+   "kontinuitas": "Eskalasi warga naik tahap: berjaga bergiliran + kentongan tiap jam",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C40",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Jam satu malam, untuk pertama kalinya, api lilin Sari bergoyang hebat. Bukan tertiup angin. Jendela tertutup rapat. Api itu miring, seperti ditarik ke satu arah.",
+   "words": 25,
+   "t_start": 599.88,
+   "t_end": 615.17,
+   "dur_s": 15.29,
+   "pos_pct": 48.0,
+   "lokasi": "Ruang tengah rumah Sari (malam kelima)",
+   "visual": "Close-up api bergoyang hebat miring; cut jam 01:00; jendela tertutup di latar",
+   "shot": "close-up baskom -> cut jam / STATIS",
+   "pose": "Sari duduk-tegak-kaget di latar close-up api",
+   "highlight": "api lilin + jam + jendela tertutup",
+   "objek": [
+    "lilin di baskom air",
+    "jam dinding",
+    "jendela tertutup"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "50-api-lilin",
+    "13-detak-jantung naik",
+    "38-serangga-malam meredup"
+   ],
+   "flag": "puncak-2-bangun",
+   "jam": "01:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Goyang hebat pertama; jendela tertutup membuktikan bukan angin",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C41",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia frightened slow",
+   "text": "Mas... Mas Bambang dalam bahaya. Kata Mas, kalau bergoyang, padamkan. Cepat. Tapi tanganku kenapa tidak mau bergerak? Ada apa di luar sana?",
+   "words": 22,
+   "t_start": 615.17,
+   "t_end": 628.63,
+   "dur_s": 13.46,
+   "pos_pct": 49.2,
+   "lokasi": "Ruang tengah rumah Sari (malam kelima)",
+   "visual": "Close-up Sari membeku, tangan berhenti setengah jalan ke api",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari membeku-tangan-berhenti (tremble hebat)",
+   "highlight": "tangan + api lilin",
+   "objek": [
+    "tangan",
+    "api lilin"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "13-detak-jantung",
+    "HENING ambience sesaat"
+   ],
+   "flag": "puncak-2-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Keraguan pertama Sari untuk memadamkan; benih pilihan klimaks",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C42",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Dari lorong terdengar kentongan dipukul bertalu-talu, dan suara warga berlari. Sari berdiri, membuka jendela sedikit, dan melihat halaman rumahnya sendiri.",
+   "words": 20,
+   "t_start": 628.63,
+   "t_end": 640.86,
+   "dur_s": 12.23,
+   "pos_pct": 50.3,
+   "lokasi": "Ruang tengah + jendela (malam kelima)",
+   "visual": "Medium Sari berdiri membuka jendela sedikit; lorong gelap + cahaya senter warga bergerak jauh",
+   "shot": "medium Sari + jendela / STATIS",
+   "pose": "Sari berdiri-membuka-jendela-sedikit",
+   "highlight": "jendela + halaman",
+   "objek": [
+    "jendela",
+    "halaman rumah Sari",
+    "kentongan (suara)"
+   ],
+   "sfx": [
+    "KENTONGAN bertalu-talu (file baru CC0 tahap audio)",
+    "40-langkah-lari jauh",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis"
+   ],
+   "flag": "puncak-2",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "PUNCAK 2: HENING (C41) -> SUARA (kentongan + lari) -> VISUAL (C43)",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C43",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Seekor babi besar melintas di halaman itu. Punggungnya terluka, basah mengkilap kena cahaya bulan. Babi itu berhenti, menoleh ke jendela Sari, lalu hilang ke gelap.",
+   "words": 25,
+   "t_start": 640.86,
+   "t_end": 656.15,
+   "dur_s": 15.29,
+   "pos_pct": 51.2,
+   "lokasi": "Halaman rumah Sari (malam kelima)",
+   "visual": "Halaman rumah Sari malam: babi besar siluet charcoal melintas, luka punggung mengkilap, menoleh ke jendela; wajah tidak detail",
+   "shot": "reveal shot halaman / STATIS (tahan 12-15 dtk)",
+   "pose": "Babi besar melintas-berhenti-menoleh (siluet, tanpa wajah detail); Sari di jendela foreground",
+   "highlight": "babi besar + halaman",
+   "objek": [
+    "babi besar",
+    "halaman",
+    "jendela",
+    "bulan"
+   ],
+   "sfx": [
+    "41-langkah-tanah berat pelan",
+    "35-napas-berat sangat pelan",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "penampakan-2-partial puncak-2",
+   "jam": "",
+   "benang_dibuka": [
+    "B16-luka-punggung"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "PARTIAL ~50%: badan babi terlihat melintas + luka; wajah detail tidak ditampilkan; tanpa gore",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C44",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Tanganku akhirnya bergerak. Kupadamkan api itu dengan telapak tanganku sendiri. Dan tidak lama kemudian, Bapakmu pulang lewat pintu belakang, memegangi punggungnya.",
+   "words": 21,
+   "t_start": 656.15,
+   "t_end": 669.0,
+   "dur_s": 12.84,
+   "pos_pct": 52.5,
+   "lokasi": "Ruang tengah + pintu belakang (malam kelima)",
+   "visual": "Close-up telapak tangan Sari memadamkan api; pintu belakang Bambang masuk memegangi punggung",
+   "shot": "close-up baskom -> medium pintu belakang / STATIS (cut)",
+   "pose": "Tangan Sari memadamkan-api; Bambang masuk-memegangi-punggung",
+   "highlight": "api lilin + tangan",
+   "objek": [
+    "lilin di baskom air",
+    "tangan",
+    "pintu belakang"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "50-api-lilin berhenti",
+    "24-derit-pintu",
+    "35-napas-berat pelan"
+   ],
+   "flag": "puncak-2-turun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari tetap menyelamatkan Bambang malam ini; pilihan berbeda baru di klimaks",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C45",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Pagi harinya Sari melihat luka itu jelas. Luka memanjang di punggung Bambang, persis di tempat yang sama dengan luka babi di halamannya semalam.",
+   "words": 23,
+   "t_start": 669.0,
+   "t_end": 683.06,
+   "dur_s": 14.07,
+   "pos_pct": 53.5,
+   "lokasi": "Kamar Sari-Bambang (pagi)",
+   "visual": "Medium kamar pagi: punggung Bambang terluka memanjang; Sari berdiri menatap dari pintu",
+   "shot": "medium kamar / STATIS",
+   "pose": "Bambang duduk-membelakangi-menunduk; Sari menatap-luka-sadar (kanan)",
+   "highlight": "luka punggung",
+   "objek": [
+    "luka punggung",
+    "kasur"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "hening pagi tanpa serangga malam"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B16-luka-punggung"
+   ],
+   "kontinuitas": "Bukti luka sama menutup keraguan: babi itu Bambang; memaksa pengakuan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C46",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam keenam, Sari tidak menyalakan lilin itu. Dia duduk di depan baskom kosong, menunggu Bambang pulang dari pos ronda, dan bertanya untuk terakhir kalinya.",
+   "words": 24,
+   "t_start": 683.06,
+   "t_end": 697.74,
+   "dur_s": 14.68,
+   "pos_pct": 54.6,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Medium ruang tengah: Sari duduk di depan baskom kosong tanpa lilin menyala; Bambang masuk dari pintu depan",
+   "shot": "medium ruang tengah / STATIS",
+   "pose": "Sari duduk-menunggu-tegas; Bambang masuk-berhenti (kiri)",
+   "highlight": "baskom kosong",
+   "objek": [
+    "baskom air (tanpa api)",
+    "pintu depan"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "48-pintu-ditutup pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari menolak ritual malam keenam; pengakuan dipaksa keadaan + bukti luka",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C47",
+   "speaker": "Sari",
+   "voice": "sofia calm slow",
+   "text": "Luka di punggungmu itu luka babi semalam, Mas. Aku melihatnya sendiri. Sekarang jawab aku. Apa syarat dari kuncen itu? Siapa yang kamu janjikan?",
+   "words": 23,
+   "t_start": 697.74,
+   "t_end": 713.31,
+   "dur_s": 15.57,
+   "pos_pct": 55.8,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Close-up Sari mendesak; hening 1-2 dtk sebelum Bambang menjawab di chunk berikut",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari mendesak-menatap-Bambang (kanan, hadap kiri)",
+   "highlight": "— (wajah Sari)",
+   "objek": [
+    "baskom air (latar)"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam DIPOTONG (hening sebelum pengakuan)"
+   ],
+   "flag": "pengakuan-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Hening disengaja tepat sebelum pengakuan",
+   "subs": null,
+   "extra_s": 1.5
+  },
+  {
+   "id": "C48",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Yang paling aku sayangi, Sari. Itu syaratnya. Kuncen bilang, yang dijanjikan harus yang paling disayangi, kalau tidak, kain hitam ini tidak akan bekerja. Aku menandatangani janji itu dengan menyebut namanya, Sari. Nama Laras.",
+   "words": 33,
+   "t_start": 713.31,
+   "t_end": 733.49,
+   "dur_s": 20.18,
+   "pos_pct": 57.0,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Close-up Bambang mengaku kering, menunduk; kain hitam di lantai di antara mereka",
+   "shot": "close-up Bambang / STATIS (tahan)",
+   "pose": "Bambang mengaku-menunduk (kiri, hadap kanan, tremble pelan)",
+   "highlight": "kain hitam",
+   "objek": [
+    "kain hitam",
+    "baskom air"
+   ],
+   "sfx": [
+    "HENING ambience",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "pengakuan",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "PENGAKUAN manusia dipaksa bukti partial; native slow, tanpa time-stretch",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C49",
+   "speaker": "Sari",
+   "voice": "sofia calm slow",
+   "text": "Yang paling kamu sayangi... Mas. Jangan bilang. Jangan bilang itu Laras. Bilang sama aku itu bukan anak kita. Bilang sekarang, Mas.",
+   "words": 21,
+   "t_start": 733.49,
+   "t_end": 746.34,
+   "dur_s": 12.84,
+   "pos_pct": 58.6,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Close-up Sari pucat, tangan menutup mulut; pintu kamar belakang tertutup di latar",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari pucat-tangan-di-mulut (kanan, hadap kiri, tremble hebat)",
+   "highlight": "pintu kamar belakang",
+   "objek": [
+    "pintu kamar belakang"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan",
+    "13-detak-jantung pelan"
+   ],
+   "flag": "pengakuan",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Laras hanya disebut; tetap tidur di kamar, tidak ditampilkan dalam bahaya",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C50",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Malam ketujuh, sebelum fajar, dia akan ditagih. Aku pikir kita bisa berhenti sebelum itu. Aku pikir tujuh malam cukup untuk membayar semua utang kita, lalu kita berhenti, dan tidak ada yang perlu tahu syaratnya.",
+   "words": 34,
+   "t_start": 746.34,
+   "t_end": 767.13,
+   "dur_s": 20.8,
+   "pos_pct": 59.7,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Two-shot ruang tengah: Bambang menunduk, Sari membeku; baskom kosong di antara mereka",
+   "shot": "two-shot / STATIS",
+   "pose": "Bambang mengaku-menunduk (kiri); Sari membeku (kanan)",
+   "highlight": "baskom kosong",
+   "objek": [
+    "baskom air",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "pengakuan",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B10-tumbal-laras",
+    "B3-tujuh-malam"
+   ],
+   "kontinuitas": "Kapan tumbal ditagih ditutup: malam ketujuh sebelum fajar; alasan Bambang dinyatakan jujur",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C51",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Jadi selama ini aku menjaga lilin, supaya anakku sendiri yang diambil? Enam malam aku duduk di depan baskom ini, Laras. Enam malam aku ikut membunuhnya.",
+   "words": 25,
+   "t_start": 767.13,
+   "t_end": 782.42,
+   "dur_s": 15.29,
+   "pos_pct": 61.3,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Close-up Sari menangis diam menatap baskom kosong; surat selintas",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari menangis-diam-menatap-baskom",
+   "highlight": "baskom kosong + surat",
+   "objek": [
+    "baskom air",
+    "surat"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "hening"
+   ],
+   "flag": "realisasi",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Realisasi Sari dimainkan suara karakter sendiri, native slow",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C52",
+   "speaker": "Bambang",
+   "voice": "sam serious slow",
+   "text": "Kalau janji itu tidak dipenuhi, nyawaku yang jadi gantinya, Sari. Itu kata kuncen. Jadi malam ketujuh nanti, jaga apinya. Apa pun yang terjadi, jaga apinya. Kalau apinya tegak sampai fajar, mungkin dia hanya mengambil uangnya saja. Mungkin.",
+   "words": 37,
+   "t_start": 782.42,
+   "t_end": 805.05,
+   "dur_s": 22.63,
+   "pos_pct": 62.6,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Close-up Bambang memohon; tangan terulur tapi tidak menyentuh Sari",
+   "shot": "close-up Bambang / STATIS",
+   "pose": "Bambang memohon-tangan-terulur (kiri, hadap kanan)",
+   "highlight": "— (wajah Bambang)",
+   "objek": [
+    "—"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "pengakuan",
+   "jam": "",
+   "benang_dibuka": [
+    "B17-nyawa-ganti"
+   ],
+   "benang_ditutup": [],
+   "kontinuitas": "Aturan ganti nyawa pelaku dinyatakan sebelum klimaks; pilihan Sari jadi jelas harganya",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C53",
+   "speaker": "Sari",
+   "voice": "sofia calm slow",
+   "text": "Tidak. Malam ketujuh nanti, aku yang memutuskan. Bukan kuncen itu, bukan kain hitam itu. Aku ibunya, Mas. Aku yang memutuskan siapa yang pulang.",
+   "words": 23,
+   "t_start": 805.05,
+   "t_end": 819.12,
+   "dur_s": 14.07,
+   "pos_pct": 64.4,
+   "lokasi": "Ruang tengah rumah Sari (malam keenam)",
+   "visual": "Medium Sari berdiri tegak; Bambang duduk menunduk di lantai",
+   "shot": "medium ruang tengah / STATIS",
+   "pose": "Sari berdiri-tegak-memutuskan (kanan, hadap kiri); Bambang menunduk (kiri)",
+   "highlight": "kain hitam (di lantai)",
+   "objek": [
+    "kain hitam",
+    "baskom air"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis"
+   ],
+   "flag": "melawan",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari beralih dari komplotan ke penentu; klimaks = pilihannya, bukan pengakuan orang lain",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C54",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam itu juga Sari mencoba membakar kain hitam itu di dapur. Apinya tidak mau menyentuh kain itu. Kain itu tetap dingin, seperti baru diangkat dari air.",
+   "words": 26,
+   "t_start": 819.12,
+   "t_end": 835.02,
+   "dur_s": 15.9,
+   "pos_pct": 65.5,
+   "lokasi": "Dapur rumah Sari (malam keenam)",
+   "visual": "Medium dapur malam: Sari memegang kain hitam di atas api kompor kecil; kain tidak terbakar",
+   "shot": "medium dapur / STATIS",
+   "pose": "Sari memegang-kain-di-atas-api (tangan gemetar)",
+   "highlight": "kain hitam + api kompor",
+   "objek": [
+    "kain hitam",
+    "kompor"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "50-api-lilin (api kompor pelan)",
+    "58-kain-berdesir"
+   ],
+   "flag": "melawan",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Jalan pintas membakar kain ditutup live; satu-satunya jalan = pilihan di depan lilin",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C55",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam ketujuh. Jam sebelas, Sari menyalakan lilin itu untuk terakhir kalinya. Tangannya tenang. Terlalu tenang, untuk seorang ibu yang tahu apa yang akan ditagih sebelum fajar.",
+   "words": 26,
+   "t_start": 835.02,
+   "t_end": 850.93,
+   "dur_s": 15.9,
+   "pos_pct": 66.8,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up tangan Sari menyalakan lilin, tenang; cut jam 23:00; wajah Sari datar di latar",
+   "shot": "close-up baskom -> cut jam / STATIS",
+   "pose": "Sari menyalakan-lilin-tenang",
+   "highlight": "lilin di baskom air + jam",
+   "objek": [
+    "lilin di baskom air",
+    "jam dinding"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "50-api-lilin"
+   ],
+   "flag": "klimaks-bangun",
+   "jam": "23:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Malam terakhir; ketenangan Sari = keputusan sudah diambil",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C56",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia calm slow",
+   "text": "Kalau api ini tegak sampai fajar, Laras yang diambil. Kalau kupadamkan, Bapakmu pulang, dan besok malam semuanya terulang lagi. Jadi malam ini, aku menunggu.",
+   "words": 24,
+   "t_start": 850.93,
+   "t_end": 865.6,
+   "dur_s": 14.68,
+   "pos_pct": 68.0,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up Sari menatap api tegak; pintu kamar belakang tertutup di latar",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari menatap-api-memutuskan (diam, tremble sangat pelan)",
+   "highlight": "api lilin + pintu kamar belakang",
+   "objek": [
+    "api lilin",
+    "pintu kamar belakang"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "50-api-lilin pelan",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)"
+   ],
+   "flag": "klimaks-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Dilema dirumuskan Sari sendiri dengan bahasa mudah; dua pilihan + akibatnya jelas",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C57",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Lewat tengah malam, kentongan mulai dipukul dari ujung kampung. Makin lama makin dekat. Api lilin Sari mulai miring, pelan, lalu bergoyang tidak stabil.",
+   "words": 23,
+   "t_start": 865.6,
+   "t_end": 879.67,
+   "dur_s": 14.07,
+   "pos_pct": 69.2,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up api mulai miring tidak stabil; cut jam 00:30 saat 'lewat tengah malam'; lorong jauh cahaya senter warga mendekat selintas",
+   "shot": "close-up baskom / STATIS",
+   "pose": "Sari duduk-tegak-menatap-api",
+   "highlight": "api lilin",
+   "objek": [
+    "lilin di baskom air",
+    "kentongan (suara)"
+   ],
+   "sfx": [
+    "KENTONGAN jauh mendekat (file baru CC0 tahap audio)",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "13-detak-jantung pelan"
+   ],
+   "flag": "klimaks-bangun",
+   "jam": "00:30",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Deadline ganda menekan: api tidak stabil + warga mendekat + fajar",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C58",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Serangga di luar berhenti. Sunyi sekali. Dari jendela, di halaman yang gelap, bayangan babi besar itu berhenti bergerak. Dia menatap ke arah rumah Sari, lama sekali, seperti menunggu keputusan dari dalam rumah itu sendiri.",
+   "words": 34,
+   "t_start": 879.67,
+   "t_end": 900.47,
+   "dur_s": 20.8,
+   "pos_pct": 70.3,
+   "lokasi": "Halaman rumah Sari dari jendela (malam ketujuh)",
+   "visual": "Halaman gelap dari jendela: bayangan babi besar berhenti, menghadap rumah; siluet charcoal, wajah tidak detail; shot ditahan",
+   "shot": "reveal shot jendela-halaman / STATIS (tahan 12-15 dtk)",
+   "pose": "Bayangan babi besar berhenti-menatap-rumah; Sari di jendela foreground",
+   "highlight": "bayangan babi + halaman",
+   "objek": [
+    "bayangan babi",
+    "halaman",
+    "jendela"
+   ],
+   "sfx": [
+    "38-serangga-malam DIPOTONG total (hening)",
+    "35-napas-berat sangat pelan",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "penampakan-3-full klimaks",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "FULL/KLIMAKS ~70%: babi berhenti menatap rumah, ditahan; wajah detail tidak ditampilkan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C59",
+   "speaker": "Sari (dalam hati)",
+   "voice": "sofia frightened slow",
+   "text": "Dia melihatku. Dia tahu aku di sini, di depan baskom ini. Mas, kenapa kamu berhenti? Lari, Mas. Warga sudah dekat sekali.",
+   "words": 21,
+   "t_start": 900.47,
+   "t_end": 913.31,
+   "dur_s": 12.84,
+   "pos_pct": 72.0,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up Sari di jendela, lalu menoleh ke baskom; api bergoyang di foreground",
+   "shot": "close-up Sari / STATIS",
+   "pose": "Sari menatap-jendela-lalu-baskom (tremble)",
+   "highlight": "jendela + api lilin",
+   "objek": [
+    "jendela",
+    "api lilin",
+    "baskom air"
+   ],
+   "sfx": [
+    "HENING ambience",
+    "13-detak-jantung",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "klimaks",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Sari masih berharap Bambang lari sendiri; pilihan belum jatuh",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C60",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Api itu bergoyang hebat sekarang, miring sampai hampir menyentuh air. Aturannya jelas: padamkan, dan Bambang pulang selamat. Sari mengangkat tangannya ke atas api, persis seperti enam malam sebelumnya, persis seperti yang selalu dia lakukan.",
+   "words": 34,
+   "t_start": 913.31,
+   "t_end": 934.11,
+   "dur_s": 20.8,
+   "pos_pct": 73.0,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up persis cold open: api bergoyang hebat, tangan Sari gemetar di atas api",
+   "shot": "close-up baskom / STATIS (tahan)",
+   "pose": "Tangan Sari gemetar-di-atas-api",
+   "highlight": "api lilin + tangan",
+   "objek": [
+    "lilin di baskom air",
+    "tangan"
+   ],
+   "sfx": [
+    "HENING (serangga + kentongan berhenti sesaat)",
+    "50-api-lilin",
+    "13-detak-jantung"
+   ],
+   "flag": "puncak-3 klimaks",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "PUNCAK 3: HENING -> SUARA api/detak -> VISUAL tangan di atas api; cold open terjawab",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C61",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Tanganku gemetar di atas api itu, Laras. Satu gerakan saja, Bapakmu pulang. Satu gerakan saja... dan kamu yang diambil sebelum fajar.",
+   "words": 21,
+   "t_start": 934.11,
+   "t_end": 946.95,
+   "dur_s": 12.84,
+   "pos_pct": 74.7,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up tangan gemetar di atas api; wajah Sari menangis di latar buram",
+   "shot": "close-up baskom / STATIS (tahan)",
+   "pose": "Tangan Sari gemetar-berhenti-di-atas-api",
+   "highlight": "tangan + api lilin",
+   "objek": [
+    "tangan",
+    "api lilin",
+    "surat (selintas)"
+   ],
+   "sfx": [
+    "HENING ambience",
+    "50-api-lilin sangat pelan"
+   ],
+   "flag": "puncak-3 klimaks",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Pilihan moral dimainkan suara Sari sendiri, native slow, jeda tertulis",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C62",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Tangan itu berhenti. Lalu ditarik kembali, pelan-pelan, ke pangkuannya. Sari menatap api itu, dan untuk pertama kalinya dalam tujuh malam, dia tidak menjaganya.",
+   "words": 23,
+   "t_start": 946.95,
+   "t_end": 963.02,
+   "dur_s": 16.07,
+   "pos_pct": 75.7,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up tangan ditarik kembali ke pangkuan; api masih bergoyang sendiri",
+   "shot": "close-up baskom + tangan / STATIS (tahan)",
+   "pose": "Tangan Sari ditarik-kembali-ke-pangkuan; Sari menatap-api-diam",
+   "highlight": "tangan + api lilin",
+   "objek": [
+    "tangan",
+    "api lilin",
+    "baskom air"
+   ],
+   "sfx": [
+    "HENING total 2 dtk",
+    "50-api-lilin sangat pelan"
+   ],
+   "flag": "puncak-3 klimaks",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "KEPUTUSAN: Sari sengaja membiarkan — jawaban pertanyaan utama dimulai",
+   "subs": null,
+   "extra_s": 2.0
+  },
+  {
+   "id": "C63",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Hening. Kentongan berhenti. Lalu api lilin itu padam sendiri, di tengah baskom air, tanpa ditiup siapa pun. Rumah itu gelap total.",
+   "words": 21,
+   "t_start": 963.02,
+   "t_end": 975.86,
+   "dur_s": 12.84,
+   "pos_pct": 77.0,
+   "lokasi": "Ruang tengah rumah Sari (malam ketujuh)",
+   "visual": "Close-up api padam sendiri, asap tipis; frame gelap total; black fade",
+   "shot": "close-up baskom / STATIS -> black fade",
+   "pose": "Sari diam-dalam-gelap (siluet)",
+   "highlight": "lilin padam + baskom air",
+   "objek": [
+    "lilin padam",
+    "baskom air"
+   ],
+   "sfx": [
+    "HENING",
+    "50-api-lilin berhenti",
+    "15-dentum-rendah 1x SETELAH api padam (satu-satunya dentum episode)"
+   ],
+   "flag": "klimaks dentum-1x",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B1-pertanyaan",
+    "B15-padam-sendiri",
+    "B8-api-bergoyang"
+   ],
+   "kontinuitas": "Api padam sendiri = Bambang tidak akan pulang (aturan C34); dentum tepat 1x setelah klimaks, tanpa flash",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C64",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Malam itu aku memilihmu, Laras. Bukan karena aku tidak sayang Bapakmu. Tapi karena tidak ada ibu yang boleh menjaga lilin untuk kematian anaknya sendiri. Maafkan Ibu, Laras. Malam itu Ibu memilih, dan Ibu akan menanggungnya seumur hidup.",
+   "words": 37,
+   "t_start": 975.86,
+   "t_end": 998.49,
+   "dur_s": 22.63,
+   "pos_pct": 78.0,
+   "lokasi": "Ruang tengah rumah Sari (fajar malam ketujuh)",
+   "visual": "Gelap ruang tengah; cahaya fajar tipis masuk jendela; Sari duduk diam di depan baskom padam",
+   "shot": "wide ruang tengah gelap / STATIS",
+   "pose": "Sari duduk-diam-di-depan-baskom-padam",
+   "highlight": "baskom air + jendela fajar",
+   "objek": [
+    "baskom air",
+    "jendela"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis pelan kembali",
+    "hening fajar"
+   ],
+   "flag": "harga",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Harga dibayar tersirat; tidak ada kematian digambarkan",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C65",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Fajar datang. Pintu belakang tidak terbuka. Bambang tidak pulang malam itu, dan tidak pulang malam-malam berikutnya. Warga hanya menemukan kain hitam di selokan ujung kampung, tersangkut di lumpur, seperti ditinggalkan pemiliknya yang berlari.",
+   "words": 33,
+   "t_start": 998.49,
+   "t_end": 1018.67,
+   "dur_s": 20.18,
+   "pos_pct": 79.8,
+   "lokasi": "Pintu belakang + selokan ujung kampung (pagi)",
+   "visual": "Pintu belakang tertutup kena cahaya pagi; selokan ujung kampung: kain hitam basah di air kotor",
+   "shot": "medium pintu belakang -> close-up selokan / STATIS (cut)",
+   "pose": "— (tanpa tokoh; figuran warga jauh di selokan)",
+   "highlight": "pintu belakang + kain hitam di selokan",
+   "objek": [
+    "pintu belakang",
+    "selokan",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "53-air-bergerak pelan (selokan)",
+    "hening pagi"
+   ],
+   "flag": "harga",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B17-nyawa-ganti"
+   ],
+   "kontinuitas": "Janji tak dipenuhi = nyawa pelaku gantinya terbukti; kematian tersirat, tanpa mayat",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C66",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Di dalam kain hitam itu masih ada uang, basah, berlumpur. Tidak ada yang berani menyentuhnya. Warga menguburnya di tanah kosong, jauh dari rumah-rumah mereka, dan malam itu tidak ada satu pun warga yang berani berjaga sendirian.",
+   "words": 36,
+   "t_start": 1018.67,
+   "t_end": 1040.69,
+   "dur_s": 22.02,
+   "pos_pct": 81.4,
+   "lokasi": "Selokan + tanah kosong (pagi)",
+   "visual": "Close-up kain hitam basah berisi uang berlumpur; tanah kosong jauh dari rumah",
+   "shot": "close-up kain hitam / STATIS",
+   "pose": "Figuran warga berdiri-jauh-menatap (beda baju)",
+   "highlight": "kain hitam + uang basah",
+   "objek": [
+    "kain hitam",
+    "uang kertas basah",
+    "tanah kosong"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "41-langkah-tanah pelan menjauh"
+   ],
+   "flag": "harga",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B13-tetangga-hilang"
+   ],
+   "kontinuitas": "Kain ritual terkubur; kain yang disimpan Sari adalah kain kedua dari amplop? TIDAK — lihat keputusan QC: kain di amplop = kain yang sama diambil Sari sebelum dikubur (dijelaskan C67)",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C67",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Sebelum kain itu dikubur warga, kuambil selembar dari lipatannya, Laras. Bukan untuk dipakai. Untuk bukti, kalau suatu hari kamu bertanya kenapa Bapakmu tidak pernah pulang, dan kenapa Ibu tidak pernah berani menjawabnya dengan jujur.",
+   "words": 34,
+   "t_start": 1040.69,
+   "t_end": 1061.49,
+   "dur_s": 20.8,
+   "pos_pct": 83.2,
+   "lokasi": "Tanah kosong / framing surat",
+   "visual": "Close-up tangan Sari mengambil lipatan kain hitam kecil; amplop cokelat selintas",
+   "shot": "close-up kain hitam / STATIS",
+   "pose": "Tangan Sari mengambil-lipatan-kain",
+   "highlight": "kain hitam + amplop",
+   "objek": [
+    "kain hitam",
+    "amplop"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "58-kain-berdesir pelan"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B4-surat-kain"
+   ],
+   "kontinuitas": "Menutup benang kain di amplop C2: selembar lipatan kain yang sama, disimpan sebagai bukti",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C68",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Uang yang tersisa di rumah, kukembalikan diam-diam ke rumah-rumah yang kehilangan. Tidak semua kembali, Laras. Tapi aku tidak mau menyimpan satu rupiah pun lagi. Uang itu bukan rezeki, Laras. Uang itu utang yang ditagih dari rumah kita.",
+   "words": 37,
+   "t_start": 1061.49,
+   "t_end": 1084.12,
+   "dur_s": 22.63,
+   "pos_pct": 84.9,
+   "lokasi": "Depan rumah tetangga (malam)",
+   "visual": "Malam: Sari meletakkan amplop uang di depan pintu rumah tetangga, lalu pergi; rumah seberang gelap",
+   "shot": "medium pintu tetangga / STATIS",
+   "pose": "Sari meletakkan-amplop-pergi (punggung, menjauh)",
+   "highlight": "amplop uang + pintu tetangga",
+   "objek": [
+    "amplop uang",
+    "pintu rumah tetangga"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "39-langkah-pelan menjauh"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B6-utang"
+   ],
+   "kontinuitas": "Benang uang/utang ditutup dengan tindakan Sari; utang lunas tapi harga sudah dibayar",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C69",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Seminggu kemudian, Sari pergi dari kampung itu membawa Laras. Rumah kecil itu ditinggalkan kosong, perabotnya dibiarkan, baskomnya tetap di lantai ruang tengah, seperti menunggu seseorang duduk lagi di depannya, menjaga api yang sudah tidak ada.",
+   "words": 35,
+   "t_start": 1084.12,
+   "t_end": 1105.52,
+   "dur_s": 21.41,
+   "pos_pct": 86.7,
+   "lokasi": "Rumah Sari kosong (siang)",
+   "visual": "Wide rumah kecil kosong siang; ruang tengah kosong, baskom tetap di lantai",
+   "shot": "wide rumah -> wide ruang tengah kosong / STATIS (cut)",
+   "pose": "— (tanpa tokoh)",
+   "highlight": "rumah kosong + baskom air",
+   "objek": [
+    "rumah kosong",
+    "baskom air",
+    "perabot"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "03-angin-malam tipis (siang: angin saja, tanpa serangga malam)"
+   ],
+   "flag": "",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [
+    "B5-keluarga"
+   ],
+   "kontinuitas": "Laras selamat tersirat (pergi bersama ibu); baskom tertinggal = benih twist",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C70",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Bertahun-tahun surat itu tidak pernah dikirim. Sari menyimpannya di dalam amplop cokelat, bersama kain hitam yang dilipat rapi, sampai Laras dewasa dan membukanya sendiri, bertahun-tahun kemudian, jauh dari kampung itu, jauh dari Gunung Kawi.",
+   "words": 34,
+   "t_start": 1105.52,
+   "t_end": 1126.32,
+   "dur_s": 20.8,
+   "pos_pct": 88.4,
+   "lokasi": "Meja (masa kini)",
+   "visual": "Close-up amplop cokelat dibuka tangan perempuan dewasa; surat + kain hitam terlipat",
+   "shot": "close-up amplop / STATIS",
+   "pose": "Tangan Laras dewasa membuka-amplop",
+   "highlight": "amplop cokelat + surat + kain hitam",
+   "objek": [
+    "amplop cokelat",
+    "surat",
+    "kain hitam"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "22-kertas-dibalik (potong SATU bunyi)",
+    "58-kain-berdesir"
+   ],
+   "flag": "twist-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Framing C ditutup lingkaran: surat akhirnya dibaca penerimanya",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C71",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Laras dewasa kembali ke kampung itu, dan masuk ke rumah kosong peninggalan orang tuanya. Perabotnya masih sama. Dan di lantai ruang tengah, baskom itu masih ada, berdebu, kering, persis di tempat ibunya dulu duduk tujuh malam berturut-turut.",
+   "words": 37,
+   "t_start": 1126.32,
+   "t_end": 1148.95,
+   "dur_s": 22.63,
+   "pos_pct": 90.1,
+   "lokasi": "Rumah kosong peninggalan orang tua (senja) — satelit 2",
+   "visual": "Wide rumah kosong senja; Laras dewasa masuk pintu; baskom di lantai ruang tengah",
+   "shot": "wide rumah kosong -> medium ruang tengah / STATIS (cut)",
+   "pose": "Laras dewasa masuk-berhenti-menatap-baskom",
+   "highlight": "rumah kosong + baskom air",
+   "objek": [
+    "rumah kosong",
+    "baskom air",
+    "pintu"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "24-derit-pintu",
+    "39-langkah-pelan"
+   ],
+   "flag": "twist-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Satelit kedua: rumah kosong bertahun kemudian; baskom yang sama",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C72",
+   "speaker": "Laras dewasa",
+   "voice": "maya calm slow",
+   "text": "Ibu... jadi ini baskomnya. Tujuh malam Ibu duduk di sini, menjaga api ini, supaya aku tetap hidup. Ibu duduk di sini sendirian, tujuh malam, dan tidak ada yang menjaga Ibu.",
+   "words": 30,
+   "t_start": 1148.95,
+   "t_end": 1167.3,
+   "dur_s": 18.35,
+   "pos_pct": 91.9,
+   "lokasi": "Rumah kosong (senja)",
+   "visual": "Medium Laras dewasa berlutut di depan baskom kosong; surat di tangannya",
+   "shot": "medium Laras dewasa / STATIS",
+   "pose": "Laras dewasa berlutut-memegang-surat",
+   "highlight": "baskom air + surat",
+   "objek": [
+    "baskom air",
+    "surat"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan",
+    "22-kertas-dibalik pelan"
+   ],
+   "flag": "twist-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Laras dewasa bersuara 1 baris saja (maya); Laras kecil tetap tidak bersuara",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C73",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Malam itu Laras menginap di rumah kosong itu. Dia tidak menyalakan lilin apa pun. Dia tidur di kamar belakang, dan membiarkan ruang tengah gelap seperti adanya, hanya baskom kering itu yang tertinggal di lantai, diam, tidak menyala.",
+   "words": 37,
+   "t_start": 1167.3,
+   "t_end": 1189.93,
+   "dur_s": 22.63,
+   "pos_pct": 93.3,
+   "lokasi": "Rumah kosong (malam)",
+   "visual": "Ruang tengah gelap total; pintu kamar belakang tertutup; baskom gelap di lantai",
+   "shot": "wide ruang tengah gelap / STATIS",
+   "pose": "— (tanpa tokoh di frame; Laras di kamar belakang)",
+   "highlight": "baskom air + pintu kamar belakang",
+   "objek": [
+    "baskom air",
+    "pintu kamar belakang"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan) sangat pelan dari luar"
+   ],
+   "flag": "twist-bangun",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Kamar belakang yang sama tempat Laras kecil tidur; lingkaran ditutup",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C74",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Tengah malam, Laras terbangun. Bukan karena suara. Karena sunyi. Serangga di luar berhenti, dan dari ruang tengah ada cahaya kecil yang tidak seharusnya ada, berdenyut pelan di celah pintu, seperti napas seseorang yang menunggu.",
+   "words": 34,
+   "t_start": 1189.93,
+   "t_end": 1212.22,
+   "dur_s": 22.3,
+   "pos_pct": 95.1,
+   "lokasi": "Rumah kosong (tengah malam)",
+   "visual": "Pintu kamar belakang terbuka sedikit; cut jam 00:00 saat 'tengah malam'; cahaya kecil dari ruang tengah di celah pintu",
+   "shot": "medium pintu kamar / STATIS (tahan)",
+   "pose": "Laras dewasa membuka-pintu-sedikit (siluet)",
+   "highlight": "cahaya kecil + pintu kamar",
+   "objek": [
+    "pintu kamar belakang",
+    "cahaya lilin (celah pintu)"
+   ],
+   "sfx": [
+    "38-serangga-malam DIPOTONG (hening sebelum twist)",
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis sangat pelan"
+   ],
+   "flag": "twist-bangun",
+   "jam": "00:00",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Pola puncak diulang mini: HENING -> cahaya; tanpa jumpscare",
+   "subs": null,
+   "extra_s": 1.5
+  },
+  {
+   "id": "C75",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Di lantai ruang tengah, di dalam baskom air itu, sebatang lilin menyala tegak. Tanpa siapa-siapa. Apinya tenang, seperti sedang dijaga seseorang yang tidak terlihat.",
+   "words": 24,
+   "t_start": 1212.22,
+   "t_end": 1226.9,
+   "dur_s": 14.68,
+   "pos_pct": 96.9,
+   "lokasi": "Ruang tengah rumah kosong (tengah malam)",
+   "visual": "Close-up baskom air: lilin menyala tegak sendirian di rumah kosong; api tenang; black fade perlahan",
+   "shot": "close-up baskom / STATIS (tahan, lalu black fade)",
+   "pose": "— (tanpa tokoh; api bergerak pelan saja)",
+   "highlight": "lilin menyala tegak di baskom air",
+   "objek": [
+    "lilin di baskom air"
+   ],
+   "sfx": [
+    "HENING",
+    "50-api-lilin sangat pelan",
+    "tanpa dentum kedua"
+   ],
+   "flag": "penampakan-4-twist",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "TWIST ~90%+ dalam 60 dtk terakhir: api tegak tanpa penjaga = ancaman terbuka lagi; episode berakhir di twist",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C76",
+   "speaker": "Sari (kutipan surat)",
+   "voice": "sofia sad slow",
+   "text": "Uang yang diambil dari dinding tetangga selalu ditagih dari dalam rumah sendiri.",
+   "words": 12,
+   "t_start": 1226.9,
+   "t_end": 1234.24,
+   "dur_s": 7.34,
+   "pos_pct": 98.1,
+   "lokasi": "Framing surat (penutup)",
+   "visual": "Hitam; surat tampil sangat selintas lalu fade; baskom menyala kecil di latar gelap",
+   "shot": "close-up surat -> hitam / STATIS",
+   "pose": "— (suara surat Sari)",
+   "highlight": "surat",
+   "objek": [
+    "surat",
+    "baskom air (latar)"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis pelan",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan) kembali normal"
+   ],
+   "flag": "moral",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "Moral TEPAT 1 kalimat, suara Sari (surat), setelah twist",
+   "subs": null,
+   "extra_s": 0.0
+  },
+  {
+   "id": "C77",
+   "speaker": "Nora",
+   "voice": "nina dramatic slow",
+   "text": "Kalau di kampungmu ada cerita seperti ini, tulis di komentar. Ceritamu bisa menjadi kisah kita berikutnya. Dan malam ini, sebelum tidur, periksa dulu... siapa yang menjaga apimu?",
+   "words": 27,
+   "t_start": 1234.24,
+   "t_end": 1250.76,
+   "dur_s": 16.51,
+   "pos_pct": 98.7,
+   "lokasi": "Penutup host",
+   "visual": "Hitam dengan baskom menyala sangat kecil di kejauhan; fade out total di akhir",
+   "shot": "wide gelap / STATIS -> black fade",
+   "pose": "— (Nora off-screen)",
+   "highlight": "baskom air (jauh)",
+   "objek": [
+    "baskom air"
+   ],
+   "sfx": [
+    "63-latar-misteri-gaib (loop) + 03-angin-malam tipis",
+    "38-serangga-malam 0,26 (sangat pelan di dalam ruangan)",
+    "50-api-lilin sangat pelan lalu fade"
+   ],
+   "flag": "cta",
+   "jam": "",
+   "benang_dibuka": [],
+   "benang_ditutup": [],
+   "kontinuitas": "CTA pipeline cerita + pertanyaan penutup host; ekor dipotong, black fade",
+   "subs": null,
+   "extra_s": 0.0
+  }
+ ]
+}
