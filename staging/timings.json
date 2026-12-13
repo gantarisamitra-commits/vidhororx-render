@@ -1,0 +1,487 @@
+{
+ "cold_open": 6.0,
+ "total": 1086.94,
+ "anchors": {
+  "jumpscare1": 517.79,
+  "jumpscare2": 829.14,
+  "dentum": 845.14
+ },
+ "chunks": [
+  {
+   "label": "P01",
+   "start": 6.0,
+   "end": 30.76,
+   "cursor_before": 6.0,
+   "insert_before": 0
+  },
+  {
+   "label": "P02",
+   "start": 30.76,
+   "end": 44.46,
+   "cursor_before": 30.76,
+   "insert_before": 0
+  },
+  {
+   "label": "P03",
+   "start": 44.46,
+   "end": 56.96,
+   "cursor_before": 44.46,
+   "insert_before": 0
+  },
+  {
+   "label": "P04",
+   "start": 56.96,
+   "end": 72.22,
+   "cursor_before": 56.96,
+   "insert_before": 0
+  },
+  {
+   "label": "P05",
+   "start": 72.22,
+   "end": 85.66,
+   "cursor_before": 72.22,
+   "insert_before": 0
+  },
+  {
+   "label": "P06",
+   "start": 85.66,
+   "end": 100.64,
+   "cursor_before": 85.66,
+   "insert_before": 0
+  },
+  {
+   "label": "P07",
+   "start": 100.64,
+   "end": 114.84,
+   "cursor_before": 100.64,
+   "insert_before": 0
+  },
+  {
+   "label": "P08",
+   "start": 114.84,
+   "end": 128.62,
+   "cursor_before": 114.84,
+   "insert_before": 0
+  },
+  {
+   "label": "P09",
+   "start": 128.62,
+   "end": 141.5,
+   "cursor_before": 128.62,
+   "insert_before": 0
+  },
+  {
+   "label": "P10",
+   "start": 141.5,
+   "end": 158.04,
+   "cursor_before": 141.5,
+   "insert_before": 0
+  },
+  {
+   "label": "P11",
+   "start": 158.04,
+   "end": 171.52,
+   "cursor_before": 158.04,
+   "insert_before": 0
+  },
+  {
+   "label": "P12",
+   "start": 171.52,
+   "end": 189.56,
+   "cursor_before": 171.52,
+   "insert_before": 0
+  },
+  {
+   "label": "P13",
+   "start": 189.56,
+   "end": 206.36,
+   "cursor_before": 189.56,
+   "insert_before": 0
+  },
+  {
+   "label": "P14",
+   "start": 206.36,
+   "end": 225.3,
+   "cursor_before": 206.36,
+   "insert_before": 0
+  },
+  {
+   "label": "P15",
+   "start": 225.3,
+   "end": 240.0,
+   "cursor_before": 225.3,
+   "insert_before": 0
+  },
+  {
+   "label": "P16",
+   "start": 240.0,
+   "end": 254.9,
+   "cursor_before": 240.0,
+   "insert_before": 0
+  },
+  {
+   "label": "P17",
+   "start": 254.9,
+   "end": 268.56,
+   "cursor_before": 254.9,
+   "insert_before": 0
+  },
+  {
+   "label": "P18",
+   "start": 268.56,
+   "end": 283.64,
+   "cursor_before": 268.56,
+   "insert_before": 0
+  },
+  {
+   "label": "P19",
+   "start": 283.64,
+   "end": 297.08,
+   "cursor_before": 283.64,
+   "insert_before": 0
+  },
+  {
+   "label": "P20",
+   "start": 298.56,
+   "end": 317.42,
+   "cursor_before": 298.56,
+   "insert_before": 0
+  },
+  {
+   "label": "P21",
+   "start": 317.42,
+   "end": 333.84,
+   "cursor_before": 317.42,
+   "insert_before": 0
+  },
+  {
+   "label": "P22",
+   "start": 333.84,
+   "end": 347.66,
+   "cursor_before": 333.84,
+   "insert_before": 0
+  },
+  {
+   "label": "P23",
+   "start": 347.66,
+   "end": 360.76,
+   "cursor_before": 347.66,
+   "insert_before": 0
+  },
+  {
+   "label": "P24",
+   "start": 360.76,
+   "end": 373.56,
+   "cursor_before": 360.76,
+   "insert_before": 0
+  },
+  {
+   "label": "P25",
+   "start": 373.56,
+   "end": 385.64,
+   "cursor_before": 373.56,
+   "insert_before": 0
+  },
+  {
+   "label": "P26",
+   "start": 385.64,
+   "end": 401.44,
+   "cursor_before": 385.64,
+   "insert_before": 0
+  },
+  {
+   "label": "P27",
+   "start": 401.44,
+   "end": 412.42,
+   "cursor_before": 401.44,
+   "insert_before": 0
+  },
+  {
+   "label": "P28",
+   "start": 413.68,
+   "end": 425.42,
+   "cursor_before": 413.68,
+   "insert_before": 0
+  },
+  {
+   "label": "P29",
+   "start": 425.42,
+   "end": 437.48,
+   "cursor_before": 425.42,
+   "insert_before": 0
+  },
+  {
+   "label": "P30",
+   "start": 437.48,
+   "end": 454.86,
+   "cursor_before": 437.48,
+   "insert_before": 0
+  },
+  {
+   "label": "P31",
+   "start": 454.86,
+   "end": 471.42,
+   "cursor_before": 454.86,
+   "insert_before": 0
+  },
+  {
+   "label": "P32",
+   "start": 471.42,
+   "end": 486.88,
+   "cursor_before": 471.42,
+   "insert_before": 0
+  },
+  {
+   "label": "P33",
+   "start": 486.88,
+   "end": 507.54,
+   "cursor_before": 486.88,
+   "insert_before": 0
+  },
+  {
+   "label": "P34",
+   "start": 508.94,
+   "end": 529.22,
+   "cursor_before": 508.94,
+   "insert_before": 0
+  },
+  {
+   "label": "P35",
+   "start": 532.22,
+   "end": 547.82,
+   "cursor_before": 532.22,
+   "insert_before": 0
+  },
+  {
+   "label": "P36",
+   "start": 547.82,
+   "end": 562.56,
+   "cursor_before": 547.82,
+   "insert_before": 0
+  },
+  {
+   "label": "P37",
+   "start": 562.56,
+   "end": 580.9,
+   "cursor_before": 562.56,
+   "insert_before": 0
+  },
+  {
+   "label": "P38",
+   "start": 580.9,
+   "end": 595.48,
+   "cursor_before": 580.9,
+   "insert_before": 0
+  },
+  {
+   "label": "P39",
+   "start": 595.48,
+   "end": 609.68,
+   "cursor_before": 595.48,
+   "insert_before": 0
+  },
+  {
+   "label": "P40",
+   "start": 610.78,
+   "end": 623.16,
+   "cursor_before": 610.78,
+   "insert_before": 0
+  },
+  {
+   "label": "P41",
+   "start": 623.16,
+   "end": 636.94,
+   "cursor_before": 623.16,
+   "insert_before": 0
+  },
+  {
+   "label": "P42",
+   "start": 636.94,
+   "end": 655.42,
+   "cursor_before": 636.94,
+   "insert_before": 0
+  },
+  {
+   "label": "P43",
+   "start": 655.42,
+   "end": 668.68,
+   "cursor_before": 655.42,
+   "insert_before": 0
+  },
+  {
+   "label": "P44",
+   "start": 668.68,
+   "end": 684.96,
+   "cursor_before": 668.68,
+   "insert_before": 0
+  },
+  {
+   "label": "P45",
+   "start": 684.96,
+   "end": 702.12,
+   "cursor_before": 684.96,
+   "insert_before": 0
+  },
+  {
+   "label": "P46",
+   "start": 702.12,
+   "end": 719.4,
+   "cursor_before": 702.12,
+   "insert_before": 0
+  },
+  {
+   "label": "P47",
+   "start": 719.4,
+   "end": 735.04,
+   "cursor_before": 719.4,
+   "insert_before": 0
+  },
+  {
+   "label": "P48",
+   "start": 735.04,
+   "end": 752.24,
+   "cursor_before": 735.04,
+   "insert_before": 0
+  },
+  {
+   "label": "P49",
+   "start": 752.24,
+   "end": 770.32,
+   "cursor_before": 752.24,
+   "insert_before": 0
+  },
+  {
+   "label": "P50",
+   "start": 770.32,
+   "end": 784.64,
+   "cursor_before": 770.32,
+   "insert_before": 0
+  },
+  {
+   "label": "P51",
+   "start": 786.16,
+   "end": 801.52,
+   "cursor_before": 786.16,
+   "insert_before": 0
+  },
+  {
+   "label": "P52",
+   "start": 803.38,
+   "end": 822.64,
+   "cursor_before": 803.38,
+   "insert_before": 0
+  },
+  {
+   "label": "P53",
+   "start": 822.64,
+   "end": 839.74,
+   "cursor_before": 822.64,
+   "insert_before": 0
+  },
+  {
+   "label": "P54",
+   "start": 839.74,
+   "end": 860.88,
+   "cursor_before": 839.74,
+   "insert_before": 0
+  },
+  {
+   "label": "P55",
+   "start": 860.88,
+   "end": 879.26,
+   "cursor_before": 860.88,
+   "insert_before": 0
+  },
+  {
+   "label": "P56",
+   "start": 879.26,
+   "end": 892.98,
+   "cursor_before": 879.26,
+   "insert_before": 0
+  },
+  {
+   "label": "P57",
+   "start": 892.98,
+   "end": 908.76,
+   "cursor_before": 892.98,
+   "insert_before": 0
+  },
+  {
+   "label": "P58",
+   "start": 908.76,
+   "end": 922.36,
+   "cursor_before": 908.76,
+   "insert_before": 0
+  },
+  {
+   "label": "P59",
+   "start": 922.36,
+   "end": 934.62,
+   "cursor_before": 922.36,
+   "insert_before": 0
+  },
+  {
+   "label": "P60",
+   "start": 934.62,
+   "end": 948.76,
+   "cursor_before": 934.62,
+   "insert_before": 0
+  },
+  {
+   "label": "P61",
+   "start": 948.76,
+   "end": 961.86,
+   "cursor_before": 948.76,
+   "insert_before": 0
+  },
+  {
+   "label": "P62",
+   "start": 961.86,
+   "end": 973.86,
+   "cursor_before": 961.86,
+   "insert_before": 0
+  },
+  {
+   "label": "P63",
+   "start": 973.86,
+   "end": 988.18,
+   "cursor_before": 973.86,
+   "insert_before": 0
+  },
+  {
+   "label": "P64",
+   "start": 990.16,
+   "end": 1009.86,
+   "cursor_before": 990.16,
+   "insert_before": 0
+  },
+  {
+   "label": "P65",
+   "start": 1010.82,
+   "end": 1031.66,
+   "cursor_before": 1010.82,
+   "insert_before": 0
+  },
+  {
+   "label": "P66",
+   "start": 1031.66,
+   "end": 1044.9,
+   "cursor_before": 1031.66,
+   "insert_before": 0
+  },
+  {
+   "label": "P67",
+   "start": 1044.9,
+   "end": 1053.52,
+   "cursor_before": 1044.9,
+   "insert_before": 0
+  },
+  {
+   "label": "P68",
+   "start": 1053.52,
+   "end": 1082.94,
+   "cursor_before": 1053.52,
+   "insert_before": 0
+  }
+ ]
+}
