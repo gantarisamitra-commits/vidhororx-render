@@ -1,0 +1,3452 @@
+{
+  "spec": "semua teks PUTIH, DejaVu Sans Bold 33px @1920x1080, stroke hitam 2px, bottom-center, maks 2 baris <=52 char, per kalimat teks narator (termasuk petunjuk pembicara), timing kata ASR; unit 'padam sendiri' mulai tepat di dentum_t",
+  "dentum_t": 929.18,
+  "units": [
+    {
+      "chunk": "C1",
+      "speaker": "Nora",
+      "text": "Selama lilin itu menyala tegak, suaminya sedang menggesek dinding rumah tetangga,",
+      "lines": [
+        "Selama lilin itu menyala tegak, suaminya sedang",
+        "menggesek dinding rumah tetangga,"
+      ],
+      "t_start": 5.8,
+      "t_end": 12.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C1",
+      "speaker": "Nora",
+      "text": "dan uang tetangga itu berpindah ke kain hitamnya.",
+      "lines": [
+        "dan uang tetangga itu berpindah ke kain hitamnya."
+      ],
+      "t_start": 13.52,
+      "t_end": 17.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C1",
+      "speaker": "Nora",
+      "text": "Tujuh malam berturut-turut, dari jam sebelas sampai sebelum fajar, Sari tidak boleh tidur.",
+      "lines": [
+        "Tujuh malam berturut-turut, dari jam sebelas sampai",
+        "sebelum fajar, Sari tidak boleh tidur."
+      ],
+      "t_start": 18.56,
+      "t_end": 26.0,
+      "color": "white"
+    },
+    {
+      "chunk": "C2",
+      "speaker": "Nora",
+      "text": "Cerita ini datang sebagai surat.",
+      "lines": [
+        "Cerita ini datang sebagai surat."
+      ],
+      "t_start": 27.54,
+      "t_end": 29.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C2",
+      "speaker": "Nora",
+      "text": "Surat seorang ibu, untuk anak perempuannya yang sudah dewasa.",
+      "lines": [
+        "Surat seorang ibu, untuk anak perempuannya yang",
+        "sudah dewasa."
+      ],
+      "t_start": 30.02,
+      "t_end": 33.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C2",
+      "speaker": "Nora",
+      "text": "Di dalam amplopnya, ada selembar kain hitam yang dilipat rapi.",
+      "lines": [
+        "Di dalam amplopnya, ada selembar kain hitam yang",
+        "dilipat rapi."
+      ],
+      "t_start": 33.92,
+      "t_end": 38.58,
+      "color": "white"
+    },
+    {
+      "chunk": "C2",
+      "speaker": "Nora",
+      "text": "Nama dan tempat sudah disamarkan.",
+      "lines": [
+        "Nama dan tempat sudah disamarkan."
+      ],
+      "t_start": 39.36,
+      "t_end": 41.42,
+      "color": "white"
+    },
+    {
+      "chunk": "C3",
+      "speaker": "Nora",
+      "text": "Kampung itu dekat Gunung Kawi, Malang, tahun dua ribu delapan belas.",
+      "lines": [
+        "Kampung itu dekat Gunung Kawi, Malang, tahun dua",
+        "ribu delapan belas."
+      ],
+      "t_start": 42.38,
+      "t_end": 46.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C3",
+      "speaker": "Nora",
+      "text": "Sari tinggal di rumah kecil bersama suaminya, Bambang,",
+      "lines": [
+        "Sari tinggal di rumah kecil bersama suaminya,",
+        "Bambang,"
+      ],
+      "t_start": 47.98,
+      "t_end": 51.38,
+      "color": "white"
+    },
+    {
+      "chunk": "C3",
+      "speaker": "Nora",
+      "text": "dan anak mereka, Laras, yang baru berumur enam tahun.",
+      "lines": [
+        "dan anak mereka, Laras, yang baru berumur enam",
+        "tahun."
+      ],
+      "t_start": 51.82,
+      "t_end": 55.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C4",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari menulis kepada Laras, \"Laras,",
+      "lines": [
+        "Dalam suratnya, Sari menulis kepada Laras, \"Laras,"
+      ],
+      "t_start": 56.3,
+      "t_end": 61.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C4",
+      "speaker": "Nora",
+      "text": "kalau surat ini sampai ke tanganmu, berarti Ibu sudah tidak bisa menjelaskan sendiri.",
+      "lines": [
+        "kalau surat ini sampai ke tanganmu, berarti Ibu",
+        "sudah tidak bisa menjelaskan sendiri."
+      ],
+      "t_start": 61.66,
+      "t_end": 66.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C4",
+      "speaker": "Nora",
+      "text": "Dulu dapur kita kosong berhari-hari.",
+      "lines": [
+        "Dulu dapur kita kosong berhari-hari."
+      ],
+      "t_start": 67.2,
+      "t_end": 69.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C4",
+      "speaker": "Nora",
+      "text": "Beras tinggal segenggam, dan utang Bapakmu ditagih hampir tiap sore,",
+      "lines": [
+        "Beras tinggal segenggam, dan utang Bapakmu ditagih",
+        "hampir tiap sore,"
+      ],
+      "t_start": 70.54,
+      "t_end": 74.54,
+      "color": "white"
+    },
+    {
+      "chunk": "C4",
+      "speaker": "Nora",
+      "text": "kadang sampai malam, di depan pintu rumah kita.\"",
+      "lines": [
+        "kadang sampai malam, di depan pintu rumah kita.\""
+      ],
+      "t_start": 74.96,
+      "t_end": 77.6,
+      "color": "white"
+    },
+    {
+      "chunk": "C5",
+      "speaker": "Nora",
+      "text": "Bambang sudah mencoba semuanya.",
+      "lines": [
+        "Bambang sudah mencoba semuanya."
+      ],
+      "t_start": 78.68,
+      "t_end": 80.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C5",
+      "speaker": "Nora",
+      "text": "Kerja serabutan, pinjam ke saudara, jual motor satu-satunya.",
+      "lines": [
+        "Kerja serabutan, pinjam ke saudara, jual motor",
+        "satu-satunya."
+      ],
+      "t_start": 81.0,
+      "t_end": 84.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C5",
+      "speaker": "Nora",
+      "text": "Semuanya habis.",
+      "lines": [
+        "Semuanya habis."
+      ],
+      "t_start": 85.58,
+      "t_end": 86.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C5",
+      "speaker": "Nora",
+      "text": "Lalu suatu sore, dia pulang dari arah Gunung Kawi membawa kain hitam.",
+      "lines": [
+        "Lalu suatu sore, dia pulang dari arah Gunung Kawi",
+        "membawa kain hitam."
+      ],
+      "t_start": 86.62,
+      "t_end": 91.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C6",
+      "speaker": "Nora",
+      "text": "Malam itu, Bambang berkata kepada Sari, \"Sari, dengarkan aku.",
+      "lines": [
+        "Malam itu, Bambang berkata kepada Sari, \"Sari,",
+        "dengarkan aku."
+      ],
+      "t_start": 92.64,
+      "t_end": 97.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C6",
+      "speaker": "Nora",
+      "text": "Mulai malam ini, jam sebelas, nyalakan lilin di baskom air itu.",
+      "lines": [
+        "Mulai malam ini, jam sebelas, nyalakan lilin di",
+        "baskom air itu."
+      ],
+      "t_start": 98.5,
+      "t_end": 102.42,
+      "color": "white"
+    },
+    {
+      "chunk": "C6",
+      "speaker": "Nora",
+      "text": "Jaga apinya.",
+      "lines": [
+        "Jaga apinya."
+      ],
+      "t_start": 102.84,
+      "t_end": 103.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C6",
+      "speaker": "Nora",
+      "text": "Jangan tidur sampai aku pulang sebelum fajar.\"",
+      "lines": [
+        "Jangan tidur sampai aku pulang sebelum fajar.\""
+      ],
+      "t_start": 104.08,
+      "t_end": 106.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C7",
+      "speaker": "Nora",
+      "text": "Sari bertanya, \"Lilin untuk apa, Mas?",
+      "lines": [
+        "Sari bertanya, \"Lilin untuk apa, Mas?"
+      ],
+      "t_start": 107.18,
+      "t_end": 110.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C7",
+      "speaker": "Nora",
+      "text": "Kamu mau ke mana tengah malam begini?\"",
+      "lines": [
+        "Kamu mau ke mana tengah malam begini?\""
+      ],
+      "t_start": 110.7,
+      "t_end": 112.32,
+      "color": "white"
+    },
+    {
+      "chunk": "C7",
+      "speaker": "Nora",
+      "text": "Bambang menjawab, \"Jangan banyak tanya dulu.",
+      "lines": [
+        "Bambang menjawab, \"Jangan banyak tanya dulu."
+      ],
+      "t_start": 112.94,
+      "t_end": 115.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C7",
+      "speaker": "Nora",
+      "text": "Kalau apinya tegak, aku aman.",
+      "lines": [
+        "Kalau apinya tegak, aku aman."
+      ],
+      "t_start": 116.34,
+      "t_end": 118.12,
+      "color": "white"
+    },
+    {
+      "chunk": "C7",
+      "speaker": "Nora",
+      "text": "Kalau apinya bergoyang, padamkan.",
+      "lines": [
+        "Kalau apinya bergoyang, padamkan."
+      ],
+      "t_start": 118.64,
+      "t_end": 120.32,
+      "color": "white"
+    },
+    {
+      "chunk": "C7",
+      "speaker": "Nora",
+      "text": "Cepat.\"",
+      "lines": [
+        "Cepat.\""
+      ],
+      "t_start": 120.86,
+      "t_end": 121.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C8",
+      "speaker": "Nora",
+      "text": "Bambang tidak bilang dia pergi ke mana.",
+      "lines": [
+        "Bambang tidak bilang dia pergi ke mana."
+      ],
+      "t_start": 122.16,
+      "t_end": 124.02,
+      "color": "white"
+    },
+    {
+      "chunk": "C8",
+      "speaker": "Nora",
+      "text": "Dia juga tidak bilang apa syaratnya.",
+      "lines": [
+        "Dia juga tidak bilang apa syaratnya."
+      ],
+      "t_start": 124.6,
+      "t_end": 126.46,
+      "color": "white"
+    },
+    {
+      "chunk": "C8",
+      "speaker": "Nora",
+      "text": "Yang Sari tahu, dapur mereka kosong, dan suaminya baru saja memberi jalan keluar.",
+      "lines": [
+        "Yang Sari tahu, dapur mereka kosong, dan suaminya",
+        "baru saja memberi jalan keluar."
+      ],
+      "t_start": 127.12,
+      "t_end": 132.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C9",
+      "speaker": "Nora",
+      "text": "Motifnya dua kata: rezeki curian.",
+      "lines": [
+        "Motifnya dua kata: rezeki curian."
+      ],
+      "t_start": 133.58,
+      "t_end": 136.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C9",
+      "speaker": "Nora",
+      "text": "Dan harganya begini.",
+      "lines": [
+        "Dan harganya begini."
+      ],
+      "t_start": 137.28,
+      "t_end": 138.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C9",
+      "speaker": "Nora",
+      "text": "Suami Sari menjanjikan anak yang paling ia sayangi sebagai tumbal",
+      "lines": [
+        "Suami Sari menjanjikan anak yang paling ia sayangi",
+        "sebagai tumbal"
+      ],
+      "t_start": 138.34,
+      "t_end": 143.04,
+      "color": "white"
+    },
+    {
+      "chunk": "C9",
+      "speaker": "Nora",
+      "text": "agar bisa berubah jadi babi ngepet dan mencuri uang tetangga.",
+      "lines": [
+        "agar bisa berubah jadi babi ngepet dan mencuri uang",
+        "tetangga."
+      ],
+      "t_start": 143.04,
+      "t_end": 146.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C10",
+      "speaker": "Nora",
+      "text": "Malam pertama, jam sebelas tepat, Sari menyalakan lilin itu.",
+      "lines": [
+        "Malam pertama, jam sebelas tepat, Sari menyalakan",
+        "lilin itu."
+      ],
+      "t_start": 147.94,
+      "t_end": 152.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C10",
+      "speaker": "Nora",
+      "text": "Lilin kecil, berdiri di tengah baskom berisi air, di lantai ruang tengah.",
+      "lines": [
+        "Lilin kecil, berdiri di tengah baskom berisi air, di",
+        "lantai ruang tengah."
+      ],
+      "t_start": 153.2,
+      "t_end": 158.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C10",
+      "speaker": "Nora",
+      "text": "Bambang sudah tidak ada di kamar.",
+      "lines": [
+        "Bambang sudah tidak ada di kamar."
+      ],
+      "t_start": 158.68,
+      "t_end": 160.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C11",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari bertanya, \"Api ini tegak.",
+      "lines": [
+        "Dalam hati, Sari bertanya, \"Api ini tegak."
+      ],
+      "t_start": 161.28,
+      "t_end": 166.26,
+      "color": "white"
+    },
+    {
+      "chunk": "C11",
+      "speaker": "Nora",
+      "text": "Berarti dia aman, kata Mas Bambang.",
+      "lines": [
+        "Berarti dia aman, kata Mas Bambang."
+      ],
+      "t_start": 166.38,
+      "t_end": 169.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C11",
+      "speaker": "Nora",
+      "text": "Tapi aman dari apa?",
+      "lines": [
+        "Tapi aman dari apa?"
+      ],
+      "t_start": 169.76,
+      "t_end": 171.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C11",
+      "speaker": "Nora",
+      "text": "Dan kenapa aku yang harus menjaganya, seperti menjaga nyawa orang?\"",
+      "lines": [
+        "Dan kenapa aku yang harus menjaganya, seperti",
+        "menjaga nyawa orang?\""
+      ],
+      "t_start": 172.04,
+      "t_end": 176.58,
+      "color": "white"
+    },
+    {
+      "chunk": "C12",
+      "speaker": "Nora",
+      "text": "Rumah itu sunyi sekali.",
+      "lines": [
+        "Rumah itu sunyi sekali."
+      ],
+      "t_start": 177.48,
+      "t_end": 179.46,
+      "color": "white"
+    },
+    {
+      "chunk": "C12",
+      "speaker": "Nora",
+      "text": "Laras tidur di kamar belakang.",
+      "lines": [
+        "Laras tidur di kamar belakang."
+      ],
+      "t_start": 180.74,
+      "t_end": 182.44,
+      "color": "white"
+    },
+    {
+      "chunk": "C12",
+      "speaker": "Nora",
+      "text": "Sari duduk bersila di depan baskom, menatap api,",
+      "lines": [
+        "Sari duduk bersila di depan baskom, menatap api,"
+      ],
+      "t_start": 183.14,
+      "t_end": 186.72,
+      "color": "white"
+    },
+    {
+      "chunk": "C12",
+      "speaker": "Nora",
+      "text": "mendengar serangga malam dari luar jendela, dan sesekali suara kentongan jauh dari pos ronda.",
+      "lines": [
+        "mendengar serangga malam dari luar jendela, dan",
+        "sesekali suara kentongan jauh dari pos ronda."
+      ],
+      "t_start": 187.44,
+      "t_end": 193.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C13",
+      "speaker": "Nora",
+      "text": "Lewat tengah malam, dari rumah seberang terdengar suara gesekan pelan di dinding.",
+      "lines": [
+        "Lewat tengah malam, dari rumah seberang terdengar",
+        "suara gesekan pelan di dinding."
+      ],
+      "t_start": 194.3,
+      "t_end": 200.4,
+      "color": "white"
+    },
+    {
+      "chunk": "C13",
+      "speaker": "Nora",
+      "text": "Sekali.",
+      "lines": [
+        "Sekali."
+      ],
+      "t_start": 200.8,
+      "t_end": 201.6,
+      "color": "white"
+    },
+    {
+      "chunk": "C13",
+      "speaker": "Nora",
+      "text": "Lalu berhenti.",
+      "lines": [
+        "Lalu berhenti."
+      ],
+      "t_start": 202.34,
+      "t_end": 203.14,
+      "color": "white"
+    },
+    {
+      "chunk": "C13",
+      "speaker": "Nora",
+      "text": "Api lilin Sari tetap tegak, tidak bergoyang sedikit pun.",
+      "lines": [
+        "Api lilin Sari tetap tegak, tidak bergoyang sedikit",
+        "pun."
+      ],
+      "t_start": 203.76,
+      "t_end": 207.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C14",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari bertanya cemas, \"Itu suara apa?",
+      "lines": [
+        "Dalam hati, Sari bertanya cemas, \"Itu suara apa?"
+      ],
+      "t_start": 207.9,
+      "t_end": 211.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C14",
+      "speaker": "Nora",
+      "text": "Dinding rumah siapa yang digesek tengah malam begini?",
+      "lines": [
+        "Dinding rumah siapa yang digesek tengah malam",
+        "begini?"
+      ],
+      "t_start": 212.54,
+      "t_end": 215.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C14",
+      "speaker": "Nora",
+      "text": "Kenapa bulu kudukku berdiri, padahal apinya baik-baik saja?\"",
+      "lines": [
+        "Kenapa bulu kudukku berdiri, padahal apinya",
+        "baik-baik saja?\""
+      ],
+      "t_start": 215.98,
+      "t_end": 219.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C15",
+      "speaker": "Nora",
+      "text": "Menjelang fajar, pintu belakang berderit.",
+      "lines": [
+        "Menjelang fajar, pintu belakang berderit."
+      ],
+      "t_start": 220.3,
+      "t_end": 223.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C15",
+      "speaker": "Nora",
+      "text": "Bambang masuk, bajunya basah oleh embun,",
+      "lines": [
+        "Bambang masuk, bajunya basah oleh embun,"
+      ],
+      "t_start": 223.28,
+      "t_end": 226.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C15",
+      "speaker": "Nora",
+      "text": "dan di tangannya kain hitam itu menggembung, berat, penuh uang kertas.",
+      "lines": [
+        "dan di tangannya kain hitam itu menggembung, berat,",
+        "penuh uang kertas."
+      ],
+      "t_start": 227.08,
+      "t_end": 232.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C16",
+      "speaker": "Nora",
+      "text": "Bambang berkata padanya, \"Lihat, Sari.",
+      "lines": [
+        "Bambang berkata padanya, \"Lihat, Sari."
+      ],
+      "t_start": 233.48,
+      "t_end": 236.22,
+      "color": "white"
+    },
+    {
+      "chunk": "C16",
+      "speaker": "Nora",
+      "text": "Kita tidak akan kelaparan lagi.",
+      "lines": [
+        "Kita tidak akan kelaparan lagi."
+      ],
+      "t_start": 236.76,
+      "t_end": 238.14,
+      "color": "white"
+    },
+    {
+      "chunk": "C16",
+      "speaker": "Nora",
+      "text": "Besok bayar utang yang paling mendesak dulu.",
+      "lines": [
+        "Besok bayar utang yang paling mendesak dulu."
+      ],
+      "t_start": 238.78,
+      "t_end": 240.74,
+      "color": "white"
+    },
+    {
+      "chunk": "C16",
+      "speaker": "Nora",
+      "text": "Sisanya simpan, jangan diceritakan ke siapa pun.\"",
+      "lines": [
+        "Sisanya simpan, jangan diceritakan ke siapa pun.\""
+      ],
+      "t_start": 241.3,
+      "t_end": 244.12,
+      "color": "white"
+    },
+    {
+      "chunk": "C17",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari mengaku, \"Malam itu aku menghitung uangnya tiga kali.",
+      "lines": [
+        "Dalam suratnya, Sari mengaku, \"Malam itu aku",
+        "menghitung uangnya tiga kali."
+      ],
+      "t_start": 244.85,
+      "t_end": 251.49,
+      "color": "white"
+    },
+    {
+      "chunk": "C17",
+      "speaker": "Nora",
+      "text": "Jumlahnya pas untuk utang kami.",
+      "lines": [
+        "Jumlahnya pas untuk utang kami."
+      ],
+      "t_start": 252.13,
+      "t_end": 253.99,
+      "color": "white"
+    },
+    {
+      "chunk": "C17",
+      "speaker": "Nora",
+      "text": "Terlalu pas, Laras.",
+      "lines": [
+        "Terlalu pas, Laras."
+      ],
+      "t_start": 254.73,
+      "t_end": 256.23,
+      "color": "white"
+    },
+    {
+      "chunk": "C17",
+      "speaker": "Nora",
+      "text": "Seperti ada yang tahu persis berapa yang kami butuhkan.\"",
+      "lines": [
+        "Seperti ada yang tahu persis berapa yang kami",
+        "butuhkan.\""
+      ],
+      "t_start": 256.67,
+      "t_end": 259.73,
+      "color": "white"
+    },
+    {
+      "chunk": "C18",
+      "speaker": "Nora",
+      "text": "Pagi harinya, tetangga seberang rumah ribut.",
+      "lines": [
+        "Pagi harinya, tetangga seberang rumah ribut."
+      ],
+      "t_start": 260.85,
+      "t_end": 263.81,
+      "color": "white"
+    },
+    {
+      "chunk": "C18",
+      "speaker": "Nora",
+      "text": "Uang simpanan di lemarinya hilang semalam,",
+      "lines": [
+        "Uang simpanan di lemarinya hilang semalam,"
+      ],
+      "t_start": 264.39,
+      "t_end": 266.79,
+      "color": "white"
+    },
+    {
+      "chunk": "C18",
+      "speaker": "Nora",
+      "text": "padahal pintu dan jendelanya terkunci rapat dari dalam,",
+      "lines": [
+        "padahal pintu dan jendelanya terkunci rapat dari",
+        "dalam,"
+      ],
+      "t_start": 267.25,
+      "t_end": 270.05,
+      "color": "white"
+    },
+    {
+      "chunk": "C18",
+      "speaker": "Nora",
+      "text": "dan tidak ada bekas congkelan di mana pun.",
+      "lines": [
+        "dan tidak ada bekas congkelan di mana pun."
+      ],
+      "t_start": 270.05,
+      "t_end": 273.97,
+      "color": "white"
+    },
+    {
+      "chunk": "C19",
+      "speaker": "Nora",
+      "text": "Sari mendengar ribut itu dari dapur.",
+      "lines": [
+        "Sari mendengar ribut itu dari dapur."
+      ],
+      "t_start": 274.34,
+      "t_end": 276.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C19",
+      "speaker": "Nora",
+      "text": "Tangannya berhenti mengaduk nasi.",
+      "lines": [
+        "Tangannya berhenti mengaduk nasi."
+      ],
+      "t_start": 277.3,
+      "t_end": 279.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C19",
+      "speaker": "Nora",
+      "text": "Jumlah uang yang hilang itu, sama persis dengan uang yang dia hitung semalam.",
+      "lines": [
+        "Jumlah uang yang hilang itu, sama persis dengan uang",
+        "yang dia hitung semalam."
+      ],
+      "t_start": 279.98,
+      "t_end": 284.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C20",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari berkata, \"Tidak mungkin.",
+      "lines": [
+        "Dalam hati, Sari berkata, \"Tidak mungkin."
+      ],
+      "t_start": 285.64,
+      "t_end": 288.56,
+      "color": "white"
+    },
+    {
+      "chunk": "C20",
+      "speaker": "Nora",
+      "text": "Mas Bambang tidak mungkin mencuri dari tetangga sendiri.",
+      "lines": [
+        "Mas Bambang tidak mungkin mencuri dari tetangga",
+        "sendiri."
+      ],
+      "t_start": 289.08,
+      "t_end": 291.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C20",
+      "speaker": "Nora",
+      "text": "Tapi uang itu datang dari mana?",
+      "lines": [
+        "Tapi uang itu datang dari mana?"
+      ],
+      "t_start": 292.5,
+      "t_end": 294.54,
+      "color": "white"
+    },
+    {
+      "chunk": "C20",
+      "speaker": "Nora",
+      "text": "Dan kenapa harus ada lilin yang kujaga semalaman?\"",
+      "lines": [
+        "Dan kenapa harus ada lilin yang kujaga semalaman?\""
+      ],
+      "t_start": 295.3,
+      "t_end": 297.72,
+      "color": "white"
+    },
+    {
+      "chunk": "C21",
+      "speaker": "Nora",
+      "text": "Malam kedua, api itu bergoyang kecil untuk pertama kalinya.",
+      "lines": [
+        "Malam kedua, api itu bergoyang kecil untuk pertama",
+        "kalinya."
+      ],
+      "t_start": 298.66,
+      "t_end": 302.56,
+      "color": "white"
+    },
+    {
+      "chunk": "C21",
+      "speaker": "Nora",
+      "text": "Hanya sebentar, seperti ditiup napas.",
+      "lines": [
+        "Hanya sebentar, seperti ditiup napas."
+      ],
+      "t_start": 302.56,
+      "t_end": 305.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C21",
+      "speaker": "Nora",
+      "text": "Sari langsung duduk tegak, tangannya melayang di atas api, siap memadamkan.",
+      "lines": [
+        "Sari langsung duduk tegak, tangannya melayang di",
+        "atas api, siap memadamkan."
+      ],
+      "t_start": 306.28,
+      "t_end": 310.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C22",
+      "speaker": "Nora",
+      "text": "Tapi api itu tegak lagi.",
+      "lines": [
+        "Tapi api itu tegak lagi."
+      ],
+      "t_start": 311.64,
+      "t_end": 313.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C22",
+      "speaker": "Nora",
+      "text": "Dan sebelum fajar, Bambang pulang lebih cepat dari biasanya,",
+      "lines": [
+        "Dan sebelum fajar, Bambang pulang lebih cepat dari",
+        "biasanya,"
+      ],
+      "t_start": 313.96,
+      "t_end": 317.52,
+      "color": "white"
+    },
+    {
+      "chunk": "C22",
+      "speaker": "Nora",
+      "text": "napasnya memburu, kain hitamnya hanya terisi separuh.",
+      "lines": [
+        "napasnya memburu, kain hitamnya hanya terisi",
+        "separuh."
+      ],
+      "t_start": 318.04,
+      "t_end": 321.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C22",
+      "speaker": "Nora",
+      "text": "Malam itu, ada yang hampir menangkapnya.",
+      "lines": [
+        "Malam itu, ada yang hampir menangkapnya."
+      ],
+      "t_start": 321.6,
+      "t_end": 324.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C23",
+      "speaker": "Nora",
+      "text": "Malam ketiga, warga mulai berjaga bergiliran.",
+      "lines": [
+        "Malam ketiga, warga mulai berjaga bergiliran."
+      ],
+      "t_start": 325.12,
+      "t_end": 328.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C23",
+      "speaker": "Nora",
+      "text": "Ada yang membawa kentongan, ada yang duduk di pos ronda sampai pagi.",
+      "lines": [
+        "Ada yang membawa kentongan, ada yang duduk di pos",
+        "ronda sampai pagi."
+      ],
+      "t_start": 329.26,
+      "t_end": 333.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C23",
+      "speaker": "Nora",
+      "text": "Sari tetap di depan baskomnya, jam sebelas, seperti biasa.",
+      "lines": [
+        "Sari tetap di depan baskomnya, jam sebelas, seperti",
+        "biasa."
+      ],
+      "t_start": 333.36,
+      "t_end": 337.72,
+      "color": "white"
+    },
+    {
+      "chunk": "C24",
+      "speaker": "Nora",
+      "text": "Malam itu api lilinnya tegak lebih lama dari biasanya.",
+      "lines": [
+        "Malam itu api lilinnya tegak lebih lama dari",
+        "biasanya."
+      ],
+      "t_start": 338.64,
+      "t_end": 341.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C24",
+      "speaker": "Nora",
+      "text": "Lalu serangga di luar berhenti berbunyi.",
+      "lines": [
+        "Lalu serangga di luar berhenti berbunyi."
+      ],
+      "t_start": 342.38,
+      "t_end": 344.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C24",
+      "speaker": "Nora",
+      "text": "Sunyi.",
+      "lines": [
+        "Sunyi."
+      ],
+      "t_start": 345.12,
+      "t_end": 345.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C24",
+      "speaker": "Nora",
+      "text": "Dan dari jendela, Sari melihat dinding rumah seberang.",
+      "lines": [
+        "Dan dari jendela, Sari melihat dinding rumah",
+        "seberang."
+      ],
+      "t_start": 346.36,
+      "t_end": 349.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C25",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari berkata, \"Ada bayangan besar di dinding itu.",
+      "lines": [
+        "Dalam hati, Sari berkata, \"Ada bayangan besar di",
+        "dinding itu."
+      ],
+      "t_start": 350.72,
+      "t_end": 354.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C25",
+      "speaker": "Nora",
+      "text": "Bergerak pelan, menggesek.",
+      "lines": [
+        "Bergerak pelan, menggesek."
+      ],
+      "t_start": 355.14,
+      "t_end": 357.12,
+      "color": "white"
+    },
+    {
+      "chunk": "C25",
+      "speaker": "Nora",
+      "text": "Itu bukan anjing.",
+      "lines": [
+        "Itu bukan anjing."
+      ],
+      "t_start": 357.9,
+      "t_end": 358.78,
+      "color": "white"
+    },
+    {
+      "chunk": "C25",
+      "speaker": "Nora",
+      "text": "Itu terlalu besar untuk anjing, dan bentuknya...",
+      "lines": [
+        "Itu terlalu besar untuk anjing, dan bentuknya..."
+      ],
+      "t_start": 358.78,
+      "t_end": 362.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C25",
+      "speaker": "Nora",
+      "text": "seperti babi.\"",
+      "lines": [
+        "seperti babi.\""
+      ],
+      "t_start": 362.06,
+      "t_end": 363.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C26",
+      "speaker": "Nora",
+      "text": "Lampu rumah seberang padam.",
+      "lines": [
+        "Lampu rumah seberang padam."
+      ],
+      "t_start": 364.6,
+      "t_end": 366.0,
+      "color": "white"
+    },
+    {
+      "chunk": "C26",
+      "speaker": "Nora",
+      "text": "Bayangan itu berhenti, seperti tahu sedang dilihat.",
+      "lines": [
+        "Bayangan itu berhenti, seperti tahu sedang dilihat."
+      ],
+      "t_start": 366.62,
+      "t_end": 369.42,
+      "color": "white"
+    },
+    {
+      "chunk": "C26",
+      "speaker": "Nora",
+      "text": "Sari menahan napas di depan baskomnya, tangannya gemetar di atas lutut.",
+      "lines": [
+        "Sari menahan napas di depan baskomnya, tangannya",
+        "gemetar di atas lutut."
+      ],
+      "t_start": 370.14,
+      "t_end": 374.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C27",
+      "speaker": "Nora",
+      "text": "Lalu bayangan itu hilang ke arah lorong kampung.",
+      "lines": [
+        "Lalu bayangan itu hilang ke arah lorong kampung."
+      ],
+      "t_start": 375.14,
+      "t_end": 377.9,
+      "color": "white"
+    },
+    {
+      "chunk": "C27",
+      "speaker": "Nora",
+      "text": "Api lilin Sari tetap tegak.",
+      "lines": [
+        "Api lilin Sari tetap tegak."
+      ],
+      "t_start": 378.46,
+      "t_end": 380.37,
+      "color": "white"
+    },
+    {
+      "chunk": "C27",
+      "speaker": "Nora",
+      "text": "Dan menjelang fajar, Bambang pulang membawa kain hitam yang kembali penuh.",
+      "lines": [
+        "Dan menjelang fajar, Bambang pulang membawa kain",
+        "hitam yang kembali penuh."
+      ],
+      "t_start": 380.64,
+      "t_end": 385.18,
+      "color": "white"
+    },
+    {
+      "chunk": "C28",
+      "speaker": "Nora",
+      "text": "Di surat itu, Sari menulis, \"Malam itu aku tidak berani bertanya.",
+      "lines": [
+        "Di surat itu, Sari menulis, \"Malam itu aku tidak",
+        "berani bertanya."
+      ],
+      "t_start": 385.98,
+      "t_end": 392.74,
+      "color": "white"
+    },
+    {
+      "chunk": "C28",
+      "speaker": "Nora",
+      "text": "Tapi aku mulai mengerti, Laras.",
+      "lines": [
+        "Tapi aku mulai mengerti, Laras."
+      ],
+      "t_start": 393.44,
+      "t_end": 395.46,
+      "color": "white"
+    },
+    {
+      "chunk": "C28",
+      "speaker": "Nora",
+      "text": "Yang menggesek dinding tetangga itu bukan orang.",
+      "lines": [
+        "Yang menggesek dinding tetangga itu bukan orang."
+      ],
+      "t_start": 396.36,
+      "t_end": 398.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C28",
+      "speaker": "Nora",
+      "text": "Dan yang menjaganya tetap hidup...",
+      "lines": [
+        "Dan yang menjaganya tetap hidup..."
+      ],
+      "t_start": 399.82,
+      "t_end": 401.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C28",
+      "speaker": "Nora",
+      "text": "aku.\"",
+      "lines": [
+        "aku.\""
+      ],
+      "t_start": 402.62,
+      "t_end": 403.42,
+      "color": "white"
+    },
+    {
+      "chunk": "C29",
+      "speaker": "Nora",
+      "text": "Pagi harinya, di tanah basah depan rumah seberang, ada jejak kaki babi.",
+      "lines": [
+        "Pagi harinya, di tanah basah depan rumah seberang,",
+        "ada jejak kaki babi."
+      ],
+      "t_start": 404.44,
+      "t_end": 410.2,
+      "color": "white"
+    },
+    {
+      "chunk": "C29",
+      "speaker": "Nora",
+      "text": "Besar, dalam, hanya sepasang jejak yang datang dan pergi.",
+      "lines": [
+        "Besar, dalam, hanya sepasang jejak yang datang dan",
+        "pergi."
+      ],
+      "t_start": 410.9,
+      "t_end": 415.42,
+      "color": "white"
+    },
+    {
+      "chunk": "C29",
+      "speaker": "Nora",
+      "text": "Warga berkumpul, dan tidak ada yang berani menyentuhnya.",
+      "lines": [
+        "Warga berkumpul, dan tidak ada yang berani",
+        "menyentuhnya."
+      ],
+      "t_start": 416.18,
+      "t_end": 419.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C30",
+      "speaker": "Nora",
+      "text": "Malam keempat, sebelum jam sebelas, Sari memberanikan diri bertanya.",
+      "lines": [
+        "Malam keempat, sebelum jam sebelas, Sari",
+        "memberanikan diri bertanya."
+      ],
+      "t_start": 420.46,
+      "t_end": 425.4,
+      "color": "white"
+    },
+    {
+      "chunk": "C30",
+      "speaker": "Nora",
+      "text": "Bambang sedang melipat kain hitam itu, menyimpannya di bawah kasur mereka.",
+      "lines": [
+        "Bambang sedang melipat kain hitam itu, menyimpannya",
+        "di bawah kasur mereka."
+      ],
+      "t_start": 426.24,
+      "t_end": 430.4,
+      "color": "white"
+    },
+    {
+      "chunk": "C31",
+      "speaker": "Nora",
+      "text": "Sari bertanya tegas, \"Mas, jawab aku sekali ini saja.",
+      "lines": [
+        "Sari bertanya tegas, \"Mas, jawab aku sekali ini",
+        "saja."
+      ],
+      "t_start": 431.4,
+      "t_end": 435.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C31",
+      "speaker": "Nora",
+      "text": "Kamu berubah jadi apa di luar sana?",
+      "lines": [
+        "Kamu berubah jadi apa di luar sana?"
+      ],
+      "t_start": 436.44,
+      "t_end": 438.0,
+      "color": "white"
+    },
+    {
+      "chunk": "C31",
+      "speaker": "Nora",
+      "text": "Dan kain hitam itu, kamu dapat dari siapa di Gunung Kawi?\"",
+      "lines": [
+        "Dan kain hitam itu, kamu dapat dari siapa di Gunung",
+        "Kawi?\""
+      ],
+      "t_start": 438.7,
+      "t_end": 441.82,
+      "color": "white"
+    },
+    {
+      "chunk": "C32",
+      "speaker": "Nora",
+      "text": "Bambang menjawab, \"Dari kuncen.",
+      "lines": [
+        "Bambang menjawab, \"Dari kuncen."
+      ],
+      "t_start": 442.62,
+      "t_end": 446.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C32",
+      "speaker": "Nora",
+      "text": "Syaratnya cuma satu, dan sudah aku sanggupi.",
+      "lines": [
+        "Syaratnya cuma satu, dan sudah aku sanggupi."
+      ],
+      "t_start": 446.72,
+      "t_end": 449.44,
+      "color": "white"
+    },
+    {
+      "chunk": "C32",
+      "speaker": "Nora",
+      "text": "Tugasmu cuma menjaga lilin itu.",
+      "lines": [
+        "Tugasmu cuma menjaga lilin itu."
+      ],
+      "t_start": 449.98,
+      "t_end": 452.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C32",
+      "speaker": "Nora",
+      "text": "Jangan tanya syaratnya.",
+      "lines": [
+        "Jangan tanya syaratnya."
+      ],
+      "t_start": 452.76,
+      "t_end": 454.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C32",
+      "speaker": "Nora",
+      "text": "Percaya saja sama aku.\"",
+      "lines": [
+        "Percaya saja sama aku.\""
+      ],
+      "t_start": 454.9,
+      "t_end": 456.02,
+      "color": "white"
+    },
+    {
+      "chunk": "C33",
+      "speaker": "Nora",
+      "text": "Sari mendesak, \"Syarat apa yang tidak boleh diketahui istri sendiri?",
+      "lines": [
+        "Sari mendesak, \"Syarat apa yang tidak boleh",
+        "diketahui istri sendiri?"
+      ],
+      "t_start": 456.84,
+      "t_end": 460.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C33",
+      "speaker": "Nora",
+      "text": "Kalau memang tidak berbahaya, kenapa aku tidak boleh tidur?",
+      "lines": [
+        "Kalau memang tidak berbahaya, kenapa aku tidak boleh",
+        "tidur?"
+      ],
+      "t_start": 461.6,
+      "t_end": 464.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C33",
+      "speaker": "Nora",
+      "text": "Kenapa apinya tidak boleh padam sendiri?\"",
+      "lines": [
+        "Kenapa apinya tidak boleh padam sendiri?\""
+      ],
+      "t_start": 465.12,
+      "t_end": 466.9,
+      "color": "white"
+    },
+    {
+      "chunk": "C34",
+      "speaker": "Nora",
+      "text": "Setelah diam sejenak, Bambang berkata, \"Karena kalau api itu padam sendiri sebelum aku pulang,",
+      "lines": [
+        "Setelah diam sejenak, Bambang berkata, \"Karena kalau",
+        "api itu padam sendiri sebelum aku pulang,"
+      ],
+      "t_start": 468.7,
+      "t_end": 476.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C34",
+      "speaker": "Nora",
+      "text": "aku tidak akan pernah pulang, Sari.",
+      "lines": [
+        "aku tidak akan pernah pulang, Sari."
+      ],
+      "t_start": 476.48,
+      "t_end": 478.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C34",
+      "speaker": "Nora",
+      "text": "Itu saja yang perlu kamu tahu.",
+      "lines": [
+        "Itu saja yang perlu kamu tahu."
+      ],
+      "t_start": 479.06,
+      "t_end": 480.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C34",
+      "speaker": "Nora",
+      "text": "Jaga apinya.\"",
+      "lines": [
+        "Jaga apinya.\""
+      ],
+      "t_start": 481.56,
+      "t_end": 482.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C35",
+      "speaker": "Nora",
+      "text": "Malam itu Sari menguji aturan itu.",
+      "lines": [
+        "Malam itu Sari menguji aturan itu."
+      ],
+      "t_start": 483.56,
+      "t_end": 486.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C35",
+      "speaker": "Nora",
+      "text": "Jam dua belas, api masih tegak, dan Sari memadamkannya dengan jarinya sendiri.",
+      "lines": [
+        "Jam dua belas, api masih tegak, dan Sari",
+        "memadamkannya dengan jarinya sendiri."
+      ],
+      "t_start": 487.12,
+      "t_end": 492.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C35",
+      "speaker": "Nora",
+      "text": "Bukan karena bergoyang.",
+      "lines": [
+        "Bukan karena bergoyang."
+      ],
+      "t_start": 493.46,
+      "t_end": 494.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C35",
+      "speaker": "Nora",
+      "text": "Karena dia ingin tahu.",
+      "lines": [
+        "Karena dia ingin tahu."
+      ],
+      "t_start": 495.2,
+      "t_end": 496.22,
+      "color": "white"
+    },
+    {
+      "chunk": "C36",
+      "speaker": "Nora",
+      "text": "Tidak sampai semenit, pintu belakang terbuka.",
+      "lines": [
+        "Tidak sampai semenit, pintu belakang terbuka."
+      ],
+      "t_start": 497.02,
+      "t_end": 500.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C36",
+      "speaker": "Nora",
+      "text": "Bambang berdiri di sana, napasnya berat, kain hitamnya kosong.",
+      "lines": [
+        "Bambang berdiri di sana, napasnya berat, kain",
+        "hitamnya kosong."
+      ],
+      "t_start": 501.3,
+      "t_end": 506.26,
+      "color": "white"
+    },
+    {
+      "chunk": "C36",
+      "speaker": "Nora",
+      "text": "Dia menatap baskom itu, lalu menatap istrinya.",
+      "lines": [
+        "Dia menatap baskom itu, lalu menatap istrinya."
+      ],
+      "t_start": 506.98,
+      "t_end": 510.22,
+      "color": "white"
+    },
+    {
+      "chunk": "C37",
+      "speaker": "Nora",
+      "text": "Bambang berkata marah, \"Kamu mau membunuhku?",
+      "lines": [
+        "Bambang berkata marah, \"Kamu mau membunuhku?"
+      ],
+      "t_start": 511.1,
+      "t_end": 514.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C37",
+      "speaker": "Nora",
+      "text": "Kalau kamu padamkan saat api tegak,",
+      "lines": [
+        "Kalau kamu padamkan saat api tegak,"
+      ],
+      "t_start": 515.58,
+      "t_end": 518.12,
+      "color": "white"
+    },
+    {
+      "chunk": "C37",
+      "speaker": "Nora",
+      "text": "aku pulang dengan tangan kosong, dan perjanjiannya tidak batal.",
+      "lines": [
+        "aku pulang dengan tangan kosong, dan perjanjiannya",
+        "tidak batal."
+      ],
+      "t_start": 518.6,
+      "t_end": 522.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C37",
+      "speaker": "Nora",
+      "text": "Besok malam kita ulangi lagi.\"",
+      "lines": [
+        "Besok malam kita ulangi lagi.\""
+      ],
+      "t_start": 523.46,
+      "t_end": 525.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C38",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari menulis, \"Malam itu aku belajar dua hal, Laras.",
+      "lines": [
+        "Dalam suratnya, Sari menulis, \"Malam itu aku belajar",
+        "dua hal, Laras."
+      ],
+      "t_start": 526.28,
+      "t_end": 533.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C38",
+      "speaker": "Nora",
+      "text": "Api yang kupadamkan hanya menarik Bapakmu pulang.",
+      "lines": [
+        "Api yang kupadamkan hanya menarik Bapakmu pulang."
+      ],
+      "t_start": 533.84,
+      "t_end": 536.78,
+      "color": "white"
+    },
+    {
+      "chunk": "C38",
+      "speaker": "Nora",
+      "text": "Tapi api yang padam sendiri...",
+      "lines": [
+        "Tapi api yang padam sendiri..."
+      ],
+      "t_start": 537.26,
+      "t_end": 539.18,
+      "color": "white"
+    },
+    {
+      "chunk": "C38",
+      "speaker": "Nora",
+      "text": "itu yang tidak boleh terjadi.\"",
+      "lines": [
+        "itu yang tidak boleh terjadi.\""
+      ],
+      "t_start": 539.18,
+      "t_end": 541.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C39",
+      "speaker": "Nora",
+      "text": "Malam kelima, warga berjaga lebih banyak.",
+      "lines": [
+        "Malam kelima, warga berjaga lebih banyak."
+      ],
+      "t_start": 542.42,
+      "t_end": 545.56,
+      "color": "white"
+    },
+    {
+      "chunk": "C39",
+      "speaker": "Nora",
+      "text": "Kentongan dipukul tiap jam.",
+      "lines": [
+        "Kentongan dipukul tiap jam."
+      ],
+      "t_start": 546.3,
+      "t_end": 547.9,
+      "color": "white"
+    },
+    {
+      "chunk": "C39",
+      "speaker": "Nora",
+      "text": "Lorong kampung dijaga dua orang bergiliran, dan tidak ada rumah yang lampunya padam.",
+      "lines": [
+        "Lorong kampung dijaga dua orang bergiliran, dan",
+        "tidak ada rumah yang lampunya padam."
+      ],
+      "t_start": 547.9,
+      "t_end": 553.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C40",
+      "speaker": "Nora",
+      "text": "Jam satu malam, untuk pertama kalinya, api lilin Sari bergoyang hebat.",
+      "lines": [
+        "Jam satu malam, untuk pertama kalinya, api lilin",
+        "Sari bergoyang hebat."
+      ],
+      "t_start": 554.66,
+      "t_end": 560.2,
+      "color": "white"
+    },
+    {
+      "chunk": "C40",
+      "speaker": "Nora",
+      "text": "Bukan tertiup angin.",
+      "lines": [
+        "Bukan tertiup angin."
+      ],
+      "t_start": 560.58,
+      "t_end": 561.76,
+      "color": "white"
+    },
+    {
+      "chunk": "C40",
+      "speaker": "Nora",
+      "text": "Jendela tertutup rapat.",
+      "lines": [
+        "Jendela tertutup rapat."
+      ],
+      "t_start": 562.32,
+      "t_end": 563.58,
+      "color": "white"
+    },
+    {
+      "chunk": "C40",
+      "speaker": "Nora",
+      "text": "Api itu miring, seperti ditarik ke satu arah.",
+      "lines": [
+        "Api itu miring, seperti ditarik ke satu arah."
+      ],
+      "t_start": 564.34,
+      "t_end": 567.98,
+      "color": "white"
+    },
+    {
+      "chunk": "C41",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari berkata panik, \"Mas...",
+      "lines": [
+        "Dalam hati, Sari berkata panik, \"Mas..."
+      ],
+      "t_start": 568.78,
+      "t_end": 572.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C41",
+      "speaker": "Nora",
+      "text": "Mas Bambang dalam bahaya.",
+      "lines": [
+        "Mas Bambang dalam bahaya."
+      ],
+      "t_start": 572.68,
+      "t_end": 574.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C41",
+      "speaker": "Nora",
+      "text": "Kata Mas, kalau bergoyang, padamkan.",
+      "lines": [
+        "Kata Mas, kalau bergoyang, padamkan."
+      ],
+      "t_start": 574.94,
+      "t_end": 577.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C41",
+      "speaker": "Nora",
+      "text": "Cepat.",
+      "lines": [
+        "Cepat."
+      ],
+      "t_start": 578.58,
+      "t_end": 579.38,
+      "color": "white"
+    },
+    {
+      "chunk": "C41",
+      "speaker": "Nora",
+      "text": "Tapi tanganku kenapa tidak mau bergerak?",
+      "lines": [
+        "Tapi tanganku kenapa tidak mau bergerak?"
+      ],
+      "t_start": 579.7,
+      "t_end": 581.76,
+      "color": "white"
+    },
+    {
+      "chunk": "C41",
+      "speaker": "Nora",
+      "text": "Ada apa di luar sana?\"",
+      "lines": [
+        "Ada apa di luar sana?\""
+      ],
+      "t_start": 582.28,
+      "t_end": 583.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C42",
+      "speaker": "Nora",
+      "text": "Dari lorong terdengar kentongan dipukul bertalu-talu, dan suara warga berlari.",
+      "lines": [
+        "Dari lorong terdengar kentongan dipukul",
+        "bertalu-talu, dan suara warga berlari."
+      ],
+      "t_start": 584.58,
+      "t_end": 589.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C42",
+      "speaker": "Nora",
+      "text": "Sari berdiri, membuka jendela sedikit, dan melihat halaman rumahnya sendiri.",
+      "lines": [
+        "Sari berdiri, membuka jendela sedikit, dan melihat",
+        "halaman rumahnya sendiri."
+      ],
+      "t_start": 590.14,
+      "t_end": 594.96,
+      "color": "white"
+    },
+    {
+      "chunk": "C43",
+      "speaker": "Nora",
+      "text": "Seekor babi besar melintas di halaman itu.",
+      "lines": [
+        "Seekor babi besar melintas di halaman itu."
+      ],
+      "t_start": 596.56,
+      "t_end": 599.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C43",
+      "speaker": "Nora",
+      "text": "Punggungnya terluka, basah mengkilap kena cahaya bulan.",
+      "lines": [
+        "Punggungnya terluka, basah mengkilap kena cahaya",
+        "bulan."
+      ],
+      "t_start": 600.6,
+      "t_end": 604.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C43",
+      "speaker": "Nora",
+      "text": "Babi itu berhenti, menoleh ke jendela Sari, lalu hilang ke gelap.",
+      "lines": [
+        "Babi itu berhenti, menoleh ke jendela Sari, lalu",
+        "hilang ke gelap."
+      ],
+      "t_start": 605.06,
+      "t_end": 609.82,
+      "color": "white"
+    },
+    {
+      "chunk": "C44",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari bercerita, \"Tanganku akhirnya bergerak.",
+      "lines": [
+        "Dalam suratnya, Sari bercerita, \"Tanganku akhirnya",
+        "bergerak."
+      ],
+      "t_start": 610.62,
+      "t_end": 615.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C44",
+      "speaker": "Nora",
+      "text": "Kupadamkan api itu dengan telapak tanganku sendiri.",
+      "lines": [
+        "Kupadamkan api itu dengan telapak tanganku sendiri."
+      ],
+      "t_start": 615.9,
+      "t_end": 618.46,
+      "color": "white"
+    },
+    {
+      "chunk": "C44",
+      "speaker": "Nora",
+      "text": "Dan tidak lama kemudian, Bapakmu pulang lewat pintu belakang, memegangi punggungnya.\"",
+      "lines": [
+        "Dan tidak lama kemudian, Bapakmu pulang lewat pintu",
+        "belakang, memegangi punggungnya.\""
+      ],
+      "t_start": 619.16,
+      "t_end": 624.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C45",
+      "speaker": "Nora",
+      "text": "Pagi harinya Sari melihat luka itu jelas.",
+      "lines": [
+        "Pagi harinya Sari melihat luka itu jelas."
+      ],
+      "t_start": 625.16,
+      "t_end": 628.7,
+      "color": "white"
+    },
+    {
+      "chunk": "C45",
+      "speaker": "Nora",
+      "text": "Luka memanjang di punggung Bambang,",
+      "lines": [
+        "Luka memanjang di punggung Bambang,"
+      ],
+      "t_start": 629.94,
+      "t_end": 633.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C45",
+      "speaker": "Nora",
+      "text": "persis di tempat yang sama dengan luka babi di halamannya semalam.",
+      "lines": [
+        "persis di tempat yang sama dengan luka babi di",
+        "halamannya semalam."
+      ],
+      "t_start": 634.24,
+      "t_end": 639.54,
+      "color": "white"
+    },
+    {
+      "chunk": "C46",
+      "speaker": "Nora",
+      "text": "Malam keenam, Sari tidak menyalakan lilin itu.",
+      "lines": [
+        "Malam keenam, Sari tidak menyalakan lilin itu."
+      ],
+      "t_start": 640.92,
+      "t_end": 645.02,
+      "color": "white"
+    },
+    {
+      "chunk": "C46",
+      "speaker": "Nora",
+      "text": "Dia duduk di depan baskom kosong,",
+      "lines": [
+        "Dia duduk di depan baskom kosong,"
+      ],
+      "t_start": 645.98,
+      "t_end": 648.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C46",
+      "speaker": "Nora",
+      "text": "menunggu Bambang pulang dari pos ronda, dan bertanya untuk terakhir kalinya.",
+      "lines": [
+        "menunggu Bambang pulang dari pos ronda, dan bertanya",
+        "untuk terakhir kalinya."
+      ],
+      "t_start": 648.98,
+      "t_end": 654.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C47",
+      "speaker": "Nora",
+      "text": "Sari menuntut jawaban, \"Luka di punggungmu itu luka babi semalam, Mas.",
+      "lines": [
+        "Sari menuntut jawaban, \"Luka di punggungmu itu luka",
+        "babi semalam, Mas."
+      ],
+      "t_start": 656.6,
+      "t_end": 662.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C47",
+      "speaker": "Nora",
+      "text": "Aku melihatnya sendiri.",
+      "lines": [
+        "Aku melihatnya sendiri."
+      ],
+      "t_start": 662.72,
+      "t_end": 664.22,
+      "color": "white"
+    },
+    {
+      "chunk": "C47",
+      "speaker": "Nora",
+      "text": "Sekarang jawab aku.",
+      "lines": [
+        "Sekarang jawab aku."
+      ],
+      "t_start": 665.14,
+      "t_end": 666.2,
+      "color": "white"
+    },
+    {
+      "chunk": "C47",
+      "speaker": "Nora",
+      "text": "Apa syarat dari kuncen itu?",
+      "lines": [
+        "Apa syarat dari kuncen itu?"
+      ],
+      "t_start": 666.76,
+      "t_end": 668.6,
+      "color": "white"
+    },
+    {
+      "chunk": "C47",
+      "speaker": "Nora",
+      "text": "Siapa yang kamu janjikan?\"",
+      "lines": [
+        "Siapa yang kamu janjikan?\""
+      ],
+      "t_start": 669.32,
+      "t_end": 670.6,
+      "color": "white"
+    },
+    {
+      "chunk": "C48",
+      "speaker": "Nora",
+      "text": "Bambang akhirnya mengaku, \"Yang paling aku sayangi, Sari.",
+      "lines": [
+        "Bambang akhirnya mengaku, \"Yang paling aku sayangi,",
+        "Sari."
+      ],
+      "t_start": 672.0,
+      "t_end": 677.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C48",
+      "speaker": "Nora",
+      "text": "Itu syaratnya.",
+      "lines": [
+        "Itu syaratnya."
+      ],
+      "t_start": 678.12,
+      "t_end": 679.2,
+      "color": "white"
+    },
+    {
+      "chunk": "C48",
+      "speaker": "Nora",
+      "text": "Kuncen bilang, yang dijanjikan harus yang paling disayangi,",
+      "lines": [
+        "Kuncen bilang, yang dijanjikan harus yang paling",
+        "disayangi,"
+      ],
+      "t_start": 679.2,
+      "t_end": 684.76,
+      "color": "white"
+    },
+    {
+      "chunk": "C48",
+      "speaker": "Nora",
+      "text": "kalau tidak, kain hitam ini tidak akan bekerja.",
+      "lines": [
+        "kalau tidak, kain hitam ini tidak akan bekerja."
+      ],
+      "t_start": 685.32,
+      "t_end": 688.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C48",
+      "speaker": "Nora",
+      "text": "Aku menandatangani janji itu dengan menyebut namanya, Sari.",
+      "lines": [
+        "Aku menandatangani janji itu dengan menyebut",
+        "namanya, Sari."
+      ],
+      "t_start": 689.36,
+      "t_end": 693.74,
+      "color": "white"
+    },
+    {
+      "chunk": "C48",
+      "speaker": "Nora",
+      "text": "Nama Laras.\"",
+      "lines": [
+        "Nama Laras.\""
+      ],
+      "t_start": 694.28,
+      "t_end": 695.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C49",
+      "speaker": "Nora",
+      "text": "Sari berkata gemetar, \"Yang paling kamu sayangi...",
+      "lines": [
+        "Sari berkata gemetar, \"Yang paling kamu sayangi..."
+      ],
+      "t_start": 696.28,
+      "t_end": 700.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C49",
+      "speaker": "Nora",
+      "text": "Mas.",
+      "lines": [
+        "Mas."
+      ],
+      "t_start": 701.24,
+      "t_end": 702.04,
+      "color": "white"
+    },
+    {
+      "chunk": "C49",
+      "speaker": "Nora",
+      "text": "Jangan bilang.",
+      "lines": [
+        "Jangan bilang."
+      ],
+      "t_start": 702.36,
+      "t_end": 703.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C49",
+      "speaker": "Nora",
+      "text": "Jangan bilang itu Laras.",
+      "lines": [
+        "Jangan bilang itu Laras."
+      ],
+      "t_start": 703.26,
+      "t_end": 704.76,
+      "color": "white"
+    },
+    {
+      "chunk": "C49",
+      "speaker": "Nora",
+      "text": "Bilang sama aku itu bukan anak kita.",
+      "lines": [
+        "Bilang sama aku itu bukan anak kita."
+      ],
+      "t_start": 705.26,
+      "t_end": 707.32,
+      "color": "white"
+    },
+    {
+      "chunk": "C49",
+      "speaker": "Nora",
+      "text": "Bilang sekarang, Mas.\"",
+      "lines": [
+        "Bilang sekarang, Mas.\""
+      ],
+      "t_start": 707.94,
+      "t_end": 708.98,
+      "color": "white"
+    },
+    {
+      "chunk": "C50",
+      "speaker": "Nora",
+      "text": "Bambang melanjutkan pengakuannya, \"Malam ketujuh, sebelum fajar, dia akan ditagih.",
+      "lines": [
+        "Bambang melanjutkan pengakuannya, \"Malam ketujuh,",
+        "sebelum fajar, dia akan ditagih."
+      ],
+      "t_start": 709.78,
+      "t_end": 717.9,
+      "color": "white"
+    },
+    {
+      "chunk": "C50",
+      "speaker": "Nora",
+      "text": "Aku pikir kita bisa berhenti sebelum itu.",
+      "lines": [
+        "Aku pikir kita bisa berhenti sebelum itu."
+      ],
+      "t_start": 718.56,
+      "t_end": 720.76,
+      "color": "white"
+    },
+    {
+      "chunk": "C50",
+      "speaker": "Nora",
+      "text": "Aku pikir tujuh malam cukup untuk membayar semua utang kita,",
+      "lines": [
+        "Aku pikir tujuh malam cukup untuk membayar semua",
+        "utang kita,"
+      ],
+      "t_start": 721.44,
+      "t_end": 724.8,
+      "color": "white"
+    },
+    {
+      "chunk": "C50",
+      "speaker": "Nora",
+      "text": "lalu kita berhenti, dan tidak ada yang perlu tahu syaratnya.\"",
+      "lines": [
+        "lalu kita berhenti, dan tidak ada yang perlu tahu",
+        "syaratnya.\""
+      ],
+      "t_start": 725.46,
+      "t_end": 728.78,
+      "color": "white"
+    },
+    {
+      "chunk": "C51",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari menulis,",
+      "lines": [
+        "Dalam suratnya, Sari menulis,"
+      ],
+      "t_start": 729.58,
+      "t_end": 732.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C51",
+      "speaker": "Nora",
+      "text": "\"Jadi selama ini aku menjaga lilin, supaya anakku sendiri yang diambil?",
+      "lines": [
+        "\"Jadi selama ini aku menjaga lilin, supaya anakku",
+        "sendiri yang diambil?"
+      ],
+      "t_start": 733.52,
+      "t_end": 738.7,
+      "color": "white"
+    },
+    {
+      "chunk": "C51",
+      "speaker": "Nora",
+      "text": "Enam malam aku duduk di depan baskom ini, Laras.",
+      "lines": [
+        "Enam malam aku duduk di depan baskom ini, Laras."
+      ],
+      "t_start": 739.9,
+      "t_end": 743.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C51",
+      "speaker": "Nora",
+      "text": "Enam malam aku ikut membunuhnya.\"",
+      "lines": [
+        "Enam malam aku ikut membunuhnya.\""
+      ],
+      "t_start": 743.82,
+      "t_end": 746.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C52",
+      "speaker": "Nora",
+      "text": "Bambang berkata, \"Kalau janji itu tidak dipenuhi, nyawaku yang jadi gantinya, Sari.",
+      "lines": [
+        "Bambang berkata, \"Kalau janji itu tidak dipenuhi,",
+        "nyawaku yang jadi gantinya, Sari."
+      ],
+      "t_start": 747.78,
+      "t_end": 753.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C52",
+      "speaker": "Nora",
+      "text": "Itu kata kuncen.",
+      "lines": [
+        "Itu kata kuncen."
+      ],
+      "t_start": 754.52,
+      "t_end": 755.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C52",
+      "speaker": "Nora",
+      "text": "Jadi malam ketujuh nanti, jaga apinya.",
+      "lines": [
+        "Jadi malam ketujuh nanti, jaga apinya."
+      ],
+      "t_start": 755.5,
+      "t_end": 759.02,
+      "color": "white"
+    },
+    {
+      "chunk": "C52",
+      "speaker": "Nora",
+      "text": "Apa pun yang terjadi, jaga apinya.",
+      "lines": [
+        "Apa pun yang terjadi, jaga apinya."
+      ],
+      "t_start": 759.02,
+      "t_end": 761.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C52",
+      "speaker": "Nora",
+      "text": "Kalau apinya tegak sampai fajar, mungkin dia hanya mengambil uangnya saja.",
+      "lines": [
+        "Kalau apinya tegak sampai fajar, mungkin dia hanya",
+        "mengambil uangnya saja."
+      ],
+      "t_start": 761.98,
+      "t_end": 766.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C52",
+      "speaker": "Nora",
+      "text": "Mungkin.\"",
+      "lines": [
+        "Mungkin.\""
+      ],
+      "t_start": 766.76,
+      "t_end": 767.56,
+      "color": "white"
+    },
+    {
+      "chunk": "C53",
+      "speaker": "Nora",
+      "text": "Sari menjawab tegas, \"Tidak.",
+      "lines": [
+        "Sari menjawab tegas, \"Tidak."
+      ],
+      "t_start": 768.42,
+      "t_end": 771.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C53",
+      "speaker": "Nora",
+      "text": "Malam ketujuh nanti, aku yang memutuskan.",
+      "lines": [
+        "Malam ketujuh nanti, aku yang memutuskan."
+      ],
+      "t_start": 771.62,
+      "t_end": 773.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C53",
+      "speaker": "Nora",
+      "text": "Bukan kuncen itu, bukan kain hitam itu.",
+      "lines": [
+        "Bukan kuncen itu, bukan kain hitam itu."
+      ],
+      "t_start": 774.38,
+      "t_end": 776.82,
+      "color": "white"
+    },
+    {
+      "chunk": "C53",
+      "speaker": "Nora",
+      "text": "Aku ibunya, Mas.",
+      "lines": [
+        "Aku ibunya, Mas."
+      ],
+      "t_start": 777.36,
+      "t_end": 778.6,
+      "color": "white"
+    },
+    {
+      "chunk": "C53",
+      "speaker": "Nora",
+      "text": "Aku yang memutuskan siapa yang pulang.\"",
+      "lines": [
+        "Aku yang memutuskan siapa yang pulang.\""
+      ],
+      "t_start": 779.08,
+      "t_end": 781.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C54",
+      "speaker": "Nora",
+      "text": "Malam itu juga Sari mencoba membakar kain hitam itu di dapur.",
+      "lines": [
+        "Malam itu juga Sari mencoba membakar kain hitam itu",
+        "di dapur."
+      ],
+      "t_start": 781.86,
+      "t_end": 787.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C54",
+      "speaker": "Nora",
+      "text": "Apinya tidak mau menyentuh kain itu.",
+      "lines": [
+        "Apinya tidak mau menyentuh kain itu."
+      ],
+      "t_start": 787.88,
+      "t_end": 789.8,
+      "color": "white"
+    },
+    {
+      "chunk": "C54",
+      "speaker": "Nora",
+      "text": "Kain itu tetap dingin, seperti baru diangkat dari air.",
+      "lines": [
+        "Kain itu tetap dingin, seperti baru diangkat dari",
+        "air."
+      ],
+      "t_start": 790.54,
+      "t_end": 794.04,
+      "color": "white"
+    },
+    {
+      "chunk": "C55",
+      "speaker": "Nora",
+      "text": "Malam ketujuh.",
+      "lines": [
+        "Malam ketujuh."
+      ],
+      "t_start": 795.16,
+      "t_end": 796.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C55",
+      "speaker": "Nora",
+      "text": "Jam sebelas, Sari menyalakan lilin itu untuk terakhir kalinya.",
+      "lines": [
+        "Jam sebelas, Sari menyalakan lilin itu untuk",
+        "terakhir kalinya."
+      ],
+      "t_start": 797.34,
+      "t_end": 801.24,
+      "color": "white"
+    },
+    {
+      "chunk": "C55",
+      "speaker": "Nora",
+      "text": "Tangannya tenang.",
+      "lines": [
+        "Tangannya tenang."
+      ],
+      "t_start": 802.14,
+      "t_end": 803.08,
+      "color": "white"
+    },
+    {
+      "chunk": "C55",
+      "speaker": "Nora",
+      "text": "Terlalu tenang, untuk seorang ibu yang tahu apa yang akan ditagih sebelum fajar.",
+      "lines": [
+        "Terlalu tenang, untuk seorang ibu yang tahu apa yang",
+        "akan ditagih sebelum fajar."
+      ],
+      "t_start": 803.86,
+      "t_end": 808.94,
+      "color": "white"
+    },
+    {
+      "chunk": "C56",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari berkata, \"Kalau api ini tegak sampai fajar, Laras yang diambil.",
+      "lines": [
+        "Dalam hati, Sari berkata, \"Kalau api ini tegak",
+        "sampai fajar, Laras yang diambil."
+      ],
+      "t_start": 809.74,
+      "t_end": 817.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C56",
+      "speaker": "Nora",
+      "text": "Kalau kupadamkan, Bapakmu pulang, dan besok malam semuanya terulang lagi.",
+      "lines": [
+        "Kalau kupadamkan, Bapakmu pulang, dan besok malam",
+        "semuanya terulang lagi."
+      ],
+      "t_start": 817.86,
+      "t_end": 822.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C56",
+      "speaker": "Nora",
+      "text": "Jadi malam ini, aku menunggu.\"",
+      "lines": [
+        "Jadi malam ini, aku menunggu.\""
+      ],
+      "t_start": 823.7,
+      "t_end": 826.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C57",
+      "speaker": "Nora",
+      "text": "Lewat tengah malam, kentongan mulai dipukul dari ujung kampung.",
+      "lines": [
+        "Lewat tengah malam, kentongan mulai dipukul dari",
+        "ujung kampung."
+      ],
+      "t_start": 827.08,
+      "t_end": 830.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C57",
+      "speaker": "Nora",
+      "text": "Makin lama makin dekat.",
+      "lines": [
+        "Makin lama makin dekat."
+      ],
+      "t_start": 831.22,
+      "t_end": 832.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C57",
+      "speaker": "Nora",
+      "text": "Api lilin Sari mulai miring, pelan, lalu bergoyang tidak stabil.",
+      "lines": [
+        "Api lilin Sari mulai miring, pelan, lalu bergoyang",
+        "tidak stabil."
+      ],
+      "t_start": 833.26,
+      "t_end": 837.96,
+      "color": "white"
+    },
+    {
+      "chunk": "C58",
+      "speaker": "Nora",
+      "text": "Serangga di luar berhenti.",
+      "lines": [
+        "Serangga di luar berhenti."
+      ],
+      "t_start": 839.56,
+      "t_end": 841.2,
+      "color": "white"
+    },
+    {
+      "chunk": "C58",
+      "speaker": "Nora",
+      "text": "Sunyi sekali.",
+      "lines": [
+        "Sunyi sekali."
+      ],
+      "t_start": 841.86,
+      "t_end": 843.14,
+      "color": "white"
+    },
+    {
+      "chunk": "C58",
+      "speaker": "Nora",
+      "text": "Dari jendela, di halaman yang gelap, bayangan babi besar itu berhenti bergerak.",
+      "lines": [
+        "Dari jendela, di halaman yang gelap, bayangan babi",
+        "besar itu berhenti bergerak."
+      ],
+      "t_start": 844.26,
+      "t_end": 849.96,
+      "color": "white"
+    },
+    {
+      "chunk": "C58",
+      "speaker": "Nora",
+      "text": "Dia menatap ke arah rumah Sari, lama sekali,",
+      "lines": [
+        "Dia menatap ke arah rumah Sari, lama sekali,"
+      ],
+      "t_start": 850.48,
+      "t_end": 853.72,
+      "color": "white"
+    },
+    {
+      "chunk": "C58",
+      "speaker": "Nora",
+      "text": "seperti menunggu keputusan dari dalam rumah itu sendiri.",
+      "lines": [
+        "seperti menunggu keputusan dari dalam rumah itu",
+        "sendiri."
+      ],
+      "t_start": 854.18,
+      "t_end": 856.74,
+      "color": "white"
+    },
+    {
+      "chunk": "C59",
+      "speaker": "Nora",
+      "text": "Dalam hati, Sari memohon, \"Dia melihatku.",
+      "lines": [
+        "Dalam hati, Sari memohon, \"Dia melihatku."
+      ],
+      "t_start": 857.68,
+      "t_end": 861.6,
+      "color": "white"
+    },
+    {
+      "chunk": "C59",
+      "speaker": "Nora",
+      "text": "Dia tahu aku di sini, di depan baskom ini.",
+      "lines": [
+        "Dia tahu aku di sini, di depan baskom ini."
+      ],
+      "t_start": 862.42,
+      "t_end": 865.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C59",
+      "speaker": "Nora",
+      "text": "Mas, kenapa kamu berhenti?",
+      "lines": [
+        "Mas, kenapa kamu berhenti?"
+      ],
+      "t_start": 865.06,
+      "t_end": 867.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C59",
+      "speaker": "Nora",
+      "text": "Lari, Mas.",
+      "lines": [
+        "Lari, Mas."
+      ],
+      "t_start": 868.6,
+      "t_end": 869.4,
+      "color": "white"
+    },
+    {
+      "chunk": "C59",
+      "speaker": "Nora",
+      "text": "Warga sudah dekat sekali.\"",
+      "lines": [
+        "Warga sudah dekat sekali.\""
+      ],
+      "t_start": 869.78,
+      "t_end": 870.98,
+      "color": "white"
+    },
+    {
+      "chunk": "C60",
+      "speaker": "Nora",
+      "text": "Api itu bergoyang hebat sekarang, miring sampai hampir menyentuh air.",
+      "lines": [
+        "Api itu bergoyang hebat sekarang, miring sampai",
+        "hampir menyentuh air."
+      ],
+      "t_start": 872.1,
+      "t_end": 876.24,
+      "color": "white"
+    },
+    {
+      "chunk": "C60",
+      "speaker": "Nora",
+      "text": "Aturannya jelas: padamkan, dan Bambang pulang selamat.",
+      "lines": [
+        "Aturannya jelas: padamkan, dan Bambang pulang",
+        "selamat."
+      ],
+      "t_start": 877.34,
+      "t_end": 881.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C60",
+      "speaker": "Nora",
+      "text": "Sari mengangkat tangannya ke atas api,",
+      "lines": [
+        "Sari mengangkat tangannya ke atas api,"
+      ],
+      "t_start": 882.0,
+      "t_end": 884.04,
+      "color": "white"
+    },
+    {
+      "chunk": "C60",
+      "speaker": "Nora",
+      "text": "persis seperti enam malam sebelumnya, persis seperti yang selalu dia lakukan.",
+      "lines": [
+        "persis seperti enam malam sebelumnya, persis seperti",
+        "yang selalu dia lakukan."
+      ],
+      "t_start": 884.44,
+      "t_end": 888.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C61",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari menulis, \"Tanganku gemetar di atas api itu, Laras.",
+      "lines": [
+        "Dalam suratnya, Sari menulis, \"Tanganku gemetar di",
+        "atas api itu, Laras."
+      ],
+      "t_start": 889.46,
+      "t_end": 896.2,
+      "color": "white"
+    },
+    {
+      "chunk": "C61",
+      "speaker": "Nora",
+      "text": "Satu gerakan saja, Bapakmu pulang.",
+      "lines": [
+        "Satu gerakan saja, Bapakmu pulang."
+      ],
+      "t_start": 896.9,
+      "t_end": 899.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C61",
+      "speaker": "Nora",
+      "text": "Satu gerakan saja...",
+      "lines": [
+        "Satu gerakan saja..."
+      ],
+      "t_start": 900.28,
+      "t_end": 901.66,
+      "color": "white"
+    },
+    {
+      "chunk": "C61",
+      "speaker": "Nora",
+      "text": "dan kamu yang diambil sebelum fajar.\"",
+      "lines": [
+        "dan kamu yang diambil sebelum fajar.\""
+      ],
+      "t_start": 902.04,
+      "t_end": 904.9,
+      "color": "white"
+    },
+    {
+      "chunk": "C62",
+      "speaker": "Nora",
+      "text": "Tangan itu berhenti.",
+      "lines": [
+        "Tangan itu berhenti."
+      ],
+      "t_start": 907.7,
+      "t_end": 909.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C62",
+      "speaker": "Nora",
+      "text": "Lalu ditarik kembali, pelan-pelan, ke pangkuannya.",
+      "lines": [
+        "Lalu ditarik kembali, pelan-pelan, ke pangkuannya."
+      ],
+      "t_start": 909.96,
+      "t_end": 913.72,
+      "color": "white"
+    },
+    {
+      "chunk": "C62",
+      "speaker": "Nora",
+      "text": "Sari menatap api itu, dan untuk pertama kalinya dalam tujuh malam, dia tidak menjaganya.",
+      "lines": [
+        "Sari menatap api itu, dan untuk pertama kalinya",
+        "dalam tujuh malam, dia tidak menjaganya."
+      ],
+      "t_start": 914.38,
+      "t_end": 921.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C63",
+      "speaker": "Nora",
+      "text": "Hening.",
+      "lines": [
+        "Hening."
+      ],
+      "t_start": 922.5,
+      "t_end": 923.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C63",
+      "speaker": "Nora",
+      "text": "Kentongan berhenti.",
+      "lines": [
+        "Kentongan berhenti."
+      ],
+      "t_start": 924.3,
+      "t_end": 925.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C63",
+      "speaker": "Nora",
+      "text": "Lalu api lilin itu",
+      "lines": [
+        "Lalu api lilin itu"
+      ],
+      "t_start": 926.1,
+      "t_end": 927.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C63",
+      "speaker": "Nora",
+      "text": "padam sendiri, di tengah baskom air, tanpa ditiup siapa pun.",
+      "lines": [
+        "padam sendiri, di tengah baskom air, tanpa ditiup",
+        "siapa pun."
+      ],
+      "t_start": 929.18,
+      "t_end": 933.06,
+      "color": "white"
+    },
+    {
+      "chunk": "C63",
+      "speaker": "Nora",
+      "text": "Rumah itu gelap total.",
+      "lines": [
+        "Rumah itu gelap total."
+      ],
+      "t_start": 933.06,
+      "t_end": 934.24,
+      "color": "white"
+    },
+    {
+      "chunk": "C64",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari menulis, \"Malam itu aku memilihmu, Laras.",
+      "lines": [
+        "Dalam suratnya, Sari menulis, \"Malam itu aku",
+        "memilihmu, Laras."
+      ],
+      "t_start": 935.44,
+      "t_end": 940.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C64",
+      "speaker": "Nora",
+      "text": "Bukan karena aku tidak sayang Bapakmu.",
+      "lines": [
+        "Bukan karena aku tidak sayang Bapakmu."
+      ],
+      "t_start": 940.92,
+      "t_end": 943.18,
+      "color": "white"
+    },
+    {
+      "chunk": "C64",
+      "speaker": "Nora",
+      "text": "Tapi karena tidak ada ibu yang boleh menjaga lilin untuk kematian anaknya sendiri.",
+      "lines": [
+        "Tapi karena tidak ada ibu yang boleh menjaga lilin",
+        "untuk kematian anaknya sendiri."
+      ],
+      "t_start": 943.68,
+      "t_end": 948.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C64",
+      "speaker": "Nora",
+      "text": "Maafkan Ibu, Laras.",
+      "lines": [
+        "Maafkan Ibu, Laras."
+      ],
+      "t_start": 948.84,
+      "t_end": 951.08,
+      "color": "white"
+    },
+    {
+      "chunk": "C64",
+      "speaker": "Nora",
+      "text": "Malam itu Ibu memilih, dan Ibu akan menanggungnya seumur hidup.\"",
+      "lines": [
+        "Malam itu Ibu memilih, dan Ibu akan menanggungnya",
+        "seumur hidup.\""
+      ],
+      "t_start": 951.68,
+      "t_end": 955.62,
+      "color": "white"
+    },
+    {
+      "chunk": "C65",
+      "speaker": "Nora",
+      "text": "Fajar datang.",
+      "lines": [
+        "Fajar datang."
+      ],
+      "t_start": 956.42,
+      "t_end": 957.54,
+      "color": "white"
+    },
+    {
+      "chunk": "C65",
+      "speaker": "Nora",
+      "text": "Pintu belakang tidak terbuka.",
+      "lines": [
+        "Pintu belakang tidak terbuka."
+      ],
+      "t_start": 958.12,
+      "t_end": 959.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C65",
+      "speaker": "Nora",
+      "text": "Bambang tidak pulang malam itu, dan tidak pulang malam-malam berikutnya.",
+      "lines": [
+        "Bambang tidak pulang malam itu, dan tidak pulang",
+        "malam-malam berikutnya."
+      ],
+      "t_start": 960.7,
+      "t_end": 965.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C65",
+      "speaker": "Nora",
+      "text": "Warga hanya menemukan kain hitam di selokan ujung kampung,",
+      "lines": [
+        "Warga hanya menemukan kain hitam di selokan ujung",
+        "kampung,"
+      ],
+      "t_start": 965.76,
+      "t_end": 969.12,
+      "color": "white"
+    },
+    {
+      "chunk": "C65",
+      "speaker": "Nora",
+      "text": "tersangkut di lumpur, seperti ditinggalkan pemiliknya yang berlari.",
+      "lines": [
+        "tersangkut di lumpur, seperti ditinggalkan",
+        "pemiliknya yang berlari."
+      ],
+      "t_start": 969.6,
+      "t_end": 973.64,
+      "color": "white"
+    },
+    {
+      "chunk": "C66",
+      "speaker": "Nora",
+      "text": "Di dalam kain hitam itu masih ada uang, basah, berlumpur.",
+      "lines": [
+        "Di dalam kain hitam itu masih ada uang, basah,",
+        "berlumpur."
+      ],
+      "t_start": 974.44,
+      "t_end": 979.52,
+      "color": "white"
+    },
+    {
+      "chunk": "C66",
+      "speaker": "Nora",
+      "text": "Tidak ada yang berani menyentuhnya.",
+      "lines": [
+        "Tidak ada yang berani menyentuhnya."
+      ],
+      "t_start": 980.26,
+      "t_end": 981.7,
+      "color": "white"
+    },
+    {
+      "chunk": "C66",
+      "speaker": "Nora",
+      "text": "Warga menguburnya di tanah kosong, jauh dari rumah-rumah mereka,",
+      "lines": [
+        "Warga menguburnya di tanah kosong, jauh dari",
+        "rumah-rumah mereka,"
+      ],
+      "t_start": 982.46,
+      "t_end": 985.8,
+      "color": "white"
+    },
+    {
+      "chunk": "C66",
+      "speaker": "Nora",
+      "text": "dan malam itu tidak ada satu pun warga yang berani berjaga sendirian.",
+      "lines": [
+        "dan malam itu tidak ada satu pun warga yang berani",
+        "berjaga sendirian."
+      ],
+      "t_start": 986.62,
+      "t_end": 991.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C67",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari mengaku, \"Sebelum kain itu dikubur warga,",
+      "lines": [
+        "Dalam suratnya, Sari mengaku, \"Sebelum kain itu",
+        "dikubur warga,"
+      ],
+      "t_start": 992.48,
+      "t_end": 997.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C67",
+      "speaker": "Nora",
+      "text": "kuambil selembar dari lipatannya, Laras.",
+      "lines": [
+        "kuambil selembar dari lipatannya, Laras."
+      ],
+      "t_start": 998.54,
+      "t_end": 1001.24,
+      "color": "white"
+    },
+    {
+      "chunk": "C67",
+      "speaker": "Nora",
+      "text": "Bukan untuk dipakai.",
+      "lines": [
+        "Bukan untuk dipakai."
+      ],
+      "t_start": 1001.72,
+      "t_end": 1002.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C67",
+      "speaker": "Nora",
+      "text": "Untuk bukti, kalau suatu hari kamu bertanya kenapa Bapakmu tidak pernah pulang,",
+      "lines": [
+        "Untuk bukti, kalau suatu hari kamu bertanya kenapa",
+        "Bapakmu tidak pernah pulang,"
+      ],
+      "t_start": 1003.44,
+      "t_end": 1008.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C67",
+      "speaker": "Nora",
+      "text": "dan kenapa Ibu tidak pernah berani menjawabnya dengan jujur.\"",
+      "lines": [
+        "dan kenapa Ibu tidak pernah berani menjawabnya",
+        "dengan jujur.\""
+      ],
+      "t_start": 1009.4,
+      "t_end": 1012.36,
+      "color": "white"
+    },
+    {
+      "chunk": "C68",
+      "speaker": "Nora",
+      "text": "Sari melanjutkan dalam suratnya, \"Uang yang tersisa di rumah,",
+      "lines": [
+        "Sari melanjutkan dalam suratnya, \"Uang yang tersisa",
+        "di rumah,"
+      ],
+      "t_start": 1013.16,
+      "t_end": 1017.52,
+      "color": "white"
+    },
+    {
+      "chunk": "C68",
+      "speaker": "Nora",
+      "text": "kukembalikan diam-diam ke rumah-rumah yang kehilangan.",
+      "lines": [
+        "kukembalikan diam-diam ke rumah-rumah yang",
+        "kehilangan."
+      ],
+      "t_start": 1018.18,
+      "t_end": 1020.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C68",
+      "speaker": "Nora",
+      "text": "Tidak semua kembali, Laras.",
+      "lines": [
+        "Tidak semua kembali, Laras."
+      ],
+      "t_start": 1020.88,
+      "t_end": 1023.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C68",
+      "speaker": "Nora",
+      "text": "Tapi aku tidak mau menyimpan satu rupiah pun lagi.",
+      "lines": [
+        "Tapi aku tidak mau menyimpan satu rupiah pun lagi."
+      ],
+      "t_start": 1023.48,
+      "t_end": 1026.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C68",
+      "speaker": "Nora",
+      "text": "Uang itu bukan rezeki, Laras.",
+      "lines": [
+        "Uang itu bukan rezeki, Laras."
+      ],
+      "t_start": 1027.48,
+      "t_end": 1029.24,
+      "color": "white"
+    },
+    {
+      "chunk": "C68",
+      "speaker": "Nora",
+      "text": "Uang itu utang yang ditagih dari rumah kita.\"",
+      "lines": [
+        "Uang itu utang yang ditagih dari rumah kita.\""
+      ],
+      "t_start": 1029.7,
+      "t_end": 1032.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C69",
+      "speaker": "Nora",
+      "text": "Seminggu kemudian, Sari pergi dari kampung itu membawa Laras.",
+      "lines": [
+        "Seminggu kemudian, Sari pergi dari kampung itu",
+        "membawa Laras."
+      ],
+      "t_start": 1033.6,
+      "t_end": 1037.48,
+      "color": "white"
+    },
+    {
+      "chunk": "C69",
+      "speaker": "Nora",
+      "text": "Rumah kecil itu ditinggalkan kosong,",
+      "lines": [
+        "Rumah kecil itu ditinggalkan kosong,"
+      ],
+      "t_start": 1038.02,
+      "t_end": 1039.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C69",
+      "speaker": "Nora",
+      "text": "perabotnya dibiarkan, baskomnya tetap di lantai ruang tengah,",
+      "lines": [
+        "perabotnya dibiarkan, baskomnya tetap di lantai",
+        "ruang tengah,"
+      ],
+      "t_start": 1040.3,
+      "t_end": 1043.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C69",
+      "speaker": "Nora",
+      "text": "seperti menunggu seseorang duduk lagi di depannya, menjaga api yang sudah tidak ada.",
+      "lines": [
+        "seperti menunggu seseorang duduk lagi di depannya,",
+        "menjaga api yang sudah tidak ada."
+      ],
+      "t_start": 1044.16,
+      "t_end": 1049.14,
+      "color": "white"
+    },
+    {
+      "chunk": "C70",
+      "speaker": "Nora",
+      "text": "Bertahun-tahun surat itu tidak pernah dikirim.",
+      "lines": [
+        "Bertahun-tahun surat itu tidak pernah dikirim."
+      ],
+      "t_start": 1049.98,
+      "t_end": 1052.4,
+      "color": "white"
+    },
+    {
+      "chunk": "C70",
+      "speaker": "Nora",
+      "text": "Sari menyimpannya di dalam amplop cokelat, bersama kain hitam yang dilipat rapi,",
+      "lines": [
+        "Sari menyimpannya di dalam amplop cokelat, bersama",
+        "kain hitam yang dilipat rapi,"
+      ],
+      "t_start": 1052.88,
+      "t_end": 1057.72,
+      "color": "white"
+    },
+    {
+      "chunk": "C70",
+      "speaker": "Nora",
+      "text": "sampai Laras dewasa dan membukanya sendiri, bertahun-tahun kemudian,",
+      "lines": [
+        "sampai Laras dewasa dan membukanya sendiri,",
+        "bertahun-tahun kemudian,"
+      ],
+      "t_start": 1058.06,
+      "t_end": 1062.52,
+      "color": "white"
+    },
+    {
+      "chunk": "C70",
+      "speaker": "Nora",
+      "text": "jauh dari kampung itu, jauh dari Gunung Kawi.",
+      "lines": [
+        "jauh dari kampung itu, jauh dari Gunung Kawi."
+      ],
+      "t_start": 1062.98,
+      "t_end": 1065.9,
+      "color": "white"
+    },
+    {
+      "chunk": "C71",
+      "speaker": "Nora",
+      "text": "Laras dewasa kembali ke kampung itu, dan masuk ke rumah kosong peninggalan orang tuanya.",
+      "lines": [
+        "Laras dewasa kembali ke kampung itu, dan masuk ke",
+        "rumah kosong peninggalan orang tuanya."
+      ],
+      "t_start": 1066.84,
+      "t_end": 1071.68,
+      "color": "white"
+    },
+    {
+      "chunk": "C71",
+      "speaker": "Nora",
+      "text": "Perabotnya masih sama.",
+      "lines": [
+        "Perabotnya masih sama."
+      ],
+      "t_start": 1072.3,
+      "t_end": 1073.34,
+      "color": "white"
+    },
+    {
+      "chunk": "C71",
+      "speaker": "Nora",
+      "text": "Dan di lantai ruang tengah, baskom itu masih ada, berdebu,",
+      "lines": [
+        "Dan di lantai ruang tengah, baskom itu masih ada,",
+        "berdebu,"
+      ],
+      "t_start": 1073.92,
+      "t_end": 1077.86,
+      "color": "white"
+    },
+    {
+      "chunk": "C71",
+      "speaker": "Nora",
+      "text": "kering, persis di tempat ibunya dulu duduk tujuh malam berturut-turut.",
+      "lines": [
+        "kering, persis di tempat ibunya dulu duduk tujuh",
+        "malam berturut-turut."
+      ],
+      "t_start": 1078.3,
+      "t_end": 1081.88,
+      "color": "white"
+    },
+    {
+      "chunk": "C72",
+      "speaker": "Nora",
+      "text": "Laras berkata pelan, \"Ibu...",
+      "lines": [
+        "Laras berkata pelan, \"Ibu..."
+      ],
+      "t_start": 1083.06,
+      "t_end": 1085.38,
+      "color": "white"
+    },
+    {
+      "chunk": "C72",
+      "speaker": "Nora",
+      "text": "jadi ini baskomnya.",
+      "lines": [
+        "jadi ini baskomnya."
+      ],
+      "t_start": 1086.0,
+      "t_end": 1087.18,
+      "color": "white"
+    },
+    {
+      "chunk": "C72",
+      "speaker": "Nora",
+      "text": "Tujuh malam Ibu duduk di sini, menjaga api ini, supaya aku tetap hidup.",
+      "lines": [
+        "Tujuh malam Ibu duduk di sini, menjaga api ini,",
+        "supaya aku tetap hidup."
+      ],
+      "t_start": 1087.8,
+      "t_end": 1092.24,
+      "color": "white"
+    },
+    {
+      "chunk": "C72",
+      "speaker": "Nora",
+      "text": "Ibu duduk di sini sendirian, tujuh malam, dan tidak ada yang menjaga Ibu.\"",
+      "lines": [
+        "Ibu duduk di sini sendirian, tujuh malam, dan tidak",
+        "ada yang menjaga Ibu.\""
+      ],
+      "t_start": 1092.8,
+      "t_end": 1097.3,
+      "color": "white"
+    },
+    {
+      "chunk": "C73",
+      "speaker": "Nora",
+      "text": "Malam itu Laras menginap di rumah kosong itu.",
+      "lines": [
+        "Malam itu Laras menginap di rumah kosong itu."
+      ],
+      "t_start": 1098.24,
+      "t_end": 1100.54,
+      "color": "white"
+    },
+    {
+      "chunk": "C73",
+      "speaker": "Nora",
+      "text": "Dia tidak menyalakan lilin apa pun.",
+      "lines": [
+        "Dia tidak menyalakan lilin apa pun."
+      ],
+      "t_start": 1100.96,
+      "t_end": 1102.74,
+      "color": "white"
+    },
+    {
+      "chunk": "C73",
+      "speaker": "Nora",
+      "text": "Dia tidur di kamar belakang, dan membiarkan ruang tengah gelap seperti adanya,",
+      "lines": [
+        "Dia tidur di kamar belakang, dan membiarkan ruang",
+        "tengah gelap seperti adanya,"
+      ],
+      "t_start": 1102.74,
+      "t_end": 1107.38,
+      "color": "white"
+    },
+    {
+      "chunk": "C73",
+      "speaker": "Nora",
+      "text": "hanya baskom kering itu yang tertinggal di lantai, diam, tidak menyala.",
+      "lines": [
+        "hanya baskom kering itu yang tertinggal di lantai,",
+        "diam, tidak menyala."
+      ],
+      "t_start": 1107.78,
+      "t_end": 1111.96,
+      "color": "white"
+    },
+    {
+      "chunk": "C74",
+      "speaker": "Nora",
+      "text": "Tengah malam, Laras terbangun.",
+      "lines": [
+        "Tengah malam, Laras terbangun."
+      ],
+      "t_start": 1114.26,
+      "t_end": 1116.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C74",
+      "speaker": "Nora",
+      "text": "Bukan karena suara.",
+      "lines": [
+        "Bukan karena suara."
+      ],
+      "t_start": 1116.76,
+      "t_end": 1117.84,
+      "color": "white"
+    },
+    {
+      "chunk": "C74",
+      "speaker": "Nora",
+      "text": "Karena sunyi.",
+      "lines": [
+        "Karena sunyi."
+      ],
+      "t_start": 1118.32,
+      "t_end": 1119.16,
+      "color": "white"
+    },
+    {
+      "chunk": "C74",
+      "speaker": "Nora",
+      "text": "Serangga di luar berhenti, dan dari ruang tengah ada cahaya kecil yang tidak seharusnya ada,",
+      "lines": [
+        "Serangga di luar berhenti, dan dari ruang tengah ada",
+        "cahaya kecil yang tidak seharusnya ada,"
+      ],
+      "t_start": 1119.66,
+      "t_end": 1125.5,
+      "color": "white"
+    },
+    {
+      "chunk": "C74",
+      "speaker": "Nora",
+      "text": "berdenyut pelan di celah pintu, seperti napas seseorang yang menunggu.",
+      "lines": [
+        "berdenyut pelan di celah pintu, seperti napas",
+        "seseorang yang menunggu."
+      ],
+      "t_start": 1126.02,
+      "t_end": 1129.92,
+      "color": "white"
+    },
+    {
+      "chunk": "C75",
+      "speaker": "Nora",
+      "text": "Di lantai ruang tengah, di dalam baskom air itu, sebatang lilin menyala tegak.",
+      "lines": [
+        "Di lantai ruang tengah, di dalam baskom air itu,",
+        "sebatang lilin menyala tegak."
+      ],
+      "t_start": 1131.32,
+      "t_end": 1139.14,
+      "color": "white"
+    },
+    {
+      "chunk": "C75",
+      "speaker": "Nora",
+      "text": "Tanpa siapa-siapa.",
+      "lines": [
+        "Tanpa siapa-siapa."
+      ],
+      "t_start": 1139.14,
+      "t_end": 1141.0,
+      "color": "white"
+    },
+    {
+      "chunk": "C75",
+      "speaker": "Nora",
+      "text": "Apinya tenang, seperti sedang dijaga seseorang yang tidak terlihat.",
+      "lines": [
+        "Apinya tenang, seperti sedang dijaga seseorang yang",
+        "tidak terlihat."
+      ],
+      "t_start": 1141.96,
+      "t_end": 1147.54,
+      "color": "white"
+    },
+    {
+      "chunk": "C76",
+      "speaker": "Nora",
+      "text": "Dalam suratnya, Sari menulis,",
+      "lines": [
+        "Dalam suratnya, Sari menulis,"
+      ],
+      "t_start": 1148.58,
+      "t_end": 1151.28,
+      "color": "white"
+    },
+    {
+      "chunk": "C76",
+      "speaker": "Nora",
+      "text": "\"Uang yang diambil dari dinding tetangga selalu ditagih dari dalam rumah sendiri.\"",
+      "lines": [
+        "\"Uang yang diambil dari dinding tetangga selalu",
+        "ditagih dari dalam rumah sendiri.\""
+      ],
+      "t_start": 1152.1,
+      "t_end": 1158.4,
+      "color": "white"
+    },
+    {
+      "chunk": "C77",
+      "speaker": "Nora",
+      "text": "Kalau di kampungmu ada cerita seperti ini, tulis di komentar.",
+      "lines": [
+        "Kalau di kampungmu ada cerita seperti ini, tulis di",
+        "komentar."
+      ],
+      "t_start": 1159.2,
+      "t_end": 1165.1,
+      "color": "white"
+    },
+    {
+      "chunk": "C77",
+      "speaker": "Nora",
+      "text": "Ceritamu bisa menjadi kisah kita berikutnya.",
+      "lines": [
+        "Ceritamu bisa menjadi kisah kita berikutnya."
+      ],
+      "t_start": 1165.88,
+      "t_end": 1169.02,
+      "color": "white"
+    },
+    {
+      "chunk": "C77",
+      "speaker": "Nora",
+      "text": "Dan malam ini, sebelum tidur, periksa dulu...",
+      "lines": [
+        "Dan malam ini, sebelum tidur, periksa dulu..."
+      ],
+      "t_start": 1169.66,
+      "t_end": 1173.74,
+      "color": "white"
+    },
+    {
+      "chunk": "C77",
+      "speaker": "Nora",
+      "text": "siapa yang menjaga apimu?",
+      "lines": [
+        "siapa yang menjaga apimu?"
+      ],
+      "t_start": 1173.74,
+      "t_end": 1176.4,
+      "color": "white"
+    }
+  ]
+}
