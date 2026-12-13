@@ -1,0 +1,4691 @@
+{
+  "project": "lilin-di-baskom",
+  "versi": "v2 narator tunggal Google AI Studio TTS",
+  "total_s": 1178.52,
+  "cold_open_s": 5.0,
+  "gap_s": 0.8,
+  "pre_gaps": {
+    "C34": 1.8,
+    "C43": 1.6,
+    "C47": 2.3,
+    "C48": 1.4,
+    "C58": 1.6,
+    "C62": 2.8,
+    "C63": 1.2,
+    "C64": 1.2,
+    "C74": 2.3,
+    "C75": 1.4
+  },
+  "treatment": {
+    "per_bagian": {
+      "1": {
+        "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+        "gain_db": -1.06,
+        "filter": "highpass=f=70,volume=-1.06dB",
+        "lufs_sumber": -20.44,
+        "true_peak_sumber_dbtp": 1.3
+      },
+      "2": {
+        "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+        "gain_db": 0.05,
+        "filter": "highpass=f=70,volume=0.05dB",
+        "lufs_sumber": -21.55,
+        "true_peak_sumber_dbtp": 1.7
+      },
+      "3": {
+        "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+        "gain_db": -0.59,
+        "filter": "highpass=f=70,volume=-0.59dB",
+        "lufs_sumber": -20.91,
+        "true_peak_sumber_dbtp": 2.1
+      },
+      "4": {
+        "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+        "gain_db": 0.47,
+        "filter": "highpass=f=70,volume=0.47dB",
+        "lufs_sumber": -21.97,
+        "true_peak_sumber_dbtp": 0.9
+      },
+      "5": {
+        "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+        "gain_db": 1.02,
+        "filter": "highpass=f=70,highshelf=f=3000:g=1.5,volume=1.02dB",
+        "lufs_sumber": -22.52,
+        "true_peak_sumber_dbtp": -1.2
+      }
+    },
+    "shelf_bagian_05": {
+      "centroid_sumber_hz": 863,
+      "centroid_tanpa_shelf_hz": 848,
+      "centroid_dengan_shelf_hz": 1014,
+      "centroid_bagian_lain_hz": {
+        "1": 1401,
+        "2": 1154,
+        "3": 1204,
+        "4": 1059
+      },
+      "band_tanpa_shelf": {
+        "80-500Hz_pct": 81.03,
+        "500-2000Hz_pct": 11.7,
+        "2000-4000Hz_pct": 0.57,
+        "4000-8000Hz_pct": 2.6,
+        "8000-12000Hz_pct": 4.07
+      },
+      "band_dengan_shelf": {
+        "80-500Hz_pct": 78.73,
+        "500-2000Hz_pct": 11.86,
+        "2000-4000Hz_pct": 0.71,
+        "4000-8000Hz_pct": 3.27,
+        "8000-12000Hz_pct": 5.39
+      },
+      "keputusan": "shelf +1,5dB@3kHz DIPAKAI khusus bagian-05: centroid naik mendekati rentang bagian lain, tanpa EQ/kompresi/reverb lain"
+    },
+    "catatan": "highpass 70Hz + gain penyamaan; shelf hanya bagian-05; tanpa EQ berat/kompresi/reverb"
+  },
+  "gain_per_bagian_db": {
+    "1": -1.06,
+    "2": 0.05,
+    "3": -0.59,
+    "4": 0.47,
+    "5": 1.02
+  },
+  "beds": {
+    "63-latar-misteri-gaib": 0.15,
+    "03-angin-malam": 0.2,
+    "38-serangga-malam": 0.26,
+    "50-api-lilin": 0.22,
+    "duck_lembah_jumpscare_multiplier": 0.22,
+    "duck_windows": [
+      [
+        594.96,
+        596.91
+      ],
+      [
+        837.96,
+        849.13
+      ]
+    ]
+  },
+  "layout_gap": [
+    {
+      "chunk": "C1",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C2",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.54,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.54
+    },
+    {
+      "chunk": "C3",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.96,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.96
+    },
+    {
+      "chunk": "C4",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.0,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.0
+    },
+    {
+      "chunk": "C5",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.08,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.08
+    },
+    {
+      "chunk": "C6",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.68,
+      "gap_disisipkan_s": 0.12,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C7",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.84,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.84
+    },
+    {
+      "chunk": "C8",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C9",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.52,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.52
+    },
+    {
+      "chunk": "C10",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.1,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.1
+    },
+    {
+      "chunk": "C11",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.68,
+      "gap_disisipkan_s": 0.12,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C12",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.9,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.9
+    },
+    {
+      "chunk": "C13",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C14",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.78,
+      "gap_disisipkan_s": 0.02,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C15",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.74,
+      "gap_disisipkan_s": 0.06,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C16",
+      "bagian": 1,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.8,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C17",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.07,
+      "gap_disisipkan_s": 0.73,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C18",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.12,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.12
+    },
+    {
+      "chunk": "C19",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.43,
+      "gap_disisipkan_s": 0.37,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C20",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.02,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.02
+    },
+    {
+      "chunk": "C21",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C22",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.64,
+      "gap_disisipkan_s": 0.16,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C23",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.02,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.02
+    },
+    {
+      "chunk": "C24",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.92,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.92
+    },
+    {
+      "chunk": "C25",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.72,
+      "gap_disisipkan_s": 0.08,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C26",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C27",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.56,
+      "gap_disisipkan_s": 0.24,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C28",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C29",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.24,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.24
+    },
+    {
+      "chunk": "C30",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.7,
+      "gap_disisipkan_s": 0.1,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C31",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.0,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.0
+    },
+    {
+      "chunk": "C32",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C33",
+      "bagian": 2,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.82,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.82
+    },
+    {
+      "chunk": "C34",
+      "bagian": 3,
+      "gap_target_s": 1.8,
+      "gap_bawaan_alignment_s": 0.36,
+      "gap_disisipkan_s": 1.44,
+      "gap_total_alignment_s": 1.8
+    },
+    {
+      "chunk": "C35",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.24,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.24
+    },
+    {
+      "chunk": "C36",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C37",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.88,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.88
+    },
+    {
+      "chunk": "C38",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C39",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.08,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.08
+    },
+    {
+      "chunk": "C40",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.74,
+      "gap_disisipkan_s": 0.06,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C41",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.48,
+      "gap_disisipkan_s": 0.32,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C42",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C43",
+      "bagian": 3,
+      "gap_target_s": 1.6,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 1.6,
+      "gap_total_alignment_s": 1.6
+    },
+    {
+      "chunk": "C44",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.72,
+      "gap_disisipkan_s": 0.08,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C45",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C46",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.38,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.38
+    },
+    {
+      "chunk": "C47",
+      "bagian": 3,
+      "gap_target_s": 2.3,
+      "gap_bawaan_alignment_s": 0.82,
+      "gap_disisipkan_s": 1.48,
+      "gap_total_alignment_s": 2.3
+    },
+    {
+      "chunk": "C48",
+      "bagian": 3,
+      "gap_target_s": 1.4,
+      "gap_bawaan_alignment_s": 0.98,
+      "gap_disisipkan_s": 0.42,
+      "gap_total_alignment_s": 1.4
+    },
+    {
+      "chunk": "C49",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.8,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C50",
+      "bagian": 3,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.78,
+      "gap_disisipkan_s": 0.02,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C51",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.14,
+      "gap_disisipkan_s": 0.66,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C52",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.28,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.28
+    },
+    {
+      "chunk": "C53",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.16,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.16
+    },
+    {
+      "chunk": "C54",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C55",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.12,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.12
+    },
+    {
+      "chunk": "C56",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C57",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.02,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.02
+    },
+    {
+      "chunk": "C58",
+      "bagian": 4,
+      "gap_target_s": 1.6,
+      "gap_bawaan_alignment_s": 0.84,
+      "gap_disisipkan_s": 0.76,
+      "gap_total_alignment_s": 1.6,
+      "hening_sisipan_dalam_chunk_s": 1.0
+    },
+    {
+      "chunk": "C59",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C60",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.12,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.12
+    },
+    {
+      "chunk": "C61",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.84,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.84
+    },
+    {
+      "chunk": "C62",
+      "bagian": 4,
+      "gap_target_s": 2.8,
+      "gap_bawaan_alignment_s": 0.7,
+      "gap_disisipkan_s": 2.1,
+      "gap_total_alignment_s": 2.8
+    },
+    {
+      "chunk": "C63",
+      "bagian": 4,
+      "gap_target_s": 1.2,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 1.2,
+      "gap_total_alignment_s": 1.2
+    },
+    {
+      "chunk": "C64",
+      "bagian": 4,
+      "gap_target_s": 1.2,
+      "gap_bawaan_alignment_s": 0.8,
+      "gap_disisipkan_s": 0.4,
+      "gap_total_alignment_s": 1.2
+    },
+    {
+      "chunk": "C65",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.52,
+      "gap_disisipkan_s": 0.28,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C66",
+      "bagian": 4,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C67",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.11,
+      "gap_disisipkan_s": 0.69,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C68",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.74,
+      "gap_disisipkan_s": 0.06,
+      "gap_total_alignment_s": 0.8
+    },
+    {
+      "chunk": "C69",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.12,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.12
+    },
+    {
+      "chunk": "C70",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.84,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.84
+    },
+    {
+      "chunk": "C71",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C72",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.18,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.18
+    },
+    {
+      "chunk": "C73",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 0.94
+    },
+    {
+      "chunk": "C74",
+      "bagian": 5,
+      "gap_target_s": 2.3,
+      "gap_bawaan_alignment_s": 0.94,
+      "gap_disisipkan_s": 1.36,
+      "gap_total_alignment_s": 2.3
+    },
+    {
+      "chunk": "C75",
+      "bagian": 5,
+      "gap_target_s": 1.4,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 1.4,
+      "gap_total_alignment_s": 1.4
+    },
+    {
+      "chunk": "C76",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 1.04,
+      "gap_disisipkan_s": 0.0,
+      "gap_total_alignment_s": 1.04
+    },
+    {
+      "chunk": "C77",
+      "bagian": 5,
+      "gap_target_s": 0.8,
+      "gap_bawaan_alignment_s": 0.0,
+      "gap_disisipkan_s": 0.8,
+      "gap_total_alignment_s": 0.8
+    }
+  ],
+  "chunks": {
+    "C0": {
+      "t_start": 0.0,
+      "t_end": 5.0,
+      "subs": []
+    },
+    "C1": {
+      "t_start": 5.8,
+      "t_end": 26.0,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Selama lilin itu menyala tegak, suaminya sedang menggesek dinding rumah tetangga, dan uang tetangga itu berpindah ke kain hitamnya. Tujuh malam berturut-turut, dari jam sebelas sampai sebelum fajar, Sari tidak boleh tidur.",
+          "words": 32,
+          "gain_db": -1.06,
+          "t_start": 5.8,
+          "t_end": 26.0,
+          "segments": [
+            [
+              5.8,
+              8.46
+            ],
+            [
+              8.92,
+              12.66
+            ],
+            [
+              13.52,
+              17.36
+            ],
+            [
+              18.56,
+              20.02
+            ],
+            [
+              20.46,
+              23.44
+            ],
+            [
+              23.98,
+              26.0
+            ]
+          ]
+        }
+      ]
+    },
+    "C2": {
+      "t_start": 27.54,
+      "t_end": 41.42,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Cerita ini datang sebagai surat. Surat seorang ibu, untuk anak perempuannya yang sudah dewasa. Di dalam amplopnya, ada selembar kain hitam yang dilipat rapi. Nama dan tempat sudah disamarkan.",
+          "words": 29,
+          "gain_db": -1.06,
+          "t_start": 27.54,
+          "t_end": 41.42,
+          "segments": [
+            [
+              27.54,
+              29.5
+            ],
+            [
+              30.02,
+              38.58
+            ],
+            [
+              39.36,
+              41.42
+            ]
+          ]
+        }
+      ]
+    },
+    "C3": {
+      "t_start": 42.38,
+      "t_end": 55.3,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Kampung itu dekat Gunung Kawi, Malang, tahun dua ribu delapan belas. Sari tinggal di rumah kecil bersama suaminya, Bambang, dan anak mereka, Laras, yang baru berumur enam tahun.",
+          "words": 28,
+          "gain_db": -1.06,
+          "t_start": 42.38,
+          "t_end": 55.3,
+          "segments": [
+            [
+              42.38,
+              46.64
+            ],
+            [
+              47.98,
+              50.58
+            ],
+            [
+              50.98,
+              51.38
+            ],
+            [
+              51.82,
+              52.76
+            ],
+            [
+              53.26,
+              53.7
+            ],
+            [
+              54.08,
+              55.3
+            ]
+          ]
+        }
+      ]
+    },
+    "C4": {
+      "t_start": 56.3,
+      "t_end": 77.6,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari menulis kepada Laras, \"Laras, kalau surat ini sampai ke tanganmu, berarti Ibu sudah tidak bisa menjelaskan sendiri. Dulu dapur kita kosong berhari-hari. Beras tinggal segenggam, dan utang Bapakmu ditagih hampir tiap sore, kadang sampai malam, di depan pintu rumah kita.\"",
+          "words": 43,
+          "gain_db": -1.06,
+          "t_start": 56.3,
+          "t_end": 77.6,
+          "segments": [
+            [
+              56.3,
+              57.7
+            ],
+            [
+              58.18,
+              59.68
+            ],
+            [
+              60.52,
+              61.28
+            ],
+            [
+              61.66,
+              63.64
+            ],
+            [
+              64.08,
+              66.36
+            ],
+            [
+              67.2,
+              67.96
+            ],
+            [
+              68.34,
+              69.64
+            ],
+            [
+              70.54,
+              74.54
+            ],
+            [
+              74.96,
+              77.6
+            ]
+          ]
+        }
+      ]
+    },
+    "C5": {
+      "t_start": 78.68,
+      "t_end": 91.84,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang sudah mencoba semuanya. Kerja serabutan, pinjam ke saudara, jual motor satu-satunya. Semuanya habis. Lalu suatu sore, dia pulang dari arah Gunung Kawi membawa kain hitam.",
+          "words": 26,
+          "gain_db": -1.06,
+          "t_start": 78.68,
+          "t_end": 91.84,
+          "segments": [
+            [
+              78.68,
+              80.3
+            ],
+            [
+              81.0,
+              81.92
+            ],
+            [
+              82.34,
+              83.26
+            ],
+            [
+              83.74,
+              84.92
+            ],
+            [
+              85.58,
+              91.84
+            ]
+          ]
+        }
+      ]
+    },
+    "C6": {
+      "t_start": 92.64,
+      "t_end": 106.34,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam itu, Bambang berkata kepada Sari, \"Sari, dengarkan aku. Mulai malam ini, jam sebelas, nyalakan lilin di baskom air itu. Jaga apinya. Jangan tidur sampai aku pulang sebelum fajar.\"",
+          "words": 29,
+          "gain_db": -1.06,
+          "t_start": 92.64,
+          "t_end": 106.34,
+          "segments": [
+            [
+              92.64,
+              95.46
+            ],
+            [
+              96.2,
+              96.76
+            ],
+            [
+              97.18,
+              97.86
+            ],
+            [
+              98.5,
+              100.36
+            ],
+            [
+              100.78,
+              102.42
+            ],
+            [
+              102.84,
+              103.58
+            ],
+            [
+              104.08,
+              106.34
+            ]
+          ]
+        }
+      ]
+    },
+    "C7": {
+      "t_start": 107.18,
+      "t_end": 121.22,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari bertanya, \"Lilin untuk apa, Mas? Kamu mau ke mana tengah malam begini?\" Bambang menjawab, \"Jangan banyak tanya dulu. Kalau apinya tegak, aku aman. Kalau apinya bergoyang, padamkan. Cepat.\"",
+          "words": 29,
+          "gain_db": -1.06,
+          "t_start": 107.18,
+          "t_end": 121.22,
+          "segments": [
+            [
+              107.18,
+              108.26
+            ],
+            [
+              109.0,
+              110.28
+            ],
+            [
+              110.7,
+              112.32
+            ],
+            [
+              112.94,
+              115.88
+            ],
+            [
+              116.34,
+              118.12
+            ],
+            [
+              118.64,
+              120.32
+            ],
+            [
+              120.86,
+              121.22
+            ]
+          ]
+        }
+      ]
+    },
+    "C8": {
+      "t_start": 122.16,
+      "t_end": 132.06,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang tidak bilang dia pergi ke mana. Dia juga tidak bilang apa syaratnya. Yang Sari tahu, dapur mereka kosong, dan suaminya baru saja memberi jalan keluar.",
+          "words": 26,
+          "gain_db": -1.06,
+          "t_start": 122.16,
+          "t_end": 132.06,
+          "segments": [
+            [
+              122.16,
+              124.02
+            ],
+            [
+              124.6,
+              126.46
+            ],
+            [
+              127.12,
+              127.96
+            ],
+            [
+              128.42,
+              129.52
+            ],
+            [
+              130.02,
+              132.06
+            ]
+          ]
+        }
+      ]
+    },
+    "C9": {
+      "t_start": 133.58,
+      "t_end": 146.84,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Motifnya dua kata: rezeki curian. Dan harganya begini. Suami Sari menjanjikan anak yang paling ia sayangi sebagai tumbal agar bisa berubah jadi babi ngepet dan mencuri uang tetangga.",
+          "words": 28,
+          "gain_db": -1.06,
+          "t_start": 133.58,
+          "t_end": 146.84,
+          "segments": [
+            [
+              133.58,
+              134.88
+            ],
+            [
+              135.5,
+              136.64
+            ],
+            [
+              137.28,
+              146.84
+            ]
+          ]
+        }
+      ]
+    },
+    "C10": {
+      "t_start": 147.94,
+      "t_end": 160.48,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam pertama, jam sebelas tepat, Sari menyalakan lilin itu. Lilin kecil, berdiri di tengah baskom berisi air, di lantai ruang tengah. Bambang sudah tidak ada di kamar.",
+          "words": 27,
+          "gain_db": -1.06,
+          "t_start": 147.94,
+          "t_end": 160.48,
+          "segments": [
+            [
+              147.94,
+              148.96
+            ],
+            [
+              149.68,
+              150.72
+            ],
+            [
+              151.12,
+              152.36
+            ],
+            [
+              153.2,
+              153.98
+            ],
+            [
+              154.54,
+              158.1
+            ],
+            [
+              158.68,
+              160.48
+            ]
+          ]
+        }
+      ]
+    },
+    "C11": {
+      "t_start": 161.28,
+      "t_end": 176.58,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari bertanya, \"Api ini tegak. Berarti dia aman, kata Mas Bambang. Tapi aman dari apa? Dan kenapa aku yang harus menjaganya, seperti menjaga nyawa orang?\"",
+          "words": 27,
+          "gain_db": -1.06,
+          "t_start": 161.28,
+          "t_end": 176.58,
+          "segments": [
+            [
+              161.28,
+              162.22
+            ],
+            [
+              162.8,
+              167.66
+            ],
+            [
+              168.2,
+              169.06
+            ],
+            [
+              169.76,
+              171.06
+            ],
+            [
+              172.04,
+              174.26
+            ],
+            [
+              174.92,
+              176.58
+            ]
+          ]
+        }
+      ]
+    },
+    "C12": {
+      "t_start": 177.48,
+      "t_end": 193.5,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Rumah itu sunyi sekali. Laras tidur di kamar belakang. Sari duduk bersila di depan baskom, menatap api, mendengar serangga malam dari luar jendela, dan sesekali suara kentongan jauh dari pos ronda.",
+          "words": 31,
+          "gain_db": -1.06,
+          "t_start": 177.48,
+          "t_end": 193.5,
+          "segments": [
+            [
+              177.48,
+              179.46
+            ],
+            [
+              180.74,
+              182.44
+            ],
+            [
+              183.14,
+              185.16
+            ],
+            [
+              185.74,
+              186.72
+            ],
+            [
+              187.44,
+              189.78
+            ],
+            [
+              190.32,
+              193.5
+            ]
+          ]
+        }
+      ]
+    },
+    "C13": {
+      "t_start": 194.3,
+      "t_end": 207.1,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Lewat tengah malam, dari rumah seberang terdengar suara gesekan pelan di dinding. Sekali. Lalu berhenti. Api lilin Sari tetap tegak, tidak bergoyang sedikit pun.",
+          "words": 24,
+          "gain_db": -1.06,
+          "t_start": 194.3,
+          "t_end": 207.1,
+          "segments": [
+            [
+              194.3,
+              196.48
+            ],
+            [
+              196.96,
+              200.4
+            ],
+            [
+              200.8,
+              201.56
+            ],
+            [
+              202.34,
+              202.96
+            ],
+            [
+              203.76,
+              207.1
+            ]
+          ]
+        }
+      ]
+    },
+    "C14": {
+      "t_start": 207.9,
+      "t_end": 219.5,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari bertanya cemas, \"Itu suara apa? Dinding rumah siapa yang digesek tengah malam begini? Kenapa bulu kudukku berdiri, padahal apinya baik-baik saja?\"",
+          "words": 24,
+          "gain_db": -1.06,
+          "t_start": 207.9,
+          "t_end": 219.5,
+          "segments": [
+            [
+              207.9,
+              209.82
+            ],
+            [
+              210.68,
+              211.66
+            ],
+            [
+              212.54,
+              215.16
+            ],
+            [
+              215.98,
+              217.44
+            ],
+            [
+              218.06,
+              219.5
+            ]
+          ]
+        }
+      ]
+    },
+    "C15": {
+      "t_start": 220.3,
+      "t_end": 232.68,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Menjelang fajar, pintu belakang berderit. Bambang masuk, bajunya basah oleh embun, dan di tangannya kain hitam itu menggembung, berat, penuh uang kertas.",
+          "words": 22,
+          "gain_db": -1.06,
+          "t_start": 220.3,
+          "t_end": 232.68,
+          "segments": [
+            [
+              220.3,
+              221.42
+            ],
+            [
+              221.96,
+              224.64
+            ],
+            [
+              225.14,
+              228.26
+            ],
+            [
+              228.72,
+              231.0
+            ],
+            [
+              231.48,
+              232.68
+            ]
+          ]
+        }
+      ]
+    },
+    "C16": {
+      "t_start": 233.48,
+      "t_end": 244.05,
+      "bagian": 1,
+      "subs": [
+        {
+          "part": 1,
+          "file": "Generated_Audio_December_12__2026_-_6_00PM_2_n5js.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang berkata padanya, \"Lihat, Sari. Kita tidak akan kelaparan lagi. Besok bayar utang yang paling mendesak dulu. Sisanya simpan, jangan diceritakan ke siapa pun.\"",
+          "words": 24,
+          "gain_db": -1.06,
+          "t_start": 233.48,
+          "t_end": 244.05,
+          "segments": [
+            [
+              233.48,
+              234.8
+            ],
+            [
+              235.56,
+              236.22
+            ],
+            [
+              236.76,
+              238.14
+            ],
+            [
+              238.78,
+              240.74
+            ],
+            [
+              241.3,
+              242.16
+            ],
+            [
+              242.52,
+              244.12
+            ]
+          ]
+        }
+      ]
+    },
+    "C17": {
+      "t_start": 244.85,
+      "t_end": 259.73,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari mengaku, \"Malam itu aku menghitung uangnya tiga kali. Jumlahnya pas untuk utang kami. Terlalu pas, Laras. Seperti ada yang tahu persis berapa yang kami butuhkan.\"",
+          "words": 28,
+          "gain_db": 0.05,
+          "t_start": 244.85,
+          "t_end": 259.73,
+          "segments": [
+            [
+              244.85,
+              246.05
+            ],
+            [
+              246.69,
+              247.49
+            ],
+            [
+              248.39,
+              251.49
+            ],
+            [
+              252.13,
+              253.99
+            ],
+            [
+              254.73,
+              256.23
+            ],
+            [
+              256.67,
+              259.73
+            ]
+          ]
+        }
+      ]
+    },
+    "C18": {
+      "t_start": 260.85,
+      "t_end": 273.54,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Pagi harinya, tetangga seberang rumah ribut. Uang simpanan di lemarinya hilang semalam, padahal pintu dan jendelanya terkunci rapat dari dalam, dan tidak ada bekas congkelan di mana pun.",
+          "words": 28,
+          "gain_db": 0.05,
+          "t_start": 260.85,
+          "t_end": 273.54,
+          "segments": [
+            [
+              260.85,
+              261.89
+            ],
+            [
+              262.45,
+              263.81
+            ],
+            [
+              264.39,
+              266.79
+            ],
+            [
+              267.25,
+              273.97
+            ]
+          ]
+        }
+      ]
+    },
+    "C19": {
+      "t_start": 274.34,
+      "t_end": 284.62,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari mendengar ribut itu dari dapur. Tangannya berhenti mengaduk nasi. Jumlah uang yang hilang itu, sama persis dengan uang yang dia hitung semalam.",
+          "words": 23,
+          "gain_db": 0.05,
+          "t_start": 274.34,
+          "t_end": 284.62,
+          "segments": [
+            [
+              274.34,
+              276.84
+            ],
+            [
+              277.3,
+              279.28
+            ],
+            [
+              279.98,
+              284.62
+            ]
+          ]
+        }
+      ]
+    },
+    "C20": {
+      "t_start": 285.64,
+      "t_end": 297.72,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari berkata, \"Tidak mungkin. Mas Bambang tidak mungkin mencuri dari tetangga sendiri. Tapi uang itu datang dari mana? Dan kenapa harus ada lilin yang kujaga semalaman?\"",
+          "words": 28,
+          "gain_db": 0.05,
+          "t_start": 285.64,
+          "t_end": 297.72,
+          "segments": [
+            [
+              285.64,
+              287.14
+            ],
+            [
+              287.98,
+              288.56
+            ],
+            [
+              289.08,
+              291.62
+            ],
+            [
+              292.5,
+              292.96
+            ],
+            [
+              293.56,
+              294.54
+            ],
+            [
+              295.3,
+              297.72
+            ]
+          ]
+        }
+      ]
+    },
+    "C21": {
+      "t_start": 298.66,
+      "t_end": 310.84,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam kedua, api itu bergoyang kecil untuk pertama kalinya. Hanya sebentar, seperti ditiup napas. Sari langsung duduk tegak, tangannya melayang di atas api, siap memadamkan.",
+          "words": 25,
+          "gain_db": 0.05,
+          "t_start": 298.66,
+          "t_end": 310.84,
+          "segments": [
+            [
+              298.66,
+              299.74
+            ],
+            [
+              300.32,
+              304.34
+            ],
+            [
+              304.7,
+              305.66
+            ],
+            [
+              306.28,
+              310.84
+            ]
+          ]
+        }
+      ]
+    },
+    "C22": {
+      "t_start": 311.64,
+      "t_end": 324.1,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Tapi api itu tegak lagi. Dan sebelum fajar, Bambang pulang lebih cepat dari biasanya, napasnya memburu, kain hitamnya hanya terisi separuh. Malam itu, ada yang hampir menangkapnya.",
+          "words": 27,
+          "gain_db": 0.05,
+          "t_start": 311.64,
+          "t_end": 324.1,
+          "segments": [
+            [
+              311.64,
+              313.34
+            ],
+            [
+              313.96,
+              315.26
+            ],
+            [
+              315.7,
+              317.52
+            ],
+            [
+              318.04,
+              318.86
+            ],
+            [
+              319.36,
+              321.06
+            ],
+            [
+              321.6,
+              322.24
+            ],
+            [
+              322.64,
+              324.1
+            ]
+          ]
+        }
+      ]
+    },
+    "C23": {
+      "t_start": 325.12,
+      "t_end": 337.72,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam ketiga, warga mulai berjaga bergiliran. Ada yang membawa kentongan, ada yang duduk di pos ronda sampai pagi. Sari tetap di depan baskomnya, jam sebelas, seperti biasa.",
+          "words": 27,
+          "gain_db": 0.05,
+          "t_start": 325.12,
+          "t_end": 337.72,
+          "segments": [
+            [
+              325.12,
+              326.32
+            ],
+            [
+              326.9,
+              328.68
+            ],
+            [
+              329.26,
+              335.6
+            ],
+            [
+              336.0,
+              337.72
+            ]
+          ]
+        }
+      ]
+    },
+    "C24": {
+      "t_start": 338.64,
+      "t_end": 349.92,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam itu api lilinnya tegak lebih lama dari biasanya. Lalu serangga di luar berhenti berbunyi. Sunyi. Dan dari jendela, Sari melihat dinding rumah seberang.",
+          "words": 24,
+          "gain_db": 0.05,
+          "t_start": 338.64,
+          "t_end": 349.92,
+          "segments": [
+            [
+              338.64,
+              341.92
+            ],
+            [
+              342.38,
+              344.62
+            ],
+            [
+              345.12,
+              345.78
+            ],
+            [
+              346.36,
+              347.42
+            ],
+            [
+              347.86,
+              349.92
+            ]
+          ]
+        }
+      ]
+    },
+    "C25": {
+      "t_start": 350.72,
+      "t_end": 363.66,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari berkata, \"Ada bayangan besar di dinding itu. Bergerak pelan, menggesek. Itu bukan anjing. Itu terlalu besar untuk anjing, dan bentuknya... seperti babi.\"",
+          "words": 25,
+          "gain_db": 0.05,
+          "t_start": 350.72,
+          "t_end": 363.66,
+          "segments": [
+            [
+              350.72,
+              352.22
+            ],
+            [
+              352.98,
+              354.62
+            ],
+            [
+              355.14,
+              356.0
+            ],
+            [
+              356.54,
+              357.12
+            ],
+            [
+              357.9,
+              363.66
+            ]
+          ]
+        }
+      ]
+    },
+    "C26": {
+      "t_start": 364.6,
+      "t_end": 374.34,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Lampu rumah seberang padam. Bayangan itu berhenti, seperti tahu sedang dilihat. Sari menahan napas di depan baskomnya, tangannya gemetar di atas lutut.",
+          "words": 22,
+          "gain_db": 0.05,
+          "t_start": 364.6,
+          "t_end": 374.34,
+          "segments": [
+            [
+              364.6,
+              366.0
+            ],
+            [
+              366.62,
+              369.42
+            ],
+            [
+              370.14,
+              374.34
+            ]
+          ]
+        }
+      ]
+    },
+    "C27": {
+      "t_start": 375.14,
+      "t_end": 385.18,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Lalu bayangan itu hilang ke arah lorong kampung. Api lilin Sari tetap tegak. Dan menjelang fajar, Bambang pulang membawa kain hitam yang kembali penuh.",
+          "words": 24,
+          "gain_db": 0.05,
+          "t_start": 375.14,
+          "t_end": 385.18,
+          "segments": [
+            [
+              375.14,
+              377.9
+            ],
+            [
+              378.46,
+              381.8
+            ],
+            [
+              382.18,
+              385.18
+            ]
+          ]
+        }
+      ]
+    },
+    "C28": {
+      "t_start": 385.98,
+      "t_end": 403.2,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Di surat itu, Sari menulis, \"Malam itu aku tidak berani bertanya. Tapi aku mulai mengerti, Laras. Yang menggesek dinding tetangga itu bukan orang. Dan yang menjaganya tetap hidup... aku.\"",
+          "words": 29,
+          "gain_db": 0.05,
+          "t_start": 385.98,
+          "t_end": 403.2,
+          "segments": [
+            [
+              385.98,
+              387.56
+            ],
+            [
+              388.0,
+              389.36
+            ],
+            [
+              390.48,
+              392.74
+            ],
+            [
+              393.44,
+              395.46
+            ],
+            [
+              396.36,
+              398.84
+            ],
+            [
+              399.82,
+              401.86
+            ],
+            [
+              402.62,
+              403.2
+            ]
+          ]
+        }
+      ]
+    },
+    "C29": {
+      "t_start": 404.44,
+      "t_end": 419.66,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Pagi harinya, di tanah basah depan rumah seberang, ada jejak kaki babi. Besar, dalam, hanya sepasang jejak yang datang dan pergi. Warga berkumpul, dan tidak ada yang berani menyentuhnya.",
+          "words": 29,
+          "gain_db": 0.05,
+          "t_start": 404.44,
+          "t_end": 419.66,
+          "segments": [
+            [
+              404.44,
+              405.38
+            ],
+            [
+              405.9,
+              407.94
+            ],
+            [
+              408.52,
+              410.2
+            ],
+            [
+              410.9,
+              411.48
+            ],
+            [
+              412.16,
+              415.42
+            ],
+            [
+              416.18,
+              419.66
+            ]
+          ]
+        }
+      ]
+    },
+    "C30": {
+      "t_start": 420.46,
+      "t_end": 430.4,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam keempat, sebelum jam sebelas, Sari memberanikan diri bertanya. Bambang sedang melipat kain hitam itu, menyimpannya di bawah kasur mereka.",
+          "words": 20,
+          "gain_db": 0.05,
+          "t_start": 420.46,
+          "t_end": 430.4,
+          "segments": [
+            [
+              420.46,
+              421.64
+            ],
+            [
+              422.04,
+              423.04
+            ],
+            [
+              423.88,
+              425.4
+            ],
+            [
+              426.24,
+              428.38
+            ],
+            [
+              428.76,
+              430.4
+            ]
+          ]
+        }
+      ]
+    },
+    "C31": {
+      "t_start": 431.4,
+      "t_end": 441.82,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari bertanya tegas, \"Mas, jawab aku sekali ini saja. Kamu berubah jadi apa di luar sana? Dan kain hitam itu, kamu dapat dari siapa di Gunung Kawi?\"",
+          "words": 27,
+          "gain_db": 0.05,
+          "t_start": 431.4,
+          "t_end": 441.82,
+          "segments": [
+            [
+              431.4,
+              432.68
+            ],
+            [
+              433.5,
+              433.66
+            ],
+            [
+              434.24,
+              435.68
+            ],
+            [
+              436.44,
+              438.0
+            ],
+            [
+              438.7,
+              439.72
+            ],
+            [
+              440.12,
+              441.82
+            ]
+          ]
+        }
+      ]
+    },
+    "C32": {
+      "t_start": 442.62,
+      "t_end": 456.02,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang menjawab, \"Dari kuncen. Syaratnya cuma satu, dan sudah aku sanggupi. Tugasmu cuma menjaga lilin itu. Jangan tanya syaratnya. Percaya saja sama aku.\"",
+          "words": 23,
+          "gain_db": 0.05,
+          "t_start": 442.62,
+          "t_end": 456.02,
+          "segments": [
+            [
+              442.62,
+              444.66
+            ],
+            [
+              445.38,
+              446.06
+            ],
+            [
+              446.72,
+              449.44
+            ],
+            [
+              449.98,
+              452.16
+            ],
+            [
+              452.76,
+              454.3
+            ],
+            [
+              454.9,
+              456.02
+            ]
+          ]
+        }
+      ]
+    },
+    "C33": {
+      "t_start": 456.84,
+      "t_end": 466.9,
+      "bagian": 2,
+      "subs": [
+        {
+          "part": 2,
+          "file": "Generated_Audio_December_12__2026_-_6_01PM_1_rc67.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari mendesak, \"Syarat apa yang tidak boleh diketahui istri sendiri? Kalau memang tidak berbahaya, kenapa aku tidak boleh tidur? Kenapa apinya tidak boleh padam sendiri?\"",
+          "words": 25,
+          "gain_db": 0.05,
+          "t_start": 456.84,
+          "t_end": 466.9,
+          "segments": [
+            [
+              456.84,
+              457.82
+            ],
+            [
+              458.48,
+              460.84
+            ],
+            [
+              461.6,
+              462.8
+            ],
+            [
+              463.22,
+              464.66
+            ],
+            [
+              465.12,
+              466.9
+            ]
+          ]
+        }
+      ]
+    },
+    "C34": {
+      "t_start": 468.7,
+      "t_end": 482.32,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Setelah diam sejenak, Bambang berkata, \"Karena kalau api itu padam sendiri sebelum aku pulang, aku tidak akan pernah pulang, Sari. Itu saja yang perlu kamu tahu. Jaga apinya.\"",
+          "words": 28,
+          "gain_db": -0.59,
+          "t_start": 468.7,
+          "t_end": 482.32,
+          "segments": [
+            [
+              468.7,
+              470.06
+            ],
+            [
+              470.56,
+              471.28
+            ],
+            [
+              472.46,
+              476.06
+            ],
+            [
+              476.48,
+              478.3
+            ],
+            [
+              479.06,
+              480.84
+            ],
+            [
+              481.56,
+              482.32
+            ]
+          ]
+        }
+      ]
+    },
+    "C35": {
+      "t_start": 483.56,
+      "t_end": 496.22,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam itu Sari menguji aturan itu. Jam dua belas, api masih tegak, dan Sari memadamkannya dengan jarinya sendiri. Bukan karena bergoyang. Karena dia ingin tahu.",
+          "words": 25,
+          "gain_db": -0.59,
+          "t_start": 483.56,
+          "t_end": 496.22,
+          "segments": [
+            [
+              483.56,
+              484.26
+            ],
+            [
+              484.8,
+              486.16
+            ],
+            [
+              487.12,
+              487.7
+            ],
+            [
+              488.46,
+              489.74
+            ],
+            [
+              490.1,
+              492.84
+            ],
+            [
+              493.46,
+              494.64
+            ],
+            [
+              495.2,
+              496.22
+            ]
+          ]
+        }
+      ]
+    },
+    "C36": {
+      "t_start": 497.02,
+      "t_end": 510.22,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Tidak sampai semenit, pintu belakang terbuka. Bambang berdiri di sana, napasnya berat, kain hitamnya kosong. Dia menatap baskom itu, lalu menatap istrinya.",
+          "words": 22,
+          "gain_db": -0.59,
+          "t_start": 497.02,
+          "t_end": 510.22,
+          "segments": [
+            [
+              497.02,
+              498.88
+            ],
+            [
+              499.3,
+              500.5
+            ],
+            [
+              501.3,
+              502.76
+            ],
+            [
+              503.4,
+              504.3
+            ],
+            [
+              504.84,
+              506.26
+            ],
+            [
+              506.98,
+              508.48
+            ],
+            [
+              508.96,
+              510.22
+            ]
+          ]
+        }
+      ]
+    },
+    "C37": {
+      "t_start": 511.1,
+      "t_end": 525.48,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang berkata marah, \"Kamu mau membunuhku? Kalau kamu padamkan saat api tegak, aku pulang dengan tangan kosong, dan perjanjiannya tidak batal. Besok malam kita ulangi lagi.\"",
+          "words": 26,
+          "gain_db": -0.59,
+          "t_start": 511.1,
+          "t_end": 525.48,
+          "segments": [
+            [
+              511.1,
+              512.36
+            ],
+            [
+              513.22,
+              514.34
+            ],
+            [
+              515.58,
+              518.12
+            ],
+            [
+              518.6,
+              522.84
+            ],
+            [
+              523.46,
+              525.48
+            ]
+          ]
+        }
+      ]
+    },
+    "C38": {
+      "t_start": 526.28,
+      "t_end": 541.34,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari menulis, \"Malam itu aku belajar dua hal, Laras. Api yang kupadamkan hanya menarik Bapakmu pulang. Tapi api yang padam sendiri... itu yang tidak boleh terjadi.\"",
+          "words": 28,
+          "gain_db": -0.59,
+          "t_start": 526.28,
+          "t_end": 541.34,
+          "segments": [
+            [
+              526.28,
+              528.1
+            ],
+            [
+              528.52,
+              529.4
+            ],
+            [
+              530.2,
+              533.1
+            ],
+            [
+              533.84,
+              536.78
+            ],
+            [
+              537.26,
+              541.34
+            ]
+          ]
+        }
+      ]
+    },
+    "C39": {
+      "t_start": 542.42,
+      "t_end": 553.86,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam kelima, warga berjaga lebih banyak. Kentongan dipukul tiap jam. Lorong kampung dijaga dua orang bergiliran, dan tidak ada rumah yang lampunya padam.",
+          "words": 23,
+          "gain_db": -0.59,
+          "t_start": 542.42,
+          "t_end": 553.86,
+          "segments": [
+            [
+              542.42,
+              543.4
+            ],
+            [
+              543.84,
+              545.56
+            ],
+            [
+              546.3,
+              553.86
+            ]
+          ]
+        }
+      ]
+    },
+    "C40": {
+      "t_start": 554.66,
+      "t_end": 567.98,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Jam satu malam, untuk pertama kalinya, api lilin Sari bergoyang hebat. Bukan tertiup angin. Jendela tertutup rapat. Api itu miring, seperti ditarik ke satu arah.",
+          "words": 25,
+          "gain_db": -0.59,
+          "t_start": 554.66,
+          "t_end": 567.98,
+          "segments": [
+            [
+              554.66,
+              555.84
+            ],
+            [
+              556.26,
+              557.48
+            ],
+            [
+              558.06,
+              560.2
+            ],
+            [
+              560.58,
+              561.76
+            ],
+            [
+              562.32,
+              563.58
+            ],
+            [
+              564.34,
+              565.5
+            ],
+            [
+              565.94,
+              567.98
+            ]
+          ]
+        }
+      ]
+    },
+    "C41": {
+      "t_start": 568.78,
+      "t_end": 583.64,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari berkata panik, \"Mas... Mas Bambang dalam bahaya. Kata Mas, kalau bergoyang, padamkan. Cepat. Tapi tanganku kenapa tidak mau bergerak? Ada apa di luar sana?\"",
+          "words": 27,
+          "gain_db": -0.59,
+          "t_start": 568.78,
+          "t_end": 583.64,
+          "segments": [
+            [
+              568.78,
+              569.58
+            ],
+            [
+              570.04,
+              572.1
+            ],
+            [
+              572.68,
+              574.28
+            ],
+            [
+              574.94,
+              575.76
+            ],
+            [
+              576.2,
+              577.88
+            ],
+            [
+              578.58,
+              579.0
+            ],
+            [
+              579.7,
+              581.76
+            ],
+            [
+              582.28,
+              583.64
+            ]
+          ]
+        }
+      ]
+    },
+    "C42": {
+      "t_start": 584.58,
+      "t_end": 594.96,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dari lorong terdengar kentongan dipukul bertalu-talu, dan suara warga berlari. Sari berdiri, membuka jendela sedikit, dan melihat halaman rumahnya sendiri.",
+          "words": 20,
+          "gain_db": -0.59,
+          "t_start": 584.58,
+          "t_end": 594.96,
+          "segments": [
+            [
+              584.58,
+              589.48
+            ],
+            [
+              590.14,
+              594.96
+            ]
+          ]
+        }
+      ]
+    },
+    "C43": {
+      "t_start": 596.56,
+      "t_end": 609.82,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Seekor babi besar melintas di halaman itu. Punggungnya terluka, basah mengkilap kena cahaya bulan. Babi itu berhenti, menoleh ke jendela Sari, lalu hilang ke gelap.",
+          "words": 25,
+          "gain_db": -0.59,
+          "t_start": 596.56,
+          "t_end": 609.82,
+          "segments": [
+            [
+              596.56,
+              599.92
+            ],
+            [
+              600.6,
+              601.6
+            ],
+            [
+              602.28,
+              604.3
+            ],
+            [
+              605.06,
+              606.04
+            ],
+            [
+              606.66,
+              608.02
+            ],
+            [
+              608.54,
+              609.82
+            ]
+          ]
+        }
+      ]
+    },
+    "C44": {
+      "t_start": 610.62,
+      "t_end": 624.36,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari bercerita, \"Tanganku akhirnya bergerak. Kupadamkan api itu dengan telapak tanganku sendiri. Dan tidak lama kemudian, Bapakmu pulang lewat pintu belakang, memegangi punggungnya.\"",
+          "words": 25,
+          "gain_db": -0.59,
+          "t_start": 610.62,
+          "t_end": 624.36,
+          "segments": [
+            [
+              610.62,
+              611.52
+            ],
+            [
+              611.96,
+              612.76
+            ],
+            [
+              613.62,
+              615.16
+            ],
+            [
+              615.9,
+              618.46
+            ],
+            [
+              619.16,
+              620.4
+            ],
+            [
+              620.98,
+              622.68
+            ],
+            [
+              623.2,
+              624.36
+            ]
+          ]
+        }
+      ]
+    },
+    "C45": {
+      "t_start": 625.16,
+      "t_end": 639.54,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Pagi harinya Sari melihat luka itu jelas. Luka memanjang di punggung Bambang, persis di tempat yang sama dengan luka babi di halamannya semalam.",
+          "words": 23,
+          "gain_db": -0.59,
+          "t_start": 625.16,
+          "t_end": 639.54,
+          "segments": [
+            [
+              625.16,
+              626.78
+            ],
+            [
+              627.16,
+              628.7
+            ],
+            [
+              629.94,
+              633.48
+            ],
+            [
+              634.24,
+              639.54
+            ]
+          ]
+        }
+      ]
+    },
+    "C46": {
+      "t_start": 640.92,
+      "t_end": 654.3,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam keenam, Sari tidak menyalakan lilin itu. Dia duduk di depan baskom kosong, menunggu Bambang pulang dari pos ronda, dan bertanya untuk terakhir kalinya.",
+          "words": 24,
+          "gain_db": -0.59,
+          "t_start": 640.92,
+          "t_end": 654.3,
+          "segments": [
+            [
+              640.92,
+              642.08
+            ],
+            [
+              642.78,
+              645.02
+            ],
+            [
+              645.98,
+              648.48
+            ],
+            [
+              648.98,
+              654.3
+            ]
+          ]
+        }
+      ]
+    },
+    "C47": {
+      "t_start": 656.6,
+      "t_end": 670.6,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari menuntut jawaban, \"Luka di punggungmu itu luka babi semalam, Mas. Aku melihatnya sendiri. Sekarang jawab aku. Apa syarat dari kuncen itu? Siapa yang kamu janjikan?\"",
+          "words": 26,
+          "gain_db": -0.59,
+          "t_start": 656.6,
+          "t_end": 670.6,
+          "segments": [
+            [
+              656.6,
+              658.46
+            ],
+            [
+              659.28,
+              662.06
+            ],
+            [
+              662.72,
+              664.22
+            ],
+            [
+              665.14,
+              666.2
+            ],
+            [
+              666.76,
+              668.6
+            ],
+            [
+              669.32,
+              670.6
+            ]
+          ]
+        }
+      ]
+    },
+    "C48": {
+      "t_start": 672.0,
+      "t_end": 695.48,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang akhirnya mengaku, \"Yang paling aku sayangi, Sari. Itu syaratnya. Kuncen bilang, yang dijanjikan harus yang paling disayangi, kalau tidak, kain hitam ini tidak akan bekerja. Aku menandatangani janji itu dengan menyebut namanya, Sari. Nama Laras.\"",
+          "words": 36,
+          "gain_db": -0.59,
+          "t_start": 672.0,
+          "t_end": 695.48,
+          "segments": [
+            [
+              672.0,
+              673.86
+            ],
+            [
+              675.0,
+              677.5
+            ],
+            [
+              678.12,
+              684.76
+            ],
+            [
+              685.32,
+              685.92
+            ],
+            [
+              686.46,
+              688.34
+            ],
+            [
+              689.36,
+              693.74
+            ],
+            [
+              694.28,
+              695.48
+            ]
+          ]
+        }
+      ]
+    },
+    "C49": {
+      "t_start": 696.28,
+      "t_end": 708.98,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari berkata gemetar, \"Yang paling kamu sayangi... Mas. Jangan bilang. Jangan bilang itu Laras. Bilang sama aku itu bukan anak kita. Bilang sekarang, Mas.\"",
+          "words": 24,
+          "gain_db": -0.59,
+          "t_start": 696.28,
+          "t_end": 708.98,
+          "segments": [
+            [
+              696.28,
+              697.82
+            ],
+            [
+              698.7,
+              700.28
+            ],
+            [
+              701.24,
+              701.66
+            ],
+            [
+              702.36,
+              704.76
+            ],
+            [
+              705.26,
+              707.32
+            ],
+            [
+              707.94,
+              708.98
+            ]
+          ]
+        }
+      ]
+    },
+    "C50": {
+      "t_start": 709.78,
+      "t_end": 728.78,
+      "bagian": 3,
+      "subs": [
+        {
+          "part": 3,
+          "file": "Generated_Audio_December_12__2026_-_6_02PM_0_4ezo.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang melanjutkan pengakuannya, \"Malam ketujuh, sebelum fajar, dia akan ditagih. Aku pikir kita bisa berhenti sebelum itu. Aku pikir tujuh malam cukup untuk membayar semua utang kita, lalu kita berhenti, dan tidak ada yang perlu tahu syaratnya.\"",
+          "words": 37,
+          "gain_db": -0.59,
+          "t_start": 709.78,
+          "t_end": 728.78,
+          "segments": [
+            [
+              709.78,
+              711.96
+            ],
+            [
+              712.92,
+              715.88
+            ],
+            [
+              716.4,
+              717.9
+            ],
+            [
+              718.56,
+              720.76
+            ],
+            [
+              721.44,
+              724.8
+            ],
+            [
+              725.46,
+              726.24
+            ],
+            [
+              726.72,
+              728.78
+            ]
+          ]
+        }
+      ]
+    },
+    "C51": {
+      "t_start": 729.58,
+      "t_end": 746.5,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari menulis, \"Jadi selama ini aku menjaga lilin, supaya anakku sendiri yang diambil? Enam malam aku duduk di depan baskom ini, Laras. Enam malam aku ikut membunuhnya.\"",
+          "words": 29,
+          "gain_db": 0.47,
+          "t_start": 729.58,
+          "t_end": 746.5,
+          "segments": [
+            [
+              729.58,
+              730.68
+            ],
+            [
+              731.4,
+              732.36
+            ],
+            [
+              733.52,
+              738.7
+            ],
+            [
+              739.9,
+              743.1
+            ],
+            [
+              743.82,
+              746.5
+            ]
+          ]
+        }
+      ]
+    },
+    "C52": {
+      "t_start": 747.78,
+      "t_end": 767.26,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Bambang",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bambang berkata, \"Kalau janji itu tidak dipenuhi, nyawaku yang jadi gantinya, Sari. Itu kata kuncen. Jadi malam ketujuh nanti, jaga apinya. Apa pun yang terjadi, jaga apinya. Kalau apinya tegak sampai fajar, mungkin dia hanya mengambil uangnya saja. Mungkin.\"",
+          "words": 39,
+          "gain_db": 0.47,
+          "t_start": 747.78,
+          "t_end": 767.26,
+          "segments": [
+            [
+              747.78,
+              748.92
+            ],
+            [
+              750.06,
+              753.84
+            ],
+            [
+              754.52,
+              757.78
+            ],
+            [
+              758.28,
+              761.5
+            ],
+            [
+              761.98,
+              763.9
+            ],
+            [
+              764.38,
+              766.34
+            ],
+            [
+              766.76,
+              767.26
+            ]
+          ]
+        }
+      ]
+    },
+    "C53": {
+      "t_start": 768.42,
+      "t_end": 781.06,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari menjawab tegas, \"Tidak. Malam ketujuh nanti, aku yang memutuskan. Bukan kuncen itu, bukan kain hitam itu. Aku ibunya, Mas. Aku yang memutuskan siapa yang pulang.\"",
+          "words": 26,
+          "gain_db": 0.47,
+          "t_start": 768.42,
+          "t_end": 781.06,
+          "segments": [
+            [
+              768.42,
+              769.7
+            ],
+            [
+              770.54,
+              771.16
+            ],
+            [
+              771.62,
+              773.84
+            ],
+            [
+              774.38,
+              776.82
+            ],
+            [
+              777.36,
+              778.6
+            ],
+            [
+              779.08,
+              781.06
+            ]
+          ]
+        }
+      ]
+    },
+    "C54": {
+      "t_start": 781.86,
+      "t_end": 794.04,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam itu juga Sari mencoba membakar kain hitam itu di dapur. Apinya tidak mau menyentuh kain itu. Kain itu tetap dingin, seperti baru diangkat dari air.",
+          "words": 26,
+          "gain_db": 0.47,
+          "t_start": 781.86,
+          "t_end": 794.04,
+          "segments": [
+            [
+              781.86,
+              783.9
+            ],
+            [
+              784.34,
+              787.1
+            ],
+            [
+              787.88,
+              789.8
+            ],
+            [
+              790.54,
+              791.86
+            ],
+            [
+              792.28,
+              794.04
+            ]
+          ]
+        }
+      ]
+    },
+    "C55": {
+      "t_start": 795.16,
+      "t_end": 808.94,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam ketujuh. Jam sebelas, Sari menyalakan lilin itu untuk terakhir kalinya. Tangannya tenang. Terlalu tenang, untuk seorang ibu yang tahu apa yang akan ditagih sebelum fajar.",
+          "words": 26,
+          "gain_db": 0.47,
+          "t_start": 795.16,
+          "t_end": 808.94,
+          "segments": [
+            [
+              795.16,
+              796.36
+            ],
+            [
+              797.34,
+              797.94
+            ],
+            [
+              798.54,
+              801.24
+            ],
+            [
+              802.14,
+              803.08
+            ],
+            [
+              803.86,
+              808.94
+            ]
+          ]
+        }
+      ]
+    },
+    "C56": {
+      "t_start": 809.74,
+      "t_end": 826.06,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari berkata, \"Kalau api ini tegak sampai fajar, Laras yang diambil. Kalau kupadamkan, Bapakmu pulang, dan besok malam semuanya terulang lagi. Jadi malam ini, aku menunggu.\"",
+          "words": 28,
+          "gain_db": 0.47,
+          "t_start": 809.74,
+          "t_end": 826.06,
+          "segments": [
+            [
+              809.74,
+              811.54
+            ],
+            [
+              812.06,
+              812.7
+            ],
+            [
+              813.56,
+              815.7
+            ],
+            [
+              816.14,
+              817.16
+            ],
+            [
+              817.86,
+              818.9
+            ],
+            [
+              819.34,
+              820.24
+            ],
+            [
+              821.06,
+              822.86
+            ],
+            [
+              823.7,
+              824.7
+            ],
+            [
+              825.22,
+              826.06
+            ]
+          ]
+        }
+      ]
+    },
+    "C57": {
+      "t_start": 827.08,
+      "t_end": 837.96,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Lewat tengah malam, kentongan mulai dipukul dari ujung kampung. Makin lama makin dekat. Api lilin Sari mulai miring, pelan, lalu bergoyang tidak stabil.",
+          "words": 23,
+          "gain_db": 0.47,
+          "t_start": 827.08,
+          "t_end": 837.96,
+          "segments": [
+            [
+              827.08,
+              828.2
+            ],
+            [
+              828.82,
+              832.36
+            ],
+            [
+              833.26,
+              835.02
+            ],
+            [
+              835.48,
+              835.88
+            ],
+            [
+              836.64,
+              837.96
+            ]
+          ]
+        }
+      ]
+    },
+    "C58": {
+      "t_start": 839.56,
+      "t_end": 856.74,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Serangga di luar berhenti. Sunyi sekali. Dari jendela, di halaman yang gelap, bayangan babi besar itu berhenti bergerak. Dia menatap ke arah rumah Sari, lama sekali, seperti menunggu keputusan dari dalam rumah itu sendiri.",
+          "words": 34,
+          "gain_db": 0.47,
+          "t_start": 839.56,
+          "t_end": 856.74,
+          "segments": [
+            [
+              839.56,
+              841.2
+            ],
+            [
+              841.86,
+              843.14
+            ],
+            [
+              844.26,
+              847.88
+            ],
+            [
+              848.88,
+              849.96
+            ],
+            [
+              850.48,
+              853.72
+            ],
+            [
+              854.18,
+              856.74
+            ]
+          ]
+        }
+      ]
+    },
+    "C59": {
+      "t_start": 857.68,
+      "t_end": 870.98,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (dalam hati)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam hati, Sari memohon, \"Dia melihatku. Dia tahu aku di sini, di depan baskom ini. Mas, kenapa kamu berhenti? Lari, Mas. Warga sudah dekat sekali.\"",
+          "words": 25,
+          "gain_db": 0.47,
+          "t_start": 857.68,
+          "t_end": 870.98,
+          "segments": [
+            [
+              857.68,
+              858.52
+            ],
+            [
+              858.94,
+              859.68
+            ],
+            [
+              860.6,
+              861.6
+            ],
+            [
+              862.42,
+              863.68
+            ],
+            [
+              864.1,
+              866.04
+            ],
+            [
+              866.76,
+              867.86
+            ],
+            [
+              868.6,
+              869.36
+            ],
+            [
+              869.78,
+              870.98
+            ]
+          ]
+        }
+      ]
+    },
+    "C60": {
+      "t_start": 872.1,
+      "t_end": 888.62,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Api itu bergoyang hebat sekarang, miring sampai hampir menyentuh air. Aturannya jelas: padamkan, dan Bambang pulang selamat. Sari mengangkat tangannya ke atas api, persis seperti enam malam sebelumnya, persis seperti yang selalu dia lakukan.",
+          "words": 34,
+          "gain_db": 0.47,
+          "t_start": 872.1,
+          "t_end": 888.62,
+          "segments": [
+            [
+              872.1,
+              873.82
+            ],
+            [
+              874.24,
+              876.24
+            ],
+            [
+              877.34,
+              878.24
+            ],
+            [
+              878.78,
+              881.1
+            ],
+            [
+              882.0,
+              884.04
+            ],
+            [
+              884.44,
+              888.62
+            ]
+          ]
+        }
+      ]
+    },
+    "C61": {
+      "t_start": 889.46,
+      "t_end": 904.9,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari menulis, \"Tanganku gemetar di atas api itu, Laras. Satu gerakan saja, Bapakmu pulang. Satu gerakan saja... dan kamu yang diambil sebelum fajar.\"",
+          "words": 25,
+          "gain_db": 0.47,
+          "t_start": 889.46,
+          "t_end": 904.9,
+          "segments": [
+            [
+              889.46,
+              890.54
+            ],
+            [
+              891.1,
+              896.2
+            ],
+            [
+              896.9,
+              898.18
+            ],
+            [
+              898.82,
+              899.68
+            ],
+            [
+              900.28,
+              901.66
+            ],
+            [
+              902.04,
+              904.9
+            ]
+          ]
+        }
+      ]
+    },
+    "C62": {
+      "t_start": 907.7,
+      "t_end": 921.3,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Tangan itu berhenti. Lalu ditarik kembali, pelan-pelan, ke pangkuannya. Sari menatap api itu, dan untuk pertama kalinya dalam tujuh malam, dia tidak menjaganya.",
+          "words": 23,
+          "gain_db": 0.47,
+          "t_start": 907.7,
+          "t_end": 921.3,
+          "segments": [
+            [
+              907.7,
+              909.06
+            ],
+            [
+              909.96,
+              911.3
+            ],
+            [
+              912.2,
+              913.72
+            ],
+            [
+              914.38,
+              916.24
+            ],
+            [
+              916.68,
+              919.62
+            ],
+            [
+              920.18,
+              921.3
+            ]
+          ]
+        }
+      ]
+    },
+    "C63": {
+      "t_start": 922.5,
+      "t_end": 934.24,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Hening. Kentongan berhenti. Lalu api lilin itu padam sendiri, di tengah baskom air, tanpa ditiup siapa pun. Rumah itu gelap total.",
+          "words": 21,
+          "gain_db": 0.47,
+          "t_start": 922.5,
+          "t_end": 934.24,
+          "segments": [
+            [
+              922.5,
+              923.62
+            ],
+            [
+              924.3,
+              925.5
+            ],
+            [
+              926.1,
+              928.78
+            ],
+            [
+              929.38,
+              930.46
+            ],
+            [
+              930.92,
+              934.24
+            ]
+          ]
+        }
+      ]
+    },
+    "C64": {
+      "t_start": 935.44,
+      "t_end": 955.62,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari menulis, \"Malam itu aku memilihmu, Laras. Bukan karena aku tidak sayang Bapakmu. Tapi karena tidak ada ibu yang boleh menjaga lilin untuk kematian anaknya sendiri. Maafkan Ibu, Laras. Malam itu Ibu memilih, dan Ibu akan menanggungnya seumur hidup.\"",
+          "words": 41,
+          "gain_db": 0.47,
+          "t_start": 935.44,
+          "t_end": 955.62,
+          "segments": [
+            [
+              935.44,
+              936.34
+            ],
+            [
+              936.76,
+              937.7
+            ],
+            [
+              938.58,
+              940.48
+            ],
+            [
+              940.92,
+              943.18
+            ],
+            [
+              943.68,
+              951.08
+            ],
+            [
+              951.68,
+              955.62
+            ]
+          ]
+        }
+      ]
+    },
+    "C65": {
+      "t_start": 956.42,
+      "t_end": 973.64,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Fajar datang. Pintu belakang tidak terbuka. Bambang tidak pulang malam itu, dan tidak pulang malam-malam berikutnya. Warga hanya menemukan kain hitam di selokan ujung kampung, tersangkut di lumpur, seperti ditinggalkan pemiliknya yang berlari.",
+          "words": 33,
+          "gain_db": 0.47,
+          "t_start": 956.42,
+          "t_end": 973.64,
+          "segments": [
+            [
+              956.42,
+              957.54
+            ],
+            [
+              958.12,
+              959.92
+            ],
+            [
+              960.7,
+              965.1
+            ],
+            [
+              965.76,
+              969.12
+            ],
+            [
+              969.6,
+              970.84
+            ],
+            [
+              971.38,
+              973.64
+            ]
+          ]
+        }
+      ]
+    },
+    "C66": {
+      "t_start": 974.44,
+      "t_end": 991.68,
+      "bagian": 4,
+      "subs": [
+        {
+          "part": 4,
+          "file": "Generated_Audio_December_12__2026_-_6_13PM_3_nrun.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Di dalam kain hitam itu masih ada uang, basah, berlumpur. Tidak ada yang berani menyentuhnya. Warga menguburnya di tanah kosong, jauh dari rumah-rumah mereka, dan malam itu tidak ada satu pun warga yang berani berjaga sendirian.",
+          "words": 36,
+          "gain_db": 0.47,
+          "t_start": 974.44,
+          "t_end": 991.68,
+          "segments": [
+            [
+              974.44,
+              977.54
+            ],
+            [
+              977.9,
+              979.52
+            ],
+            [
+              980.26,
+              981.7
+            ],
+            [
+              982.46,
+              985.8
+            ],
+            [
+              986.62,
+              987.5
+            ],
+            [
+              987.88,
+              991.68
+            ]
+          ]
+        }
+      ]
+    },
+    "C67": {
+      "t_start": 992.48,
+      "t_end": 1012.36,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari mengaku, \"Sebelum kain itu dikubur warga, kuambil selembar dari lipatannya, Laras. Bukan untuk dipakai. Untuk bukti, kalau suatu hari kamu bertanya kenapa Bapakmu tidak pernah pulang, dan kenapa Ibu tidak pernah berani menjawabnya dengan jujur.\"",
+          "words": 38,
+          "gain_db": 1.02,
+          "t_start": 992.48,
+          "t_end": 1012.36,
+          "segments": [
+            [
+              992.48,
+              993.64
+            ],
+            [
+              994.24,
+              995.12
+            ],
+            [
+              995.84,
+              997.88
+            ],
+            [
+              998.54,
+              1001.24
+            ],
+            [
+              1001.72,
+              1002.84
+            ],
+            [
+              1003.44,
+              1006.38
+            ],
+            [
+              1007.06,
+              1008.88
+            ],
+            [
+              1009.4,
+              1012.36
+            ]
+          ]
+        }
+      ]
+    },
+    "C68": {
+      "t_start": 1013.16,
+      "t_end": 1032.48,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Sari melanjutkan dalam suratnya, \"Uang yang tersisa di rumah, kukembalikan diam-diam ke rumah-rumah yang kehilangan. Tidak semua kembali, Laras. Tapi aku tidak mau menyimpan satu rupiah pun lagi. Uang itu bukan rezeki, Laras. Uang itu utang yang ditagih dari rumah kita.\"",
+          "words": 41,
+          "gain_db": 1.02,
+          "t_start": 1013.16,
+          "t_end": 1032.48,
+          "segments": [
+            [
+              1013.16,
+              1015.28
+            ],
+            [
+              1016.1,
+              1017.52
+            ],
+            [
+              1018.18,
+              1026.86
+            ],
+            [
+              1027.48,
+              1029.24
+            ],
+            [
+              1029.7,
+              1032.48
+            ]
+          ]
+        }
+      ]
+    },
+    "C69": {
+      "t_start": 1033.6,
+      "t_end": 1049.14,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Seminggu kemudian, Sari pergi dari kampung itu membawa Laras. Rumah kecil itu ditinggalkan kosong, perabotnya dibiarkan, baskomnya tetap di lantai ruang tengah, seperti menunggu seseorang duduk lagi di depannya, menjaga api yang sudah tidak ada.",
+          "words": 35,
+          "gain_db": 1.02,
+          "t_start": 1033.6,
+          "t_end": 1049.14,
+          "segments": [
+            [
+              1033.6,
+              1034.68
+            ],
+            [
+              1035.3,
+              1037.48
+            ],
+            [
+              1038.02,
+              1039.88
+            ],
+            [
+              1040.3,
+              1041.28
+            ],
+            [
+              1041.76,
+              1046.76
+            ],
+            [
+              1047.12,
+              1049.14
+            ]
+          ]
+        }
+      ]
+    },
+    "C70": {
+      "t_start": 1049.98,
+      "t_end": 1065.9,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Bertahun-tahun surat itu tidak pernah dikirim. Sari menyimpannya di dalam amplop cokelat, bersama kain hitam yang dilipat rapi, sampai Laras dewasa dan membukanya sendiri, bertahun-tahun kemudian, jauh dari kampung itu, jauh dari Gunung Kawi.",
+          "words": 34,
+          "gain_db": 1.02,
+          "t_start": 1049.98,
+          "t_end": 1065.9,
+          "segments": [
+            [
+              1049.98,
+              1052.4
+            ],
+            [
+              1052.88,
+              1060.54
+            ],
+            [
+              1061.04,
+              1061.6
+            ],
+            [
+              1061.96,
+              1062.52
+            ],
+            [
+              1062.98,
+              1064.16
+            ],
+            [
+              1064.58,
+              1065.9
+            ]
+          ]
+        }
+      ]
+    },
+    "C71": {
+      "t_start": 1066.84,
+      "t_end": 1081.88,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Laras dewasa kembali ke kampung itu, dan masuk ke rumah kosong peninggalan orang tuanya. Perabotnya masih sama. Dan di lantai ruang tengah, baskom itu masih ada, berdebu, kering, persis di tempat ibunya dulu duduk tujuh malam berturut-turut.",
+          "words": 37,
+          "gain_db": 1.02,
+          "t_start": 1066.84,
+          "t_end": 1081.88,
+          "segments": [
+            [
+              1066.84,
+              1071.68
+            ],
+            [
+              1072.3,
+              1073.34
+            ],
+            [
+              1073.92,
+              1076.9
+            ],
+            [
+              1077.42,
+              1077.86
+            ],
+            [
+              1078.3,
+              1078.64
+            ],
+            [
+              1079.08,
+              1081.88
+            ]
+          ]
+        }
+      ]
+    },
+    "C72": {
+      "t_start": 1083.06,
+      "t_end": 1097.3,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Laras dewasa",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Laras berkata pelan, \"Ibu... jadi ini baskomnya. Tujuh malam Ibu duduk di sini, menjaga api ini, supaya aku tetap hidup. Ibu duduk di sini sendirian, tujuh malam, dan tidak ada yang menjaga Ibu.\"",
+          "words": 33,
+          "gain_db": 1.02,
+          "t_start": 1083.06,
+          "t_end": 1097.3,
+          "segments": [
+            [
+              1083.06,
+              1084.28
+            ],
+            [
+              1085.14,
+              1085.38
+            ],
+            [
+              1086.0,
+              1087.18
+            ],
+            [
+              1087.8,
+              1089.3
+            ],
+            [
+              1089.72,
+              1092.24
+            ],
+            [
+              1092.8,
+              1094.2
+            ],
+            [
+              1094.62,
+              1095.38
+            ],
+            [
+              1095.8,
+              1097.3
+            ]
+          ]
+        }
+      ]
+    },
+    "C73": {
+      "t_start": 1098.24,
+      "t_end": 1111.96,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Malam itu Laras menginap di rumah kosong itu. Dia tidak menyalakan lilin apa pun. Dia tidur di kamar belakang, dan membiarkan ruang tengah gelap seperti adanya, hanya baskom kering itu yang tertinggal di lantai, diam, tidak menyala.",
+          "words": 37,
+          "gain_db": 1.02,
+          "t_start": 1098.24,
+          "t_end": 1111.96,
+          "segments": [
+            [
+              1098.24,
+              1100.54
+            ],
+            [
+              1100.96,
+              1107.38
+            ],
+            [
+              1107.78,
+              1110.22
+            ],
+            [
+              1110.6,
+              1110.96
+            ],
+            [
+              1111.32,
+              1111.96
+            ]
+          ]
+        }
+      ]
+    },
+    "C74": {
+      "t_start": 1114.26,
+      "t_end": 1129.92,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Tengah malam, Laras terbangun. Bukan karena suara. Karena sunyi. Serangga di luar berhenti, dan dari ruang tengah ada cahaya kecil yang tidak seharusnya ada, berdenyut pelan di celah pintu, seperti napas seseorang yang menunggu.",
+          "words": 34,
+          "gain_db": 1.02,
+          "t_start": 1114.26,
+          "t_end": 1129.92,
+          "segments": [
+            [
+              1114.26,
+              1115.06
+            ],
+            [
+              1115.48,
+              1116.28
+            ],
+            [
+              1116.76,
+              1117.84
+            ],
+            [
+              1118.32,
+              1119.16
+            ],
+            [
+              1119.66,
+              1121.0
+            ],
+            [
+              1121.4,
+              1125.5
+            ],
+            [
+              1126.02,
+              1129.92
+            ]
+          ]
+        }
+      ]
+    },
+    "C75": {
+      "t_start": 1131.32,
+      "t_end": 1147.54,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Di lantai ruang tengah, di dalam baskom air itu, sebatang lilin menyala tegak. Tanpa siapa-siapa. Apinya tenang, seperti sedang dijaga seseorang yang tidak terlihat.",
+          "words": 24,
+          "gain_db": 1.02,
+          "t_start": 1131.32,
+          "t_end": 1147.54,
+          "segments": [
+            [
+              1131.32,
+              1133.64
+            ],
+            [
+              1134.0,
+              1135.94
+            ],
+            [
+              1136.54,
+              1141.0
+            ],
+            [
+              1141.96,
+              1143.18
+            ],
+            [
+              1143.74,
+              1147.54
+            ]
+          ]
+        }
+      ]
+    },
+    "C76": {
+      "t_start": 1148.58,
+      "t_end": 1158.4,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Sari (kutipan surat)",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Dalam suratnya, Sari menulis, \"Uang yang diambil dari dinding tetangga selalu ditagih dari dalam rumah sendiri.\"",
+          "words": 16,
+          "gain_db": 1.02,
+          "t_start": 1148.58,
+          "t_end": 1158.4,
+          "segments": [
+            [
+              1148.58,
+              1149.8
+            ],
+            [
+              1150.36,
+              1151.28
+            ],
+            [
+              1152.1,
+              1158.4
+            ]
+          ]
+        }
+      ]
+    },
+    "C77": {
+      "t_start": 1159.2,
+      "t_end": 1176.4,
+      "bagian": 5,
+      "subs": [
+        {
+          "part": 5,
+          "file": "Generated_Audio_December_12__2026_-_6_04PM.wav",
+          "speaker": "Nora",
+          "speaker_beatmap": "Nora",
+          "voice": "Google AI Studio TTS narator tunggal",
+          "text": "Kalau di kampungmu ada cerita seperti ini, tulis di komentar. Ceritamu bisa menjadi kisah kita berikutnya. Dan malam ini, sebelum tidur, periksa dulu... siapa yang menjaga apimu?",
+          "words": 27,
+          "gain_db": 1.02,
+          "t_start": 1159.2,
+          "t_end": 1176.4,
+          "segments": [
+            [
+              1159.2,
+              1163.14
+            ],
+            [
+              1163.66,
+              1165.1
+            ],
+            [
+              1165.88,
+              1169.02
+            ],
+            [
+              1169.66,
+              1170.8
+            ],
+            [
+              1171.32,
+              1172.3
+            ],
+            [
+              1172.8,
+              1176.4
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "sfx": [
+    {
+      "chunk": "C2",
+      "file": "22-kertas-dibalik",
+      "t": 27.84,
+      "gain": 0.5,
+      "dur": 1.0,
+      "anchor": null,
+      "offset_file": 1.5,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C2",
+      "file": "58-kain-berdesir",
+      "t": 37.18,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "kain",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": false
+    },
+    {
+      "chunk": "C4",
+      "file": "36-tetesan-air",
+      "t": 67.2,
+      "gain": 3.5,
+      "dur": 3.0,
+      "anchor": "Dulu",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C5",
+      "file": "24-derit-pintu",
+      "t": 89.14,
+      "gain": 0.55,
+      "dur": 1.4,
+      "anchor": "pulang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C8",
+      "file": "39-langkah-pelan",
+      "t": 123.36,
+      "gain": 1.6,
+      "dur": 3.5,
+      "anchor": "pergi",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C10",
+      "file": "53-air-bergerak",
+      "t": 155.32,
+      "gain": 0.7,
+      "dur": 2.5,
+      "anchor": "baskom",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C12",
+      "file": "64-kentongan",
+      "t": 191.92,
+      "gain": 0.55,
+      "dur": 2.2,
+      "anchor": "kentongan",
+      "offset_file": 0.4,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C13",
+      "file": "65-gesekan-dinding",
+      "t": 198.82,
+      "gain": 0.9,
+      "dur": 2.4,
+      "anchor": "gesekan",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C14",
+      "file": "13-detak-jantung",
+      "t": 210.88,
+      "gain": 0.1,
+      "dur": 3.6,
+      "anchor": "suara",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C15",
+      "file": "24-derit-pintu",
+      "t": 222.74,
+      "gain": 0.55,
+      "dur": 1.4,
+      "anchor": "berderit",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C15",
+      "file": "58-kain-berdesir",
+      "t": 228.72,
+      "gain": 0.14,
+      "dur": 1.2,
+      "anchor": "kain",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C16",
+      "file": "58-kain-berdesir",
+      "t": 233.68,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": null,
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C17",
+      "file": "58-kain-berdesir",
+      "t": 249.53,
+      "gain": 0.1,
+      "dur": 1.0,
+      "anchor": "menghitung",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C21",
+      "file": "13-detak-jantung",
+      "t": 300.7,
+      "gain": 0.09,
+      "dur": 3.6,
+      "anchor": "bergoyang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C22",
+      "file": "24-derit-pintu",
+      "t": 316.0,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "pulang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C22",
+      "file": "35-napas-berat",
+      "t": 320.05,
+      "gain": 0.5,
+      "dur": 2.0,
+      "anchor": "napasnya",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true,
+      "t_sebelum_penyesuaian_jarak": 320.04
+    },
+    {
+      "chunk": "C23",
+      "file": "64-kentongan",
+      "t": 329.84,
+      "gain": 0.8,
+      "dur": 3.0,
+      "anchor": "kentongan",
+      "offset_file": 0.3,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C25",
+      "file": "65-gesekan-dinding",
+      "t": 356.54,
+      "gain": 0.75,
+      "dur": 2.4,
+      "anchor": "menggesek",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C26",
+      "file": "57-sakelar-lampu",
+      "t": 365.66,
+      "gain": 0.18,
+      "dur": 0.5,
+      "anchor": "padam",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C26",
+      "file": "13-detak-jantung",
+      "t": 370.36,
+      "gain": 0.09,
+      "dur": 3.6,
+      "anchor": "menahan",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C27",
+      "file": "24-derit-pintu",
+      "t": 382.52,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "pulang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C30",
+      "file": "58-kain-berdesir",
+      "t": 427.06,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "melipat",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C35",
+      "file": "53-air-bergerak",
+      "t": 490.9,
+      "gain": 0.6,
+      "dur": 2.0,
+      "anchor": "memadamkannya",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C36",
+      "file": "24-derit-pintu",
+      "t": 500.02,
+      "gain": 0.55,
+      "dur": 1.4,
+      "anchor": "terbuka",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C36",
+      "file": "35-napas-berat",
+      "t": 504.07,
+      "gain": 0.5,
+      "dur": 2.0,
+      "anchor": "napasnya",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true,
+      "t_sebelum_penyesuaian_jarak": 503.9
+    },
+    {
+      "chunk": "C38",
+      "file": "53-air-bergerak",
+      "t": 526.58,
+      "gain": 0.5,
+      "dur": 2.0,
+      "anchor": null,
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C39",
+      "file": "64-kentongan",
+      "t": 546.3,
+      "gain": 0.85,
+      "dur": 3.2,
+      "anchor": "Kentongan",
+      "offset_file": 0.2,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C40",
+      "file": "13-detak-jantung",
+      "t": 559.24,
+      "gain": 0.11,
+      "dur": 3.6,
+      "anchor": "bergoyang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C41",
+      "file": "13-detak-jantung",
+      "t": 573.92,
+      "gain": 0.11,
+      "dur": 3.6,
+      "anchor": "bahaya",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C42",
+      "file": "64-kentongan",
+      "t": 584.76,
+      "gain": 1.0,
+      "dur": 3.6,
+      "anchor": "kentongan",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C42",
+      "file": "40-langkah-lari",
+      "t": 590.42,
+      "gain": 0.55,
+      "dur": 3.0,
+      "anchor": "berlari",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C43",
+      "file": "64-kentongan",
+      "t": 596.66,
+      "gain": 1.0,
+      "dur": 2.5,
+      "anchor": null,
+      "offset_file": 0.65,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C43",
+      "file": "66-babi-mendengus",
+      "t": 605.6,
+      "gain": 0.45,
+      "dur": 1.1,
+      "anchor": "berhenti",
+      "offset_file": 0.7,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C44",
+      "file": "24-derit-pintu",
+      "t": 622.0,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "pintu",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C46",
+      "file": "48-pintu-ditutup",
+      "t": 650.0,
+      "gain": 0.35,
+      "dur": 1.2,
+      "anchor": "pulang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C49",
+      "file": "13-detak-jantung",
+      "t": 702.36,
+      "gain": 0.08,
+      "dur": 3.6,
+      "anchor": "Jangan",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C54",
+      "file": "58-kain-berdesir",
+      "t": 785.66,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "kain",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C57",
+      "file": "64-kentongan",
+      "t": 828.82,
+      "gain": 0.7,
+      "dur": 3.4,
+      "anchor": "kentongan",
+      "offset_file": 0.2,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C57",
+      "file": "13-detak-jantung",
+      "t": 833.26,
+      "gain": 0.09,
+      "dur": 3.6,
+      "anchor": "Api",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C58",
+      "file": "66-babi-mendengus",
+      "t": 848.88,
+      "gain": 0.6,
+      "dur": 1.1,
+      "anchor": "berhenti",
+      "offset_file": 0.75,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C59",
+      "file": "13-detak-jantung",
+      "t": 860.94,
+      "gain": 0.11,
+      "dur": 3.6,
+      "anchor": "melihatku",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C60",
+      "file": "13-detak-jantung",
+      "t": 872.66,
+      "gain": 0.12,
+      "dur": 3.6,
+      "anchor": "bergoyang",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C63",
+      "file": "15-dentum-rendah",
+      "t": 929.18,
+      "gain": 1.5,
+      "dur": 0.55,
+      "anchor": "sendiri",
+      "offset_file": 0.1,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C65",
+      "file": "53-air-bergerak",
+      "t": 967.66,
+      "gain": 0.55,
+      "dur": 2.5,
+      "anchor": "selokan",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C66",
+      "file": "41-langkah-tanah",
+      "t": 982.84,
+      "gain": 0.25,
+      "dur": 3.0,
+      "anchor": "menguburnya",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C67",
+      "file": "58-kain-berdesir",
+      "t": 999.04,
+      "gain": 0.1,
+      "dur": 1.2,
+      "anchor": "selembar",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C68",
+      "file": "39-langkah-pelan",
+      "t": 1019.82,
+      "gain": 2.0,
+      "dur": 3.0,
+      "anchor": "rumah-rumah",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C70",
+      "file": "22-kertas-dibalik",
+      "t": 1054.28,
+      "gain": 0.5,
+      "dur": 1.0,
+      "anchor": "amplop",
+      "offset_file": 1.5,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C70",
+      "file": "58-kain-berdesir",
+      "t": 1058.54,
+      "gain": 0.12,
+      "dur": 1.2,
+      "anchor": "kain",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C71",
+      "file": "24-derit-pintu",
+      "t": 1069.48,
+      "gain": 0.5,
+      "dur": 1.4,
+      "anchor": "masuk",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C71",
+      "file": "39-langkah-pelan",
+      "t": 1074.84,
+      "gain": 1.8,
+      "dur": 3.0,
+      "anchor": "lantai",
+      "offset_file": 0.0,
+      "anchor_anchored_asr": true
+    },
+    {
+      "chunk": "C72",
+      "file": "22-kertas-dibalik",
+      "t": 1083.36,
+      "gain": 0.35,
+      "dur": 1.0,
+      "anchor": null,
+      "offset_file": 1.5,
+      "anchor_anchored_asr": true
+    }
+  ],
+  "sfx_spacing_min_s": 4.05,
+  "sfx_penyesuaian_jarak": [
+    {
+      "chunk": "C22",
+      "file": "35-napas-berat",
+      "geser_s": 0.01,
+      "arah": "mundur",
+      "alasan": "jarak ke C22/24-derit-pintu <4 dtk"
+    },
+    {
+      "chunk": "C36",
+      "file": "35-napas-berat",
+      "geser_s": 0.17,
+      "arah": "mundur",
+      "alasan": "jarak ke C36/24-derit-pintu <4 dtk"
+    }
+  ],
+  "jumpscare_hits": [
+    {
+      "n": 1,
+      "chunk": "C43",
+      "visual": "babi luka melintas halaman (partial)",
+      "hit_t": 596.66,
+      "hit_sound": "64-kentongan (BUKAN dentum), onset strike dialign ke awal C43+0,1",
+      "buildup": "pre-gap 1,6 dtk hening suara, serangga 0, bed/angin/api di-duck x0,22 (faktor efektif bed 0,099 angin 0,077), tanpa SFX lain di lembah",
+      "pengukuran_lembah": {
+        "label": "hit1 C43 kentongan",
+        "hit_t": 596.66,
+        "lembah_1dtk_sebelum_hit_rms_dbfs": -46.72,
+        "lembah_pregap_rms_dbfs": -52.98,
+        "hit_0_5dtk_rms_dbfs": -24.95,
+        "selisih_lembah1dtk_ke_hit_db": 21.77,
+        "selisih_pregap_ke_hit_db": 28.03
+      }
+    },
+    {
+      "n": 2,
+      "chunk": "C58",
+      "visual": "bayangan babi berhenti menatap rumah (awal klimaks)",
+      "hit_t": 848.88,
+      "hit_sound": "66-babi-mendengus onset di kata berhenti ke-2",
+      "buildup": "pre-gap 1,6 dtk + dari awal C58 s.d. hit bed/angin/api di-duck x0,22 (faktor efektif bed 0,077 angin 0,055), serangga 0, kentongan/detak C57 selesai sebelum pre-gap, + hening terdesain 1,0 dtk tepat sebelum kata berhenti ke-2 (tanpa ini lembah 1 dtk sebelum hit terisi narasi, selisih terukur hanya 0,41 dB)",
+      "pengukuran_lembah": {
+        "label": "hit2 C58 dengus babi",
+        "hit_t": 848.88,
+        "lembah_1dtk_sebelum_hit_rms_dbfs": -49.67,
+        "lembah_pregap_rms_dbfs": -42.76,
+        "hit_0_5dtk_rms_dbfs": -16.6,
+        "selisih_lembah1dtk_ke_hit_db": 33.07,
+        "selisih_pregap_ke_hit_db": 26.16
+      }
+    }
+  ],
+  "dentum_t": 929.18,
+  "dentum_check": {
+    "dentum_t": 929.18,
+    "lf_rms_dentum_0_5dtk_dbfs": -16.01,
+    "lf_rms_sebelum_2dtk_dbfs": -21.17,
+    "lf_rms_sesudah_dbfs": -25.12
+  },
+  "master": {
+    "limiter": "aresample=96000,alimiter=limit=0.44:attack=2:release=40:level=false,aresample=24000 (true-peak limiter pola v1, oversampled; alimiter 24kHz limit 0,55 menyisakan TP -2,14 sehingga loudnorm linear tidak mencapai -17)",
+    "loudnorm": "2-pass LINEAR I=-17 TP=-1,5 LRA=11",
+    "loudnorm_measured_setelah_limiter": {
+      "input_i": "-22.17",
+      "input_tp": "-6.68",
+      "input_lra": "5.70",
+      "input_thresh": "-33.15",
+      "output_i": "-16.98",
+      "output_tp": "-1.50",
+      "output_lra": "5.60",
+      "output_thresh": "-27.93",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.02"
+    },
+    "final_lufs": -17.01,
+    "final_lra": 5.7,
+    "final_true_peak_dbtp": -1.5
+  }
+}
