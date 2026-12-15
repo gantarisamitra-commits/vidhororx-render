@@ -1,0 +1,2071 @@
+{
+ "proyek": "Day 04 Horor ID Tumbal — Helm Penumpang Itu Masih Hangat — Depok 2023",
+ "standar": "word-timed dari teks narasi resmi, maks 2 baris, maks 46 char/baris, putih DejaVu Sans Bold 33px@1920x1080 stroke hitam 2px bawah-tengah (wrapper)",
+ "catatan_v2": "timing digeser mengikuti alignment-v2; unit kalimat C52 yang hilang di TTS dihapus — C52 hanya kalimat satpam yang terucap (158,66-166,90 src Bagian 2)",
+ "unit_count": 211,
+ "unit": [
+  {
+   "chunk": "C2",
+   "start": 6.5,
+   "end": 12.9,
+   "text": "Di Depok, tahun dua ribu dua puluh tiga, seorang driver ojek online hanya mengambil",
+   "lines": [
+    "Di Depok, tahun dua ribu dua puluh tiga,",
+    "seorang driver ojek online hanya mengambil"
+   ]
+  },
+  {
+   "chunk": "C2",
+   "start": 12.9,
+   "end": 18.79,
+   "text": "tujuh penumpang setiap malam. Penumpang ketujuh dilarang bicara sampai tiba,",
+   "lines": [
+    "tujuh penumpang setiap malam. Penumpang",
+    "ketujuh dilarang bicara sampai tiba,"
+   ]
+  },
+  {
+   "chunk": "C2",
+   "start": 19.02,
+   "end": 22.87,
+   "text": "dan penumpang terakhir tidak boleh diturunkan di alamat kosong.",
+   "lines": [
+    "dan penumpang terakhir tidak boleh diturunkan",
+    "di alamat kosong."
+   ]
+  },
+  {
+   "chunk": "C3",
+   "start": 23.67,
+   "end": 28.93,
+   "text": "Cerita ini datang sebagai surat dari seorang penumpang, bersama helm penumpang yang ia",
+   "lines": [
+    "Cerita ini datang sebagai surat dari seorang",
+    "penumpang, bersama helm penumpang yang ia"
+   ]
+  },
+  {
+   "chunk": "C3",
+   "start": 28.93,
+   "end": 35.15,
+   "text": "kirim dalam sebuah kardus. Nama dan tempat disamarkan, dan kisah ini tidak diklaim",
+   "lines": [
+    "kirim dalam sebuah kardus. Nama dan tempat",
+    "disamarkan, dan kisah ini tidak diklaim"
+   ]
+  },
+  {
+   "chunk": "C3",
+   "start": 35.15,
+   "end": 37.7,
+   "text": "sebagai peristiwa yang terverifikasi.",
+   "lines": [
+    "sebagai peristiwa yang terverifikasi."
+   ]
+  },
+  {
+   "chunk": "C4",
+   "start": 38.37,
+   "end": 43.2,
+   "text": "Penumpang itu bernama Nadia. Umurnya dua puluh sembilan tahun,",
+   "lines": [
+    "Penumpang itu bernama Nadia. Umurnya dua puluh",
+    "sembilan tahun,"
+   ]
+  },
+  {
+   "chunk": "C4",
+   "start": 43.33,
+   "end": 48.2,
+   "text": "penyiar radio malam di Depok, dan suaranya adalah pekerjaannya.",
+   "lines": [
+    "penyiar radio malam di Depok, dan suaranya",
+    "adalah pekerjaannya."
+   ]
+  },
+  {
+   "chunk": "C4",
+   "start": 48.33,
+   "end": 54.33,
+   "text": "Setiap selesai siaran, ia menelepon ibunya, supaya ibunya tahu ia sudah dalam perjalanan",
+   "lines": [
+    "Setiap selesai siaran, ia menelepon ibunya,",
+    "supaya ibunya tahu ia sudah dalam perjalanan"
+   ]
+  },
+  {
+   "chunk": "C4",
+   "start": 54.33,
+   "end": 55.12,
+   "text": "pulang.",
+   "lines": [
+    "pulang."
+   ]
+  },
+  {
+   "chunk": "C5",
+   "start": 55.82,
+   "end": 61.78,
+   "text": "Malam itu siarannya selesai lewat tengah malam. Nadia memesan ojek online dari depan",
+   "lines": [
+    "Malam itu siarannya selesai lewat tengah",
+    "malam. Nadia memesan ojek online dari depan"
+   ]
+  },
+  {
+   "chunk": "C5",
+   "start": 61.78,
+   "end": 66.62,
+   "text": "studio menuju kosnya, perjalanan yang biasanya tidak sampai setengah jam bila jalanan",
+   "lines": [
+    "studio menuju kosnya, perjalanan yang biasanya",
+    "tidak sampai setengah jam bila jalanan"
+   ]
+  },
+  {
+   "chunk": "C5",
+   "start": 66.62,
+   "end": 67.43,
+   "text": "kosong.",
+   "lines": [
+    "kosong."
+   ]
+  },
+  {
+   "chunk": "C6",
+   "start": 68.12,
+   "end": 74.3,
+   "text": "Di layar teleponnya, nama driver itu Rudi. Dua kata yang menggerakkan Rudi malam itu",
+   "lines": [
+    "Di layar teleponnya, nama driver itu Rudi. Dua",
+    "kata yang menggerakkan Rudi malam itu"
+   ]
+  },
+  {
+   "chunk": "C6",
+   "start": 74.3,
+   "end": 80.88,
+   "text": "adalah takut bisu, walau Nadia belum tahu apa artinya, dan Rudi sendiri tidak pernah",
+   "lines": [
+    "adalah takut bisu, walau Nadia belum tahu apa",
+    "artinya, dan Rudi sendiri tidak pernah"
+   ]
+  },
+  {
+   "chunk": "C6",
+   "start": 80.88,
+   "end": 82.53,
+   "text": "menjelaskannya di awal.",
+   "lines": [
+    "menjelaskannya di awal."
+   ]
+  },
+  {
+   "chunk": "C7",
+   "start": 83.93,
+   "end": 90.02,
+   "text": "Sebelum motor itu datang, sebuah pesan masuk dari Rudi. Nadia membaca pesan itu",
+   "lines": [
+    "Sebelum motor itu datang, sebuah pesan masuk",
+    "dari Rudi. Nadia membaca pesan itu"
+   ]
+  },
+  {
+   "chunk": "C7",
+   "start": 90.03,
+   "end": 96.74,
+   "text": "pelan-pelan. Mbak, nanti jangan bicara apa pun sampai tiba. Kalau helmnya terasa hangat,",
+   "lines": [
+    "pelan-pelan. Mbak, nanti jangan bicara apa pun",
+    "sampai tiba. Kalau helmnya terasa hangat,"
+   ]
+  },
+  {
+   "chunk": "C7",
+   "start": 96.75,
+   "end": 97.76,
+   "text": "jangan dilepas.",
+   "lines": [
+    "jangan dilepas."
+   ]
+  },
+  {
+   "chunk": "C8",
+   "start": 98.72,
+   "end": 104.65,
+   "text": "Pesan kedua masuk menyusul, lebih pendek dari pesan pertama. Nadia membacanya dua kali.",
+   "lines": [
+    "Pesan kedua masuk menyusul, lebih pendek dari",
+    "pesan pertama. Nadia membacanya dua kali."
+   ]
+  },
+  {
+   "chunk": "C8",
+   "start": 105.16,
+   "end": 110.29,
+   "text": "Kalau alamat di aplikasi berubah, jangan turun sebelum ada orang lain yang melihat Mbak.",
+   "lines": [
+    "Kalau alamat di aplikasi berubah, jangan turun",
+    "sebelum ada orang lain yang melihat Mbak."
+   ]
+  },
+  {
+   "chunk": "C8",
+   "start": 110.66,
+   "end": 112.85,
+   "text": "Kita harus tiba sebelum pukul tiga.",
+   "lines": [
+    "Kita harus tiba sebelum pukul tiga."
+   ]
+  },
+  {
+   "chunk": "C9",
+   "start": 113.55,
+   "end": 118.08,
+   "text": "Nadia mengira itu aturan driver yang sedang lelah dan tidak ingin diajak mengobrol.",
+   "lines": [
+    "Nadia mengira itu aturan driver yang sedang",
+    "lelah dan tidak ingin diajak mengobrol."
+   ]
+  },
+  {
+   "chunk": "C9",
+   "start": 118.43,
+   "end": 123.37,
+   "text": "Ia membalas dengan satu kata persetujuan lewat pesan, lalu menunggu di tepi jalan yang",
+   "lines": [
+    "Ia membalas dengan satu kata persetujuan lewat",
+    "pesan, lalu menunggu di tepi jalan yang"
+   ]
+  },
+  {
+   "chunk": "C9",
+   "start": 123.37,
+   "end": 124.46,
+   "text": "mulai sepi.",
+   "lines": [
+    "mulai sepi."
+   ]
+  },
+  {
+   "chunk": "C10",
+   "start": 125.22,
+   "end": 129.67,
+   "text": "Di aplikasi, Nadia sempat melihat riwayat perjalanan Rudi malam itu.",
+   "lines": [
+    "Di aplikasi, Nadia sempat melihat riwayat",
+    "perjalanan Rudi malam itu."
+   ]
+  },
+  {
+   "chunk": "C10",
+   "start": 129.98,
+   "end": 134.47,
+   "text": "Enam perjalanan sudah selesai sebelum tengah malam, semuanya jarak pendek,",
+   "lines": [
+    "Enam perjalanan sudah selesai sebelum tengah",
+    "malam, semuanya jarak pendek,"
+   ]
+  },
+  {
+   "chunk": "C10",
+   "start": 134.5,
+   "end": 137.73,
+   "text": "dan perjalanan Nadia tercatat sebagai perjalanan ketujuh.",
+   "lines": [
+    "dan perjalanan Nadia tercatat sebagai",
+    "perjalanan ketujuh."
+   ]
+  },
+  {
+   "chunk": "C11",
+   "start": 138.4,
+   "end": 143.84,
+   "text": "Motor itu berhenti tepat di depannya. Rudi menyerahkan helm penumpang tanpa menoleh,",
+   "lines": [
+    "Motor itu berhenti tepat di depannya. Rudi",
+    "menyerahkan helm penumpang tanpa menoleh,"
+   ]
+  },
+  {
+   "chunk": "C11",
+   "start": 143.84,
+   "end": 148.15,
+   "text": "lalu bertanya dengan suara laki-laki yang serak. Mbak Nadia, ya.",
+   "lines": [
+    "lalu bertanya dengan suara laki-laki yang",
+    "serak. Mbak Nadia, ya."
+   ]
+  },
+  {
+   "chunk": "C12",
+   "start": 148.84,
+   "end": 153.39,
+   "text": "Tanpa berpikir, Nadia menjawab pelan. Iya, Pak.",
+   "lines": [
+    "Tanpa berpikir, Nadia menjawab pelan. Iya,",
+    "Pak."
+   ]
+  },
+  {
+   "chunk": "C13",
+   "start": 155.48,
+   "end": 161.52,
+   "text": "Jawaban sekecil itu seharusnya tidak berarti apa-apa. Tetapi tenggorokan Nadia langsung",
+   "lines": [
+    "Jawaban sekecil itu seharusnya tidak berarti",
+    "apa-apa. Tetapi tenggorokan Nadia langsung"
+   ]
+  },
+  {
+   "chunk": "C13",
+   "start": 161.52,
+   "end": 166.64,
+   "text": "terasa kering, seolah kata yang baru keluar itu tersangkut dan tidak mau kembali ke",
+   "lines": [
+    "terasa kering, seolah kata yang baru keluar",
+    "itu tersangkut dan tidak mau kembali ke"
+   ]
+  },
+  {
+   "chunk": "C13",
+   "start": 166.64,
+   "end": 167.47,
+   "text": "mulutnya.",
+   "lines": [
+    "mulutnya."
+   ]
+  },
+  {
+   "chunk": "C14",
+   "start": 168.19,
+   "end": 174.77,
+   "text": "Ia memakai helm penumpang itu. Bagian dalamnya hangat, terlalu hangat untuk helm yang",
+   "lines": [
+    "Ia memakai helm penumpang itu. Bagian dalamnya",
+    "hangat, terlalu hangat untuk helm yang"
+   ]
+  },
+  {
+   "chunk": "C14",
+   "start": 174.77,
+   "end": 180.45,
+   "text": "baru saja melewati jalan malam, seperti baru dilepas dari kepala seseorang yang masih",
+   "lines": [
+    "baru saja melewati jalan malam, seperti baru",
+    "dilepas dari kepala seseorang yang masih"
+   ]
+  },
+  {
+   "chunk": "C14",
+   "start": 180.45,
+   "end": 182.14,
+   "text": "bernapas di dalamnya.",
+   "lines": [
+    "bernapas di dalamnya."
+   ]
+  },
+  {
+   "chunk": "C15",
+   "start": 183.14,
+   "end": 190.28,
+   "text": "Dalam suratnya, Nadia menulis, waktu itu aku baru sadar. Tumbalnya suara siapa pun yang",
+   "lines": [
+    "Dalam suratnya, Nadia menulis, waktu itu aku",
+    "baru sadar. Tumbalnya suara siapa pun yang"
+   ]
+  },
+  {
+   "chunk": "C15",
+   "start": 190.28,
+   "end": 195.55,
+   "text": "menjawab driver itu. Dan aku sudah menjawabnya sebelum motor itu bergerak.",
+   "lines": [
+    "menjawab driver itu. Dan aku sudah menjawabnya",
+    "sebelum motor itu bergerak."
+   ]
+  },
+  {
+   "chunk": "C16",
+   "start": 198.04,
+   "end": 203.37,
+   "text": "Motor berjalan meninggalkan studio. Nadia duduk diam seperti diminta,",
+   "lines": [
+    "Motor berjalan meninggalkan studio. Nadia",
+    "duduk diam seperti diminta,"
+   ]
+  },
+  {
+   "chunk": "C16",
+   "start": 203.54,
+   "end": 208.98,
+   "text": "memegang tasnya, dan mencoba menelan ludah yang terasa semakin sulit setiap kali motor",
+   "lines": [
+    "memegang tasnya, dan mencoba menelan ludah",
+    "yang terasa semakin sulit setiap kali motor"
+   ]
+  },
+  {
+   "chunk": "C16",
+   "start": 208.98,
+   "end": 210.45,
+   "text": "melewati lampu jalan.",
+   "lines": [
+    "melewati lampu jalan."
+   ]
+  },
+  {
+   "chunk": "C17",
+   "start": 211.49,
+   "end": 216.56,
+   "text": "Rudi bertanya lagi tanpa menoleh. Suaranya kini bukan suara laki-laki serak,",
+   "lines": [
+    "Rudi bertanya lagi tanpa menoleh. Suaranya",
+    "kini bukan suara laki-laki serak,"
+   ]
+  },
+  {
+   "chunk": "C17",
+   "start": 216.65,
+   "end": 221.77,
+   "text": "melainkan suara perempuan muda yang asing. Mbak pulang ke kos yang dekat gang itu,",
+   "lines": [
+    "melainkan suara perempuan muda yang asing.",
+    "Mbak pulang ke kos yang dekat gang itu,"
+   ]
+  },
+  {
+   "chunk": "C17",
+   "start": 221.77,
+   "end": 222.3,
+   "text": "ya.",
+   "lines": [
+    "ya."
+   ]
+  },
+  {
+   "chunk": "C18",
+   "start": 223.71,
+   "end": 229.39,
+   "text": "Nadia tidak menjawab. Ia mengangguk, lalu sadar Rudi tidak mungkin melihat anggukannya",
+   "lines": [
+    "Nadia tidak menjawab. Ia mengangguk, lalu",
+    "sadar Rudi tidak mungkin melihat anggukannya"
+   ]
+  },
+  {
+   "chunk": "C18",
+   "start": 229.39,
+   "end": 232.92,
+   "text": "dari kaca spion yang menghadap ke jalan gelap di belakang mereka.",
+   "lines": [
+    "dari kaca spion yang menghadap ke jalan gelap",
+    "di belakang mereka."
+   ]
+  },
+  {
+   "chunk": "C19",
+   "start": 233.92,
+   "end": 238.63,
+   "text": "Di layar teleponnya, peta perjalanan masih menunjukkan tujuan kos Nadia.",
+   "lines": [
+    "Di layar teleponnya, peta perjalanan masih",
+    "menunjukkan tujuan kos Nadia."
+   ]
+  },
+  {
+   "chunk": "C19",
+   "start": 238.94,
+   "end": 242.15,
+   "text": "Tetapi motor itu berbelok ke jalan yang tidak pernah ia lewati,",
+   "lines": [
+    "Tetapi motor itu berbelok ke jalan yang tidak",
+    "pernah ia lewati,"
+   ]
+  },
+  {
+   "chunk": "C19",
+   "start": 242.3,
+   "end": 246.37,
+   "text": "melewati deretan ruko tutup dan minimarket yang lampunya masih menyala.",
+   "lines": [
+    "melewati deretan ruko tutup dan minimarket",
+    "yang lampunya masih menyala."
+   ]
+  },
+  {
+   "chunk": "C20",
+   "start": 247.47,
+   "end": 251.74,
+   "text": "Beberapa menit kemudian, minimarket yang sama muncul lagi di sisi kiri.",
+   "lines": [
+    "Beberapa menit kemudian, minimarket yang sama",
+    "muncul lagi di sisi kiri."
+   ]
+  },
+  {
+   "chunk": "C20",
+   "start": 252.17,
+   "end": 257.33,
+   "text": "Nadia menatap papan namanya, lalu menatap peta di teleponnya yang menunjukkan motor mereka",
+   "lines": [
+    "Nadia menatap papan namanya, lalu menatap peta",
+    "di teleponnya yang menunjukkan motor mereka"
+   ]
+  },
+  {
+   "chunk": "C20",
+   "start": 257.33,
+   "end": 259.18,
+   "text": "bergerak lurus menjauh.",
+   "lines": [
+    "bergerak lurus menjauh."
+   ]
+  },
+  {
+   "chunk": "C21",
+   "start": 259.71,
+   "end": 266.26,
+   "text": "Ia ingin bertanya, tetapi pesan Rudi terngiang lagi. Jangan bicara apa pun sampai tiba.",
+   "lines": [
+    "Ia ingin bertanya, tetapi pesan Rudi terngiang",
+    "lagi. Jangan bicara apa pun sampai tiba."
+   ]
+  },
+  {
+   "chunk": "C21",
+   "start": 267.17,
+   "end": 271.86,
+   "text": "Nadia mengetik pesan di aplikasi, menanyakan kenapa jalan mereka berputar,",
+   "lines": [
+    "Nadia mengetik pesan di aplikasi, menanyakan",
+    "kenapa jalan mereka berputar,"
+   ]
+  },
+  {
+   "chunk": "C21",
+   "start": 272.19,
+   "end": 274.42,
+   "text": "lalu menunggu jawaban yang tidak kunjung datang.",
+   "lines": [
+    "lalu menunggu jawaban yang tidak kunjung",
+    "datang."
+   ]
+  },
+  {
+   "chunk": "C22",
+   "start": 275.42,
+   "end": 280.78,
+   "text": "Rudi bertanya untuk ketiga kalinya. Kali ini suaranya seperti laki-laki tua yang kehabisan",
+   "lines": [
+    "Rudi bertanya untuk ketiga kalinya. Kali ini",
+    "suaranya seperti laki-laki tua yang kehabisan"
+   ]
+  },
+  {
+   "chunk": "C22",
+   "start": 280.78,
+   "end": 286.45,
+   "text": "napas. Mbak, kalau alamatnya kosong, Mbak mau turun di mana.",
+   "lines": [
+    "napas. Mbak, kalau alamatnya kosong, Mbak mau",
+    "turun di mana."
+   ]
+  },
+  {
+   "chunk": "C23",
+   "start": 287.72,
+   "end": 293.77,
+   "text": "Nadia menggenggam tasnya lebih erat. Di dalam helm, dekat telinga kirinya,",
+   "lines": [
+    "Nadia menggenggam tasnya lebih erat. Di dalam",
+    "helm, dekat telinga kirinya,"
+   ]
+  },
+  {
+   "chunk": "C23",
+   "start": 294.1,
+   "end": 300.49,
+   "text": "ada embusan napas yang bukan napasnya sendiri, pelan dan hangat,",
+   "lines": [
+    "ada embusan napas yang bukan napasnya sendiri,",
+    "pelan dan hangat,"
+   ]
+  },
+  {
+   "chunk": "C23",
+   "start": 300.68,
+   "end": 303.63,
+   "text": "mengikuti irama motor yang melambat.",
+   "lines": [
+    "mengikuti irama motor yang melambat."
+   ]
+  },
+  {
+   "chunk": "C24",
+   "start": 304.84,
+   "end": 311.2,
+   "text": "Kaca helmnya berembun dari dalam, padahal mulut Nadia tertutup rapat sejak tadi.",
+   "lines": [
+    "Kaca helmnya berembun dari dalam, padahal",
+    "mulut Nadia tertutup rapat sejak tadi."
+   ]
+  },
+  {
+   "chunk": "C24",
+   "start": 311.2,
+   "end": 319.25,
+   "text": "Embun itu menebal di satu sisi saja, seperti ada wajah lain yang menempel di balik kaca",
+   "lines": [
+    "Embun itu menebal di satu sisi saja, seperti",
+    "ada wajah lain yang menempel di balik kaca"
+   ]
+  },
+  {
+   "chunk": "C24",
+   "start": 319.46,
+   "end": 321.39,
+   "text": "dan bernapas bersamanya.",
+   "lines": [
+    "dan bernapas bersamanya."
+   ]
+  },
+  {
+   "chunk": "C25",
+   "start": 324.04,
+   "end": 329.11,
+   "text": "Lalu suara perempuan berbisik dari dalam helm itu, sangat dekat,",
+   "lines": [
+    "Lalu suara perempuan berbisik dari dalam helm",
+    "itu, sangat dekat,"
+   ]
+  },
+  {
+   "chunk": "C25",
+   "start": 329.34,
+   "end": 335.07,
+   "text": "seolah bibirnya berada tepat di telinga Nadia. Jangan jawab dia lagi.",
+   "lines": [
+    "seolah bibirnya berada tepat di telinga Nadia.",
+    "Jangan jawab dia lagi."
+   ]
+  },
+  {
+   "chunk": "C25",
+   "start": 335.56,
+   "end": 337.99,
+   "text": "Bicara pada orang lain tidak apa-apa.",
+   "lines": [
+    "Bicara pada orang lain tidak apa-apa."
+   ]
+  },
+  {
+   "chunk": "C26",
+   "start": 340.3,
+   "end": 345.89,
+   "text": "Nadia membeku di jok belakang. Suara itu bukan suara Rudi yang berubah-ubah,",
+   "lines": [
+    "Nadia membeku di jok belakang. Suara itu bukan",
+    "suara Rudi yang berubah-ubah,"
+   ]
+  },
+  {
+   "chunk": "C26",
+   "start": 346.3,
+   "end": 352.58,
+   "text": "dan bukan suaranya sendiri. Suara itu terdengar lelah, seperti sudah lama menunggu",
+   "lines": [
+    "dan bukan suaranya sendiri. Suara itu",
+    "terdengar lelah, seperti sudah lama menunggu"
+   ]
+  },
+  {
+   "chunk": "C26",
+   "start": 352.58,
+   "end": 354.65,
+   "text": "seseorang mau mendengarkannya.",
+   "lines": [
+    "seseorang mau mendengarkannya."
+   ]
+  },
+  {
+   "chunk": "C27",
+   "start": 355.76,
+   "end": 359.37,
+   "text": "Nadia mencoba membagikan lokasinya kepada ibunya lewat telepon.",
+   "lines": [
+    "Nadia mencoba membagikan lokasinya kepada",
+    "ibunya lewat telepon."
+   ]
+  },
+  {
+   "chunk": "C27",
+   "start": 359.64,
+   "end": 365.14,
+   "text": "Titik lokasinya tidak bergerak dari depan studio, padahal motor itu sudah jauh",
+   "lines": [
+    "Titik lokasinya tidak bergerak dari depan",
+    "studio, padahal motor itu sudah jauh"
+   ]
+  },
+  {
+   "chunk": "C27",
+   "start": 365.14,
+   "end": 368.91,
+   "text": "meninggalkan jalan raya dan masuk ke jalan-jalan kecil yang gelap.",
+   "lines": [
+    "meninggalkan jalan raya dan masuk ke",
+    "jalan-jalan kecil yang gelap."
+   ]
+  },
+  {
+   "chunk": "C28",
+   "start": 369.85,
+   "end": 375.83,
+   "text": "Motor melewati minimarket yang sama untuk ketiga kalinya. Kali ini Nadia melihat jam",
+   "lines": [
+    "Motor melewati minimarket yang sama untuk",
+    "ketiga kalinya. Kali ini Nadia melihat jam"
+   ]
+  },
+  {
+   "chunk": "C28",
+   "start": 375.83,
+   "end": 380.57,
+   "text": "di dinding minimarket itu, dan jarumnya menunjukkan waktu yang sama seperti saat",
+   "lines": [
+    "di dinding minimarket itu, dan jarumnya",
+    "menunjukkan waktu yang sama seperti saat"
+   ]
+  },
+  {
+   "chunk": "C28",
+   "start": 380.57,
+   "end": 382.38,
+   "text": "mereka pertama kali lewat.",
+   "lines": [
+    "mereka pertama kali lewat."
+   ]
+  },
+  {
+   "chunk": "C29",
+   "start": 383.28,
+   "end": 388.23,
+   "text": "Ia membuka telepon dan menelepon ibunya, bukan untuk menjawab Rudi,",
+   "lines": [
+    "Ia membuka telepon dan menelepon ibunya, bukan",
+    "untuk menjawab Rudi,"
+   ]
+  },
+  {
+   "chunk": "C29",
+   "start": 388.44,
+   "end": 394.02,
+   "text": "melainkan untuk memastikan suaranya masih miliknya. Ibunya mengangkat telepon dengan",
+   "lines": [
+    "melainkan untuk memastikan suaranya masih",
+    "miliknya. Ibunya mengangkat telepon dengan"
+   ]
+  },
+  {
+   "chunk": "C29",
+   "start": 394.02,
+   "end": 397.42,
+   "text": "suara mengantuk dan bertanya siapa yang menelepon malam-malam.",
+   "lines": [
+    "suara mengantuk dan bertanya siapa yang",
+    "menelepon malam-malam."
+   ]
+  },
+  {
+   "chunk": "C30",
+   "start": 397.82,
+   "end": 406.35,
+   "text": "Nadia berkata pelan, Bu, ini Nadia, sudah di jalan pulang. Tetapi ibunya terdiam lama,",
+   "lines": [
+    "Nadia berkata pelan, Bu, ini Nadia, sudah di",
+    "jalan pulang. Tetapi ibunya terdiam lama,"
+   ]
+  },
+  {
+   "chunk": "C30",
+   "start": 406.6,
+   "end": 411.27,
+   "text": "lalu menjawab ragu bahwa suara di telepon itu bukan suara anaknya.",
+   "lines": [
+    "lalu menjawab ragu bahwa suara di telepon itu",
+    "bukan suara anaknya."
+   ]
+  },
+  {
+   "chunk": "C31",
+   "start": 412.21,
+   "end": 417.33,
+   "text": "Telepon itu terputus oleh Nadia sendiri. Tangannya gemetar, karena suara yang keluar",
+   "lines": [
+    "Telepon itu terputus oleh Nadia sendiri.",
+    "Tangannya gemetar, karena suara yang keluar"
+   ]
+  },
+  {
+   "chunk": "C31",
+   "start": 417.33,
+   "end": 422.59,
+   "text": "dari mulutnya barusan memang terdengar lebih tua, seperti suara perempuan yang berbisik",
+   "lines": [
+    "dari mulutnya barusan memang terdengar lebih",
+    "tua, seperti suara perempuan yang berbisik"
+   ]
+  },
+  {
+   "chunk": "C31",
+   "start": 422.59,
+   "end": 423.9,
+   "text": "di dalam helm tadi.",
+   "lines": [
+    "di dalam helm tadi."
+   ]
+  },
+  {
+   "chunk": "C32",
+   "start": 424.92,
+   "end": 430.19,
+   "text": "Tali helm di dagu Nadia terasa mengencang sendiri setiap kali Rudi bertanya.",
+   "lines": [
+    "Tali helm di dagu Nadia terasa mengencang",
+    "sendiri setiap kali Rudi bertanya."
+   ]
+  },
+  {
+   "chunk": "C32",
+   "start": 430.76,
+   "end": 436.56,
+   "text": "Ia meraba pengaitnya, dan pengait itu dingin, berlawanan dengan bagian dalam helm yang",
+   "lines": [
+    "Ia meraba pengaitnya, dan pengait itu dingin,",
+    "berlawanan dengan bagian dalam helm yang"
+   ]
+  },
+  {
+   "chunk": "C32",
+   "start": 436.56,
+   "end": 439.25,
+   "text": "semakin hangat menempel di telinganya.",
+   "lines": [
+    "semakin hangat menempel di telinganya."
+   ]
+  },
+  {
+   "chunk": "C33",
+   "start": 440.27,
+   "end": 446.11,
+   "text": "Nadia menarik napas lewat hidung, pelan-pelan, supaya tidak ada satu kata pun yang lolos",
+   "lines": [
+    "Nadia menarik napas lewat hidung, pelan-pelan,",
+    "supaya tidak ada satu kata pun yang lolos"
+   ]
+  },
+  {
+   "chunk": "C33",
+   "start": 446.11,
+   "end": 447.18,
+   "text": "dari mulutnya.",
+   "lines": [
+    "dari mulutnya."
+   ]
+  },
+  {
+   "chunk": "C34",
+   "start": 447.88,
+   "end": 454.65,
+   "text": "Rudi bertanya lagi, dan kali ini suaranya persis suara ibu Nadia.",
+   "lines": [
+    "Rudi bertanya lagi, dan kali ini suaranya",
+    "persis suara ibu Nadia."
+   ]
+  },
+  {
+   "chunk": "C34",
+   "start": 455.24,
+   "end": 458.81,
+   "text": "Nadia, kamu sudah sampai mana, Nak.",
+   "lines": [
+    "Nadia, kamu sudah sampai mana, Nak."
+   ]
+  },
+  {
+   "chunk": "C35",
+   "start": 460.42,
+   "end": 466.55,
+   "text": "Hampir saja Nadia menjawab seperti biasa. Ia menutup mulutnya dengan tangan,",
+   "lines": [
+    "Hampir saja Nadia menjawab seperti biasa. Ia",
+    "menutup mulutnya dengan tangan,"
+   ]
+  },
+  {
+   "chunk": "C35",
+   "start": 466.62,
+   "end": 471.64,
+   "text": "menahan kata yang sudah naik ke ujung lidah, sementara motor itu berbelok masuk ke gang",
+   "lines": [
+    "menahan kata yang sudah naik ke ujung lidah,",
+    "sementara motor itu berbelok masuk ke gang"
+   ]
+  },
+  {
+   "chunk": "C35",
+   "start": 471.64,
+   "end": 474.07,
+   "text": "perumahan yang tidak ia kenal.",
+   "lines": [
+    "perumahan yang tidak ia kenal."
+   ]
+  },
+  {
+   "chunk": "C36",
+   "start": 475.34,
+   "end": 480.93,
+   "text": "Nadia menulis catatan besar-besar di layar teleponnya, untuk dirinya sendiri.",
+   "lines": [
+    "Nadia menulis catatan besar-besar di layar",
+    "teleponnya, untuk dirinya sendiri."
+   ]
+  },
+  {
+   "chunk": "C36",
+   "start": 481.76,
+   "end": 487.45,
+   "text": "Jangan jawab. Jangan lepas helm. Jangan turun di alamat kosong.",
+   "lines": [
+    "Jangan jawab. Jangan lepas helm. Jangan turun",
+    "di alamat kosong."
+   ]
+  },
+  {
+   "chunk": "C36",
+   "start": 487.98,
+   "end": 492.65,
+   "text": "Ia membaca catatan itu berulang-ulang setiap kali Rudi bertanya,",
+   "lines": [
+    "Ia membaca catatan itu berulang-ulang setiap",
+    "kali Rudi bertanya,"
+   ]
+  },
+  {
+   "chunk": "C36",
+   "start": 492.7,
+   "end": 496.81,
+   "text": "seperti membaca naskah siaran yang tidak boleh salah satu kata pun.",
+   "lines": [
+    "seperti membaca naskah siaran yang tidak boleh",
+    "salah satu kata pun."
+   ]
+  },
+  {
+   "chunk": "C37",
+   "start": 497.98,
+   "end": 503.8,
+   "text": "Di sepanjang gang, jendela rumah-rumah itu gelap, dan tidak ada satu pun suara televisi",
+   "lines": [
+    "Di sepanjang gang, jendela rumah-rumah itu",
+    "gelap, dan tidak ada satu pun suara televisi"
+   ]
+  },
+  {
+   "chunk": "C37",
+   "start": 503.8,
+   "end": 507.45,
+   "text": "atau orang mengobrol yang biasanya terdengar dari dalam rumah.",
+   "lines": [
+    "atau orang mengobrol yang biasanya terdengar",
+    "dari dalam rumah."
+   ]
+  },
+  {
+   "chunk": "C38",
+   "start": 508.72,
+   "end": 513.73,
+   "text": "Di ujung gang, lampu jalan mati satu per satu di belakang mereka.",
+   "lines": [
+    "Di ujung gang, lampu jalan mati satu per satu",
+    "di belakang mereka."
+   ]
+  },
+  {
+   "chunk": "C38",
+   "start": 514.24,
+   "end": 518.53,
+   "text": "Nadia menatap kaca spion untuk melihat jalan yang mereka tinggalkan,",
+   "lines": [
+    "Nadia menatap kaca spion untuk melihat jalan",
+    "yang mereka tinggalkan,"
+   ]
+  },
+  {
+   "chunk": "C38",
+   "start": 518.74,
+   "end": 521.41,
+   "text": "dan napasnya berhenti di tenggorokan.",
+   "lines": [
+    "dan napasnya berhenti di tenggorokan."
+   ]
+  },
+  {
+   "chunk": "C39",
+   "start": 524.06,
+   "end": 529.59,
+   "text": "Di kaca spion itu, ada tiga orang di atas motor. Rudi di depan,",
+   "lines": [
+    "Di kaca spion itu, ada tiga orang di atas",
+    "motor. Rudi di depan,"
+   ]
+  },
+  {
+   "chunk": "C39",
+   "start": 529.86,
+   "end": 534.83,
+   "text": "Nadia di tengah, dan seorang perempuan berhelm duduk di belakang Nadia,",
+   "lines": [
+    "Nadia di tengah, dan seorang perempuan berhelm",
+    "duduk di belakang Nadia,"
+   ]
+  },
+  {
+   "chunk": "C39",
+   "start": 534.94,
+   "end": 539.21,
+   "text": "menunduk, dengan kaca helm gelap menutupi seluruh wajahnya.",
+   "lines": [
+    "menunduk, dengan kaca helm gelap menutupi",
+    "seluruh wajahnya."
+   ]
+  },
+  {
+   "chunk": "C40",
+   "start": 541.96,
+   "end": 547.97,
+   "text": "Nadia menoleh ke belakang secepat yang ia bisa. Jok di belakangnya kosong,",
+   "lines": [
+    "Nadia menoleh ke belakang secepat yang ia",
+    "bisa. Jok di belakangnya kosong,"
+   ]
+  },
+  {
+   "chunk": "C40",
+   "start": 548.16,
+   "end": 554.0,
+   "text": "dan gang itu sepi, hanya ada pagar rumah dan pohon yang bergoyang pelan tertiup angin",
+   "lines": [
+    "dan gang itu sepi, hanya ada pagar rumah dan",
+    "pohon yang bergoyang pelan tertiup angin"
+   ]
+  },
+  {
+   "chunk": "C40",
+   "start": 554.0,
+   "end": 554.81,
+   "text": "malam.",
+   "lines": [
+    "malam."
+   ]
+  },
+  {
+   "chunk": "C41",
+   "start": 556.02,
+   "end": 561.21,
+   "text": "Tetapi di kaca spion, perempuan berhelm itu masih duduk di sana.",
+   "lines": [
+    "Tetapi di kaca spion, perempuan berhelm itu",
+    "masih duduk di sana."
+   ]
+  },
+  {
+   "chunk": "C41",
+   "start": 562.2,
+   "end": 567.8,
+   "text": "Mulut Rudi di kaca spion tidak bergerak sama sekali, padahal suara perempuan itu kembali",
+   "lines": [
+    "Mulut Rudi di kaca spion tidak bergerak sama",
+    "sekali, padahal suara perempuan itu kembali"
+   ]
+  },
+  {
+   "chunk": "C41",
+   "start": 567.8,
+   "end": 569.73,
+   "text": "bertanya dari arah depan.",
+   "lines": [
+    "bertanya dari arah depan."
+   ]
+  },
+  {
+   "chunk": "C42",
+   "start": 571.0,
+   "end": 576.47,
+   "text": "Perempuan itu berkata dengan suara yang sama seperti bisikan di helm.",
+   "lines": [
+    "Perempuan itu berkata dengan suara yang sama",
+    "seperti bisikan di helm."
+   ]
+  },
+  {
+   "chunk": "C42",
+   "start": 576.96,
+   "end": 581.49,
+   "text": "Rudi, berhenti memutar jalan. Penumpangmu sudah tahu.",
+   "lines": [
+    "Rudi, berhenti memutar jalan. Penumpangmu",
+    "sudah tahu."
+   ]
+  },
+  {
+   "chunk": "C43",
+   "start": 582.66,
+   "end": 588.19,
+   "text": "Motor itu berhenti mendadak di tengah gang. Untuk pertama kalinya,",
+   "lines": [
+    "Motor itu berhenti mendadak di tengah gang.",
+    "Untuk pertama kalinya,"
+   ]
+  },
+  {
+   "chunk": "C43",
+   "start": 588.36,
+   "end": 593.41,
+   "text": "Rudi menoleh, dan wajahnya terlihat jauh lebih tua dari foto di aplikasi,",
+   "lines": [
+    "Rudi menoleh, dan wajahnya terlihat jauh lebih",
+    "tua dari foto di aplikasi,"
+   ]
+  },
+  {
+   "chunk": "C43",
+   "start": 593.52,
+   "end": 596.73,
+   "text": "seperti orang yang sudah bertahun-tahun tidak tidur nyenyak.",
+   "lines": [
+    "seperti orang yang sudah bertahun-tahun tidak",
+    "tidur nyenyak."
+   ]
+  },
+  {
+   "chunk": "C44",
+   "start": 598.98,
+   "end": 603.33,
+   "text": "Rudi berkata pelan, dan kali ini suaranya adalah suaranya sendiri,",
+   "lines": [
+    "Rudi berkata pelan, dan kali ini suaranya",
+    "adalah suaranya sendiri,"
+   ]
+  },
+  {
+   "chunk": "C44",
+   "start": 603.66,
+   "end": 609.29,
+   "text": "tipis dan hampir habis. Mbak, saya dulu juga penumpang ketujuh.",
+   "lines": [
+    "tipis dan hampir habis. Mbak, saya dulu juga",
+    "penumpang ketujuh."
+   ]
+  },
+  {
+   "chunk": "C44",
+   "start": 609.56,
+   "end": 613.11,
+   "text": "Saya menjawab, lalu saya diturunkan di alamat kosong.",
+   "lines": [
+    "Saya menjawab, lalu saya diturunkan di alamat",
+    "kosong."
+   ]
+  },
+  {
+   "chunk": "C45",
+   "start": 615.37,
+   "end": 621.02,
+   "text": "Ia bercerita tanpa diminta, seperti orang yang sudah terlalu lama menahan kalimat itu.",
+   "lines": [
+    "Ia bercerita tanpa diminta, seperti orang yang",
+    "sudah terlalu lama menahan kalimat itu."
+   ]
+  },
+  {
+   "chunk": "C45",
+   "start": 621.45,
+   "end": 626.41,
+   "text": "Dulu alamat kosong itu rumahnya sendiri, yang sudah dibongkar sebelum ia pulang dari",
+   "lines": [
+    "Dulu alamat kosong itu rumahnya sendiri, yang",
+    "sudah dibongkar sebelum ia pulang dari"
+   ]
+  },
+  {
+   "chunk": "C45",
+   "start": 626.41,
+   "end": 626.95,
+   "text": "merantau.",
+   "lines": [
+    "merantau."
+   ]
+  },
+  {
+   "chunk": "C46",
+   "start": 627.35,
+   "end": 633.9,
+   "text": "Sejak malam itu, suara Rudi tinggal di helm penumpang. Ia menjadi driver pengganti,",
+   "lines": [
+    "Sejak malam itu, suara Rudi tinggal di helm",
+    "penumpang. Ia menjadi driver pengganti,"
+   ]
+  },
+  {
+   "chunk": "C46",
+   "start": 634.01,
+   "end": 638.67,
+   "text": "mengambil tujuh penumpang setiap malam, dan memakai suara-suara yang tertinggal di helm",
+   "lines": [
+    "mengambil tujuh penumpang setiap malam, dan",
+    "memakai suara-suara yang tertinggal di helm"
+   ]
+  },
+  {
+   "chunk": "C46",
+   "start": 638.67,
+   "end": 639.98,
+   "text": "untuk bertanya.",
+   "lines": [
+    "untuk bertanya."
+   ]
+  },
+  {
+   "chunk": "C47",
+   "start": 641.19,
+   "end": 645.7,
+   "text": "Perempuan yang berbisik itu adalah penumpang ketujuh malam sebelumnya.",
+   "lines": [
+    "Perempuan yang berbisik itu adalah penumpang",
+    "ketujuh malam sebelumnya."
+   ]
+  },
+  {
+   "chunk": "C47",
+   "start": 645.83,
+   "end": 650.85,
+   "text": "Ia menjawab Rudi, tetapi tiba di rumah yang berpenghuni, sehingga badannya pulang dan",
+   "lines": [
+    "Ia menjawab Rudi, tetapi tiba di rumah yang",
+    "berpenghuni, sehingga badannya pulang dan"
+   ]
+  },
+  {
+   "chunk": "C47",
+   "start": 650.85,
+   "end": 652.68,
+   "text": "hanya suaranya yang tertinggal.",
+   "lines": [
+    "hanya suaranya yang tertinggal."
+   ]
+  },
+  {
+   "chunk": "C48",
+   "start": 653.72,
+   "end": 659.37,
+   "text": "Rudi menunduk dan berkata lirih. Kalau Mbak turun di alamat kosong sebelum pukul tiga,",
+   "lines": [
+    "Rudi menunduk dan berkata lirih. Kalau Mbak",
+    "turun di alamat kosong sebelum pukul tiga,"
+   ]
+  },
+  {
+   "chunk": "C48",
+   "start": 659.62,
+   "end": 664.98,
+   "text": "rantai ini pindah ke Mbak, dan suara saya kembali. Saya cuma ingin pulang dan bicara",
+   "lines": [
+    "rantai ini pindah ke Mbak, dan suara saya",
+    "kembali. Saya cuma ingin pulang dan bicara"
+   ]
+  },
+  {
+   "chunk": "C48",
+   "start": 664.98,
+   "end": 665.67,
+   "text": "lagi.",
+   "lines": [
+    "lagi."
+   ]
+  },
+  {
+   "chunk": "C49",
+   "start": 666.84,
+   "end": 672.52,
+   "text": "Nadia tidak menjawab Rudi. Ia mengingat bisikan di helm itu. Bicara pada orang lain",
+   "lines": [
+    "Nadia tidak menjawab Rudi. Ia mengingat",
+    "bisikan di helm itu. Bicara pada orang lain"
+   ]
+  },
+  {
+   "chunk": "C49",
+   "start": 672.52,
+   "end": 678.13,
+   "text": "tidak apa-apa, tetapi menjawab driver itu adalah harga yang harus dibayar dengan suara.",
+   "lines": [
+    "tidak apa-apa, tetapi menjawab driver itu",
+    "adalah harga yang harus dibayar dengan suara."
+   ]
+  },
+  {
+   "chunk": "C50",
+   "start": 679.19,
+   "end": 684.79,
+   "text": "Di layar teleponnya, tujuan perjalanan sudah berubah. Alamat kosnya hilang,",
+   "lines": [
+    "Di layar teleponnya, tujuan perjalanan sudah",
+    "berubah. Alamat kosnya hilang,"
+   ]
+  },
+  {
+   "chunk": "C50",
+   "start": 684.79,
+   "end": 689.37,
+   "text": "diganti alamat lama yang tidak ia kenal, dan peta menunjukkan mereka hampir tiba di titik",
+   "lines": [
+    "diganti alamat lama yang tidak ia kenal, dan",
+    "peta menunjukkan mereka hampir tiba di titik"
+   ]
+  },
+  {
+   "chunk": "C50",
+   "start": 689.37,
+   "end": 690.02,
+   "text": "itu.",
+   "lines": [
+    "itu."
+   ]
+  },
+  {
+   "chunk": "C51",
+   "start": 690.86,
+   "end": 697.62,
+   "text": "Motor berjalan lagi, lebih pelan dari sebelumnya. Gang itu berakhir di tanah kosong",
+   "lines": [
+    "Motor berjalan lagi, lebih pelan dari",
+    "sebelumnya. Gang itu berakhir di tanah kosong"
+   ]
+  },
+  {
+   "chunk": "C51",
+   "start": 697.62,
+   "end": 705.04,
+   "text": "berpagar seng, dengan sisa fondasi rumah dan satu pohon besar yang daunnya tidak bergerak",
+   "lines": [
+    "berpagar seng, dengan sisa fondasi rumah dan",
+    "satu pohon besar yang daunnya tidak bergerak"
+   ]
+  },
+  {
+   "chunk": "C51",
+   "start": 705.04,
+   "end": 706.09,
+   "text": "sama sekali.",
+   "lines": [
+    "sama sekali."
+   ]
+  },
+  {
+   "chunk": "C52",
+   "start": 707.07,
+   "end": 712.61,
+   "text": "Di mulut gang, jauh di belakang mereka, ada pos ronda yang lampunya menyala",
+   "lines": [
+    "Di mulut gang, jauh di belakang mereka, ada",
+    "pos ronda yang lampunya menyala"
+   ]
+  },
+  {
+   "chunk": "C52",
+   "start": 712.61,
+   "end": 715.31,
+   "text": "dan seorang satpam duduk berjaga.",
+   "lines": [
+    "dan seorang satpam duduk berjaga."
+   ]
+  },
+  {
+   "chunk": "C53",
+   "start": 716.57,
+   "end": 722.67,
+   "text": "Rudi menghentikan motor tepat di depan tanah kosong itu. Ia berkata dengan suara ibu",
+   "lines": [
+    "Rudi menghentikan motor tepat di depan tanah",
+    "kosong itu. Ia berkata dengan suara ibu"
+   ]
+  },
+  {
+   "chunk": "C53",
+   "start": 722.67,
+   "end": 729.56,
+   "text": "Nadia lagi, lembut dan memohon. Turun di sini saja, Nak. Di sini rumah kita.",
+   "lines": [
+    "Nadia lagi, lembut dan memohon. Turun di sini",
+    "saja, Nak. Di sini rumah kita."
+   ]
+  },
+  {
+   "chunk": "C54",
+   "start": 730.71,
+   "end": 736.55,
+   "text": "Nadia tidak menjawab, dan ia tidak turun. Tangannya mencengkeram pegangan jok,",
+   "lines": [
+    "Nadia tidak menjawab, dan ia tidak turun.",
+    "Tangannya mencengkeram pegangan jok,"
+   ]
+  },
+  {
+   "chunk": "C54",
+   "start": 736.55,
+   "end": 742.33,
+   "text": "sementara helm di kepalanya terasa semakin hangat, seolah suara di dalamnya ikut menahan",
+   "lines": [
+    "sementara helm di kepalanya terasa semakin",
+    "hangat, seolah suara di dalamnya ikut menahan"
+   ]
+  },
+  {
+   "chunk": "C54",
+   "start": 742.33,
+   "end": 743.9,
+   "text": "napas bersamanya.",
+   "lines": [
+    "napas bersamanya."
+   ]
+  },
+  {
+   "chunk": "C55",
+   "start": 745.11,
+   "end": 750.48,
+   "text": "Dalam suratnya, Nadia menulis bahwa saat itu ia sempat ingin menjawab.",
+   "lines": [
+    "Dalam suratnya, Nadia menulis bahwa saat itu",
+    "ia sempat ingin menjawab."
+   ]
+  },
+  {
+   "chunk": "C55",
+   "start": 750.61,
+   "end": 755.5,
+   "text": "Satu jawaban saja, pikirnya, mungkin cukup untuk menukar suaranya kembali,",
+   "lines": [
+    "Satu jawaban saja, pikirnya, mungkin cukup",
+    "untuk menukar suaranya kembali,"
+   ]
+  },
+  {
+   "chunk": "C55",
+   "start": 755.73,
+   "end": 758.14,
+   "text": "dan ia bisa pulang seperti penumpang biasa.",
+   "lines": [
+    "dan ia bisa pulang seperti penumpang biasa."
+   ]
+  },
+  {
+   "chunk": "C56",
+   "start": 759.53,
+   "end": 764.31,
+   "text": "Di layar telepon Nadia, jam menunjukkan beberapa menit lagi menuju pukul tiga,",
+   "lines": [
+    "Di layar telepon Nadia, jam menunjukkan",
+    "beberapa menit lagi menuju pukul tiga,"
+   ]
+  },
+  {
+   "chunk": "C56",
+   "start": 764.31,
+   "end": 769.32,
+   "text": "dan titik tujuan di peta berhenti bergerak tepat di tanah kosong itu.",
+   "lines": [
+    "dan titik tujuan di peta berhenti bergerak",
+    "tepat di tanah kosong itu."
+   ]
+  },
+  {
+   "chunk": "C57",
+   "start": 771.97,
+   "end": 777.82,
+   "text": "Lalu dari tengah tanah kosong itu, seorang perempuan berhelm berdiri menghadap mereka.",
+   "lines": [
+    "Lalu dari tengah tanah kosong itu, seorang",
+    "perempuan berhelm berdiri menghadap mereka."
+   ]
+  },
+  {
+   "chunk": "C57",
+   "start": 778.21,
+   "end": 784.51,
+   "text": "Badannya utuh, bajunya basah seperti habis kehujanan, dan kaca helmnya gelap tanpa wajah",
+   "lines": [
+    "Badannya utuh, bajunya basah seperti habis",
+    "kehujanan, dan kaca helmnya gelap tanpa wajah"
+   ]
+  },
+  {
+   "chunk": "C57",
+   "start": 784.51,
+   "end": 785.48,
+   "text": "di baliknya.",
+   "lines": [
+    "di baliknya."
+   ]
+  },
+  {
+   "chunk": "C58",
+   "start": 789.55,
+   "end": 794.69,
+   "text": "Perempuan itu mengangkat satu tangan ke arah Nadia, dan suara yang keluar dari helmnya",
+   "lines": [
+    "Perempuan itu mengangkat satu tangan ke arah",
+    "Nadia, dan suara yang keluar dari helmnya"
+   ]
+  },
+  {
+   "chunk": "C58",
+   "start": 794.69,
+   "end": 799.42,
+   "text": "adalah suara Nadia sendiri, yang jernih seperti saat ia siaran.",
+   "lines": [
+    "adalah suara Nadia sendiri, yang jernih",
+    "seperti saat ia siaran."
+   ]
+  },
+  {
+   "chunk": "C58",
+   "start": 800.03,
+   "end": 803.8,
+   "text": "Turun di sini. Suaramu sudah menunggu di sini.",
+   "lines": [
+    "Turun di sini. Suaramu sudah menunggu di sini."
+   ]
+  },
+  {
+   "chunk": "C59",
+   "start": 807.77,
+   "end": 813.25,
+   "text": "Nadia hampir mengangkat kaki dari pijakan motor. Suara itu terlalu mirip suaranya,",
+   "lines": [
+    "Nadia hampir mengangkat kaki dari pijakan",
+    "motor. Suara itu terlalu mirip suaranya,"
+   ]
+  },
+  {
+   "chunk": "C59",
+   "start": 813.25,
+   "end": 817.77,
+   "text": "dan ada bagian dari dirinya yang ingin mengambil suara itu kembali dengan cara apa",
+   "lines": [
+    "dan ada bagian dari dirinya yang ingin",
+    "mengambil suara itu kembali dengan cara apa"
+   ]
+  },
+  {
+   "chunk": "C59",
+   "start": 817.77,
+   "end": 818.74,
+   "text": "pun.",
+   "lines": [
+    "pun."
+   ]
+  },
+  {
+   "chunk": "C60",
+   "start": 819.85,
+   "end": 825.14,
+   "text": "Tetapi bisikan perempuan di dalam helmnya terdengar lagi, lebih lemah dari sebelumnya.",
+   "lines": [
+    "Tetapi bisikan perempuan di dalam helmnya",
+    "terdengar lagi, lebih lemah dari sebelumnya."
+   ]
+  },
+  {
+   "chunk": "C60",
+   "start": 825.75,
+   "end": 831.74,
+   "text": "Jangan percaya suara itu. Alamat kosong meminjam suaramu supaya kamu mau turun.",
+   "lines": [
+    "Jangan percaya suara itu. Alamat kosong",
+    "meminjam suaramu supaya kamu mau turun."
+   ]
+  },
+  {
+   "chunk": "C61",
+   "start": 834.39,
+   "end": 839.99,
+   "text": "Nadia membuat pilihannya malam itu. Ia tidak menjawab Rudi, dan ia tidak menjawab sosok",
+   "lines": [
+    "Nadia membuat pilihannya malam itu. Ia tidak",
+    "menjawab Rudi, dan ia tidak menjawab sosok"
+   ]
+  },
+  {
+   "chunk": "C61",
+   "start": 839.99,
+   "end": 845.42,
+   "text": "di tanah kosong itu. Ia berteriak ke arah pos ronda, kepada satpam yang berjaga di sana.",
+   "lines": [
+    "di tanah kosong itu. Ia berteriak ke arah pos",
+    "ronda, kepada satpam yang berjaga di sana."
+   ]
+  },
+  {
+   "chunk": "C62",
+   "start": 847.66,
+   "end": 853.58,
+   "text": "Nadia berteriak sekuat sisa suaranya. Pak, tolong, saya penumpang,",
+   "lines": [
+    "Nadia berteriak sekuat sisa suaranya. Pak,",
+    "tolong, saya penumpang,"
+   ]
+  },
+  {
+   "chunk": "C62",
+   "start": 853.58,
+   "end": 858.73,
+   "text": "alamat saya bukan di sini. Tolong temani saya sampai motor ini berhenti di pos.",
+   "lines": [
+    "alamat saya bukan di sini. Tolong temani saya",
+    "sampai motor ini berhenti di pos."
+   ]
+  },
+  {
+   "chunk": "C63",
+   "start": 859.75,
+   "end": 864.1,
+   "text": "Satpam itu berdiri dan berjalan mendekat sambil membawa senter.",
+   "lines": [
+    "Satpam itu berdiri dan berjalan mendekat",
+    "sambil membawa senter."
+   ]
+  },
+  {
+   "chunk": "C63",
+   "start": 864.63,
+   "end": 870.61,
+   "text": "Rudi menunduk lama, lalu memutar motornya perlahan, kembali menyusuri gang menuju pos",
+   "lines": [
+    "Rudi menunduk lama, lalu memutar motornya",
+    "perlahan, kembali menyusuri gang menuju pos"
+   ]
+  },
+  {
+   "chunk": "C63",
+   "start": 870.61,
+   "end": 872.76,
+   "text": "ronda yang lampunya menyala.",
+   "lines": [
+    "ronda yang lampunya menyala."
+   ]
+  },
+  {
+   "chunk": "C64",
+   "start": 873.6,
+   "end": 880.3,
+   "text": "Di pos itu, Nadia turun dari motor dengan kaki gemetar. Jam dinding pos menunjukkan pukul",
+   "lines": [
+    "Di pos itu, Nadia turun dari motor dengan kaki",
+    "gemetar. Jam dinding pos menunjukkan pukul"
+   ]
+  },
+  {
+   "chunk": "C64",
+   "start": 880.3,
+   "end": 886.02,
+   "text": "tiga tepat, dan satpam itu berkata bahwa gang tersebut memang sudah lama tidak berpenghuni",
+   "lines": [
+    "tiga tepat, dan satpam itu berkata bahwa gang",
+    "tersebut memang sudah lama tidak berpenghuni"
+   ]
+  },
+  {
+   "chunk": "C64",
+   "start": 886.02,
+   "end": 886.93,
+   "text": "di ujungnya.",
+   "lines": [
+    "di ujungnya."
+   ]
+  },
+  {
+   "chunk": "C65",
+   "start": 888.75,
+   "end": 894.73,
+   "text": "Satpam itu bertanya nama Nadia untuk dicatat di buku pos. Nadia membuka mulut,",
+   "lines": [
+    "Satpam itu bertanya nama Nadia untuk dicatat",
+    "di buku pos. Nadia membuka mulut,"
+   ]
+  },
+  {
+   "chunk": "C65",
+   "start": 894.73,
+   "end": 899.87,
+   "text": "dan namanya sendiri keluar dengan suara perempuan yang lelah, sampai satpam itu",
+   "lines": [
+    "dan namanya sendiri keluar dengan suara",
+    "perempuan yang lelah, sampai satpam itu"
+   ]
+  },
+  {
+   "chunk": "C65",
+   "start": 899.87,
+   "end": 903.2,
+   "text": "menatapnya lama tanpa berani bertanya lagi.",
+   "lines": [
+    "menatapnya lama tanpa berani bertanya lagi."
+   ]
+  },
+  {
+   "chunk": "C66",
+   "start": 904.18,
+   "end": 910.08,
+   "text": "Rudi pergi tanpa menoleh, membawa motornya masuk ke gelap, dan helm penumpang itu masih",
+   "lines": [
+    "Rudi pergi tanpa menoleh, membawa motornya",
+    "masuk ke gelap, dan helm penumpang itu masih"
+   ]
+  },
+  {
+   "chunk": "C66",
+   "start": 910.08,
+   "end": 914.53,
+   "text": "terpasang di kepala Nadia karena ia lupa melepasnya saat turun.",
+   "lines": [
+    "terpasang di kepala Nadia karena ia lupa",
+    "melepasnya saat turun."
+   ]
+  },
+  {
+   "chunk": "C67",
+   "start": 915.62,
+   "end": 919.53,
+   "text": "Malam-malam berikutnya, suara Nadia kembali sedikit demi sedikit.",
+   "lines": [
+    "Malam-malam berikutnya, suara Nadia kembali",
+    "sedikit demi sedikit."
+   ]
+  },
+  {
+   "chunk": "C67",
+   "start": 919.56,
+   "end": 925.62,
+   "text": "Ia bisa siaran lagi, ia bisa menelepon ibunya lagi, dan ibunya mulai mengenali suaranya",
+   "lines": [
+    "Ia bisa siaran lagi, ia bisa menelepon ibunya",
+    "lagi, dan ibunya mulai mengenali suaranya"
+   ]
+  },
+  {
+   "chunk": "C67",
+   "start": 925.62,
+   "end": 926.59,
+   "text": "seperti dulu.",
+   "lines": [
+    "seperti dulu."
+   ]
+  },
+  {
+   "chunk": "C68",
+   "start": 927.37,
+   "end": 932.0,
+   "text": "Di studio, Nadia mulai memakai rekaman lama untuk membuka siarannya.",
+   "lines": [
+    "Di studio, Nadia mulai memakai rekaman lama",
+    "untuk membuka siarannya."
+   ]
+  },
+  {
+   "chunk": "C68",
+   "start": 932.19,
+   "end": 937.61,
+   "text": "Pendengar mengira itu gaya baru, padahal ia hanya menghindari menyebut namanya sendiri",
+   "lines": [
+    "Pendengar mengira itu gaya baru, padahal ia",
+    "hanya menghindari menyebut namanya sendiri"
+   ]
+  },
+  {
+   "chunk": "C68",
+   "start": 937.61,
+   "end": 940.08,
+   "text": "secara langsung di depan mikrofon.",
+   "lines": [
+    "secara langsung di depan mikrofon."
+   ]
+  },
+  {
+   "chunk": "C69",
+   "start": 940.65,
+   "end": 946.93,
+   "text": "Tetapi ada satu kata yang tidak pernah kembali utuh. Setiap kali Nadia menyebut namanya",
+   "lines": [
+    "Tetapi ada satu kata yang tidak pernah kembali",
+    "utuh. Setiap kali Nadia menyebut namanya"
+   ]
+  },
+  {
+   "chunk": "C69",
+   "start": 946.93,
+   "end": 951.86,
+   "text": "sendiri di awal siaran, yang terdengar adalah suara perempuan lain yang lelah,",
+   "lines": [
+    "sendiri di awal siaran, yang terdengar adalah",
+    "suara perempuan lain yang lelah,"
+   ]
+  },
+  {
+   "chunk": "C69",
+   "start": 951.89,
+   "end": 953.24,
+   "text": "bukan suaranya.",
+   "lines": [
+    "bukan suaranya."
+   ]
+  },
+  {
+   "chunk": "C70",
+   "start": 953.96,
+   "end": 960.42,
+   "text": "Helm itu ia simpan di sudut studio, jauh dari mikrofon, karena setiap malam siaran bagian",
+   "lines": [
+    "Helm itu ia simpan di sudut studio, jauh dari",
+    "mikrofon, karena setiap malam siaran bagian"
+   ]
+  },
+  {
+   "chunk": "C70",
+   "start": 960.42,
+   "end": 965.82,
+   "text": "dalamnya terasa hangat lagi. Nadia tidak berani membuangnya, takut suara yang",
+   "lines": [
+    "dalamnya terasa hangat lagi. Nadia tidak",
+    "berani membuangnya, takut suara yang"
+   ]
+  },
+  {
+   "chunk": "C70",
+   "start": 965.82,
+   "end": 969.13,
+   "text": "tertinggal di dalamnya justru mencari jalan pulang lewat dirinya.",
+   "lines": [
+    "tertinggal di dalamnya justru mencari jalan",
+    "pulang lewat dirinya."
+   ]
+  },
+  {
+   "chunk": "C71",
+   "start": 969.87,
+   "end": 975.17,
+   "text": "Ia juga tidak berani memakainya lagi, karena ia tahu helm itu menunggu penumpang ketujuh",
+   "lines": [
+    "Ia juga tidak berani memakainya lagi, karena",
+    "ia tahu helm itu menunggu penumpang ketujuh"
+   ]
+  },
+  {
+   "chunk": "C71",
+   "start": 975.17,
+   "end": 980.19,
+   "text": "berikutnya, dan ia tidak mau menjadi orang yang menyerahkannya kepada siapa pun.",
+   "lines": [
+    "berikutnya, dan ia tidak mau menjadi orang",
+    "yang menyerahkannya kepada siapa pun."
+   ]
+  },
+  {
+   "chunk": "C72",
+   "start": 980.59,
+   "end": 985.2,
+   "text": "Ibunya pernah bertanya kenapa suara Nadia berubah setiap menyebut nama sendiri.",
+   "lines": [
+    "Ibunya pernah bertanya kenapa suara Nadia",
+    "berubah setiap menyebut nama sendiri."
+   ]
+  },
+  {
+   "chunk": "C72",
+   "start": 985.73,
+   "end": 990.37,
+   "text": "Nadia hanya menjawab bahwa tenggorokannya belum pulih, karena ia tidak tahu bagaimana",
+   "lines": [
+    "Nadia hanya menjawab bahwa tenggorokannya",
+    "belum pulih, karena ia tidak tahu bagaimana"
+   ]
+  },
+  {
+   "chunk": "C72",
+   "start": 990.37,
+   "end": 992.7,
+   "text": "menjelaskan helm yang masih ia simpan itu.",
+   "lines": [
+    "menjelaskan helm yang masih ia simpan itu."
+   ]
+  },
+  {
+   "chunk": "C73",
+   "start": 993.35,
+   "end": 1000.21,
+   "text": "Pendengar setianya mulai bertanya lewat pesan, kenapa pembuka siarannya selalu rekaman",
+   "lines": [
+    "Pendengar setianya mulai bertanya lewat pesan,",
+    "kenapa pembuka siarannya selalu rekaman"
+   ]
+  },
+  {
+   "chunk": "C73",
+   "start": 1000.21,
+   "end": 1007.11,
+   "text": "yang sama. Nadia membalas dengan tulisan, bukan suara, dan untuk pertama kalinya dalam",
+   "lines": [
+    "yang sama. Nadia membalas dengan tulisan,",
+    "bukan suara, dan untuk pertama kalinya dalam"
+   ]
+  },
+  {
+   "chunk": "C73",
+   "start": 1007.11,
+   "end": 1012.12,
+   "text": "pekerjaannya, ia merasa aman justru saat tidak berbicara.",
+   "lines": [
+    "pekerjaannya, ia merasa aman justru saat tidak",
+    "berbicara."
+   ]
+  },
+  {
+   "chunk": "C74",
+   "start": 1013.43,
+   "end": 1018.72,
+   "text": "Seminggu kemudian, telepon studio berdering saat Nadia siaran tengah malam.",
+   "lines": [
+    "Seminggu kemudian, telepon studio berdering",
+    "saat Nadia siaran tengah malam."
+   ]
+  },
+  {
+   "chunk": "C74",
+   "start": 1018.95,
+   "end": 1025.67,
+   "text": "Ia mengangkatnya seperti biasa, dan suara di seberang sana adalah suaranya sendiri yang",
+   "lines": [
+    "Ia mengangkatnya seperti biasa, dan suara di",
+    "seberang sana adalah suaranya sendiri yang"
+   ]
+  },
+  {
+   "chunk": "C74",
+   "start": 1025.67,
+   "end": 1026.66,
+   "text": "jernih.",
+   "lines": [
+    "jernih."
+   ]
+  },
+  {
+   "chunk": "C75",
+   "start": 1029.31,
+   "end": 1032.89,
+   "text": "Suara itu bertanya pelan. Mbak Nadia, ya.",
+   "lines": [
+    "Suara itu bertanya pelan. Mbak Nadia, ya."
+   ]
+  },
+  {
+   "chunk": "C76",
+   "start": 1034.85,
+   "end": 1040.99,
+   "text": "Nadia tidak menjawab. Ia memutus telepon itu, menatap helm penumpang yang sejak malam",
+   "lines": [
+    "Nadia tidak menjawab. Ia memutus telepon itu,",
+    "menatap helm penumpang yang sejak malam"
+   ]
+  },
+  {
+   "chunk": "C76",
+   "start": 1040.99,
+   "end": 1046.44,
+   "text": "itu ia simpan di sudut studio, dan melihat kaca helmnya berembun dari dalam lagi.",
+   "lines": [
+    "itu ia simpan di sudut studio, dan melihat",
+    "kaca helmnya berembun dari dalam lagi."
+   ]
+  },
+  {
+   "chunk": "C77",
+   "start": 1047.4,
+   "end": 1053.2,
+   "text": "Keesokan harinya, Nadia mengemas helm itu bersama suratnya dan mengirimkannya pergi dari",
+   "lines": [
+    "Keesokan harinya, Nadia mengemas helm itu",
+    "bersama suratnya dan mengirimkannya pergi dari"
+   ]
+  },
+  {
+   "chunk": "C77",
+   "start": 1053.2,
+   "end": 1059.54,
+   "text": "rumahnya. Dalam suratnya, ia menulis, aku tidak tahu suara siapa yang masih tinggal di",
+   "lines": [
+    "rumahnya. Dalam suratnya, ia menulis, aku",
+    "tidak tahu suara siapa yang masih tinggal di"
+   ]
+  },
+  {
+   "chunk": "C77",
+   "start": 1059.54,
+   "end": 1062.51,
+   "text": "helm ini, tetapi helm ini masih hangat.",
+   "lines": [
+    "helm ini, tetapi helm ini masih hangat."
+   ]
+  },
+  {
+   "chunk": "C78",
+   "start": 1063.41,
+   "end": 1069.86,
+   "text": "Di jalan pulang, diam kadang bukan takut, melainkan cara menjaga suara sendiri.",
+   "lines": [
+    "Di jalan pulang, diam kadang bukan takut,",
+    "melainkan cara menjaga suara sendiri."
+   ]
+  },
+  {
+   "chunk": "C79",
+   "start": 1070.93,
+   "end": 1074.44,
+   "text": "Kalau kamu pernah diminta driver untuk tidak bicara sampai tiba,",
+   "lines": [
+    "Kalau kamu pernah diminta driver untuk tidak",
+    "bicara sampai tiba,"
+   ]
+  },
+  {
+   "chunk": "C79",
+   "start": 1074.67,
+   "end": 1078.14,
+   "text": "atau helm penumpangmu terasa hangat padahal malam sedang dingin,",
+   "lines": [
+    "atau helm penumpangmu terasa hangat padahal",
+    "malam sedang dingin,"
+   ]
+  },
+  {
+   "chunk": "C79",
+   "start": 1078.33,
+   "end": 1083.38,
+   "text": "tulis ceritamu di komentar. Ceritamu bisa menjadi kisah kita berikutnya.",
+   "lines": [
+    "tulis ceritamu di komentar. Ceritamu bisa",
+    "menjadi kisah kita berikutnya."
+   ]
+  }
+ ]
+}
